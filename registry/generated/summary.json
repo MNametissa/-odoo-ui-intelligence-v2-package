@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "generated_at": "2026-03-25T12:41:16.493033+00:00",
+    "source_root": "/home/mnametissa/development/tools/ui_registry/odoo-19.0",
+    "comparative_root": "/home/mnametissa/development/tools/odoo_registry/external/ui-ux-pro-max-skill",
+    "module_filter": null,
+    "layer_counts": {
+      "controller_py": 483,
+      "javascript": 5757,
+      "manifest": 641,
+      "python": 7006,
+      "style": 1141,
+      "template_xml": 74,
+      "view_xml": 2540,
+      "xml": 2779
+    },
+    "coverage_detail": {
+      "module_roots": [
+        {
+          "root": "addons",
+          "module_count": 614,
+          "relevant_file_count": 19928,
+          "ui_relevant_file_count": 10527
+        },
+        {
+          "root": "odoo/addons",
+          "module_count": 24,
+          "relevant_file_count": 493,
+          "ui_relevant_file_count": 109
+        }
+      ],
+      "source_scope_coverage": {
+        "modules_scanned": 638,
+        "modules_total": 638,
+        "files_scanned": 20421,
+        "files_total": 20421,
+        "modules_percent": 100.0,
+        "files_percent": 100.0
+      },
+      "ui_surface_coverage": {
+        "ui_relevant_files_scanned": 10636,
+        "ui_relevant_files_total": 10636,
+        "ui_relevant_files_percent": 100.0
+      },
+      "scan_gaps": []
+    },
+    "uupm_summary": {
+      "available": true,
+      "count": 231,
+      "categories": [
+        "data_catalog",
+        "misc",
+        "reference_doc",
+        "root_doc",
+        "script_or_cli",
+        "skill",
+        "template"
+      ]
+    },
+    "coverage": {
+      "modules_scanned": 638,
+      "files_scanned": 20421,
+      "view_files_scanned": 2540,
+      "views_mapped": 3677,
+      "view_links_mapped": 1759,
+      "templates_mapped": 2354,
+      "report_surfaces_mapped": 240,
+      "js_entities_mapped": 5757,
+      "owl_components_mapped": 1087,
+      "components_mapped": 30,
+      "component_families_mapped": 9,
+      "patterns_mapped": 9,
+      "assets_mapped": 773,
+      "overrides_mapped": 3993,
+      "style_values_mapped": 7739,
+      "resolved_metrics_mapped": 59,
+      "runtime_proofs_mapped": 353,
+      "runtime_surface_profiles_mapped": 427,
+      "responsive_runtime_summaries_mapped": 230,
+      "uupm_references_indexed": 231,
+      "traps_mapped": 121,
+      "change_surfaces_mapped": 8
+    }
+  },
+  "coverage": {
+    "modules_scanned": 638,
+    "files_scanned": 20421,
+    "view_files_scanned": 2540,
+    "views_mapped": 3677,
+    "view_links_mapped": 1759,
+    "templates_mapped": 2354,
+    "report_surfaces_mapped": 240,
+    "js_entities_mapped": 5757,
+    "owl_components_mapped": 1087,
+    "components_mapped": 30,
+    "component_families_mapped": 9,
+    "patterns_mapped": 9,
+    "assets_mapped": 773,
+    "overrides_mapped": 3993,
+    "style_values_mapped": 7739,
+    "resolved_metrics_mapped": 59,
+    "runtime_proofs_mapped": 353,
+    "runtime_surface_profiles_mapped": 427,
+    "responsive_runtime_summaries_mapped": 230,
+    "uupm_references_indexed": 231,
+    "traps_mapped": 121,
+    "change_surfaces_mapped": 8
+  },
+  "coverage_detail": {
+    "module_roots": [
+      {
+        "root": "addons",
+        "module_count": 614,
+        "relevant_file_count": 19928,
+        "ui_relevant_file_count": 10527
+      },
+      {
+        "root": "odoo/addons",
+        "module_count": 24,
+        "relevant_file_count": 493,
+        "ui_relevant_file_count": 109
+      }
+    ],
+    "source_scope_coverage": {
+      "modules_scanned": 638,
+      "modules_total": 638,
+      "files_scanned": 20421,
+      "files_total": 20421,
+      "modules_percent": 100.0,
+      "files_percent": 100.0
+    },
+    "ui_surface_coverage": {
+      "ui_relevant_files_scanned": 10636,
+      "ui_relevant_files_total": 10636,
+      "ui_relevant_files_percent": 100.0
+    },
+    "scan_gaps": []
+  }
+}

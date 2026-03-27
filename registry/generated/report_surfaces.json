@@ -1,0 +1,3113 @@
+[
+  {
+    "id": "report_surface:a6b36415ce07",
+    "kind": "report_asset_bundle",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "account/static/src/css/report_invoice.css"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:e31fc448c600",
+    "kind": "report_asset_bundle",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/__manifest__.py",
+    "bundle": "web.report_assets_pdf",
+    "asset_paths": [
+      "account/static/src/css/report_invoice.css"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:e4da19afc53c",
+    "kind": "report_template",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/report/account_hash_integrity_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:55aa4536710c",
+    "kind": "report_template",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/report/account_invoice_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c7da1aa278c4",
+    "kind": "report_stylesheet",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/static/src/css/report_invoice.css",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:48d0636d970c",
+    "kind": "report_template",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.document_tax_totals",
+      "account.document_tax_totals_company_currency_template",
+      "account.report_invoice",
+      "account.report_invoice_document",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:c9cc86fce040",
+    "kind": "report_template",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/views/report_payment_receipt_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_payment_receipt_document",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:8ebfae212632",
+    "kind": "report_template",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/views/report_statement.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_statement_internal_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:3c4e0a880cee",
+    "kind": "report_template",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "path": "addons/account/views/report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document_preview",
+      "account.report_invoice_qr_code_preview",
+      "web.html_preview_container"
+    ]
+  },
+  {
+    "id": "report_surface:a88116824ad2",
+    "kind": "report_template",
+    "module": "account_edi_ubl_cii",
+    "module_id": "module:5226a847fe81",
+    "path": "addons/account_edi_ubl_cii/report/account_edi_ubl_cii_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account_edi_ubl_cii.report_invoice_document",
+      "web.html_container",
+      "{{ chosen_layout }}"
+    ]
+  },
+  {
+    "id": "report_surface:4a38587cb6c9",
+    "kind": "report_template",
+    "module": "account_test",
+    "module_id": "module:6fd80e3394af",
+    "path": "addons/account_test/report/accounting_assert_test_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:a634f6c3744b",
+    "kind": "report_template",
+    "module": "account_test",
+    "module_id": "module:6fd80e3394af",
+    "path": "addons/account_test/report/report_account_test_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:b3d299eddffc",
+    "kind": "report_template",
+    "module": "crm",
+    "module_id": "module:de17cf46a389",
+    "path": "addons/crm/report/crm_activity_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:1ea5487b8a26",
+    "kind": "report_template",
+    "module": "crm",
+    "module_id": "module:de17cf46a389",
+    "path": "addons/crm/report/crm_opportunity_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:a97ed1b6c789",
+    "kind": "report_template",
+    "module": "delivery",
+    "module_id": "module:213c3a5d0fce",
+    "path": "addons/delivery/report/ir_actions_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:23afa5dfd6e2",
+    "kind": "report_asset_bundle",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "path": "addons/event/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "/event/static/src/scss/event_badge_report.scss",
+      "/event/static/src/scss/event_full_page_ticket_report.scss",
+      "/event/static/src/scss/event_full_page_ticket_responsive_html_report.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:82588acac093",
+    "kind": "report_asset_bundle",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "path": "addons/event/__manifest__.py",
+    "bundle": "web.report_assets_pdf",
+    "asset_paths": [
+      "/event/static/src/scss/event_full_page_ticket_report_pdf.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:8609a51a484d",
+    "kind": "report_template",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "path": "addons/event/report/event_event_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d3abfb4f24e6",
+    "kind": "report_template",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "path": "addons/event/report/event_event_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "event.event_report_full_page_ticket_layout",
+      "event.event_report_template_a6_badge",
+      "event.event_report_template_badge_card",
+      "event.event_report_template_foldable_badge",
+      "event.event_report_template_formatted_event_address",
+      "event.event_report_template_four_per_sheet_badge",
+      "event.event_report_template_full_page_ticket",
+      "web.basic_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:3fb90a314629",
+    "kind": "report_template",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "path": "addons/event/report/event_registration_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "event.attendee_list",
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:c39773fda33a",
+    "kind": "report_stylesheet",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "path": "addons/event/static/src/scss/event_full_page_ticket_report_pdf.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:5ef090f18db7",
+    "kind": "report_template",
+    "module": "event_sale",
+    "module_id": "module:9db2ae01cd36",
+    "path": "addons/event_sale/report/event_sale_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3b93901cc490",
+    "kind": "report_template",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "path": "addons/hr/data/report_paperformat.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:fa7684b9afd7",
+    "kind": "report_template",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "path": "addons/hr/report/hr_employee_badge.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:62271b4dbb54",
+    "kind": "report_asset_bundle",
+    "module": "hr_expense",
+    "module_id": "module:6798324a473d",
+    "path": "addons/hr_expense/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "hr_expense/static/src/scss/hr_expense.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:80d137e8e2bc",
+    "kind": "report_template",
+    "module": "hr_expense",
+    "module_id": "module:6798324a473d",
+    "path": "addons/hr_expense/report/hr_expense_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.basic_layout",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:8f2254b3a103",
+    "kind": "report_template",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "path": "addons/hr_holidays/data/report_paperformat.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:4231c6d3a475",
+    "kind": "report_template",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "path": "addons/hr_holidays/report/hr_holidays_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c29bc4afd002",
+    "kind": "report_template",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "path": "addons/hr_holidays/report/hr_holidays_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:c1639ecfa5e9",
+    "kind": "report_template",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "path": "addons/hr_holidays/report/hr_leave_employee_type_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d142e0364fc3",
+    "kind": "report_template",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "path": "addons/hr_holidays/report/hr_leave_report_calendar.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:69ecae2db3b6",
+    "kind": "report_template",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "path": "addons/hr_holidays/report/hr_leave_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3037df4794b8",
+    "kind": "report_asset_bundle",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "path": "addons/hr_skills/__manifest__.py",
+    "bundle": "web.report_assets_pdf",
+    "asset_paths": [
+      "/hr_skills/static/src/scss/report_employee_cv.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c9d81193d65a",
+    "kind": "report_template",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "path": "addons/hr_skills/data/report_paperformat.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:27deb8560d17",
+    "kind": "report_template",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "path": "addons/hr_skills/report/hr_employee_certification_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:8297739f31d4",
+    "kind": "report_template",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "path": "addons/hr_skills/report/hr_employee_cv_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:2e2ecda26333",
+    "kind": "report_template",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "path": "addons/hr_skills/report/hr_employee_skill_history_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d97d0c730bc5",
+    "kind": "report_template",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "path": "addons/hr_skills/report/hr_employee_skill_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:5aa084b1b60f",
+    "kind": "report_stylesheet",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "path": "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:25027eed0096",
+    "kind": "report_template",
+    "module": "hr_timesheet",
+    "module_id": "module:69e86c4a3516",
+    "path": "addons/hr_timesheet/report/hr_timesheet_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0f06c4e917a7",
+    "kind": "report_template",
+    "module": "hr_timesheet",
+    "module_id": "module:69e86c4a3516",
+    "path": "addons/hr_timesheet/report/project_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:4ce20ead8dc5",
+    "kind": "report_template",
+    "module": "hr_timesheet",
+    "module_id": "module:69e86c4a3516",
+    "path": "addons/hr_timesheet/report/report_timesheet_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "hr_timesheet.timesheet_project_task_page",
+      "hr_timesheet.timesheet_report_subtask",
+      "hr_timesheet.timesheet_table",
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:4d9a7add2f7a",
+    "kind": "report_template",
+    "module": "hr_timesheet_attendance",
+    "module_id": "module:ce25c782038e",
+    "path": "addons/hr_timesheet_attendance/report/hr_timesheet_attendance_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:ea287a623527",
+    "kind": "report_asset_bundle",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "path": "addons/html_editor/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "html_editor/static/src/scss/base_style.scss",
+      "html_editor/static/src/scss/bootstrap_overridden.scss",
+      "html_editor/static/src/scss/html_editor.common.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:b8ae2b0918e2",
+    "kind": "report_template",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "path": "addons/im_livechat/report/im_livechat_conversation_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "im_livechat.livechat_email_template",
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:2b1150b8dc4b",
+    "kind": "report_template",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "path": "addons/im_livechat/report/im_livechat_report_channel_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:f576c1952200",
+    "kind": "report_template",
+    "module": "l10n_account_withholding_tax",
+    "module_id": "module:4a19913403ba",
+    "path": "addons/l10n_account_withholding_tax/views/report_payment_receipt_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d17b360841b9",
+    "kind": "report_template",
+    "module": "l10n_ae",
+    "module_id": "module:b57531ff2569",
+    "path": "addons/l10n_ae/views/report_invoice_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_ae.l10n_ae_report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:d9b3d8279d82",
+    "kind": "report_template",
+    "module": "l10n_ar",
+    "module_id": "module:67518d4569c4",
+    "path": "addons/l10n_ar/report/invoice_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:ea37a59d00b5",
+    "kind": "report_template",
+    "module": "l10n_ar",
+    "module_id": "module:67518d4569c4",
+    "path": "addons/l10n_ar/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.document_tax_totals",
+      "account.report_invoice_document",
+      "l10n_ar.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:f46b4ed67b0d",
+    "kind": "report_template",
+    "module": "l10n_ar_stock",
+    "module_id": "module:f17309e3ee71",
+    "path": "addons/l10n_ar_stock/views/report_delivery_guide.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_ar_stock.report_delivery_document"
+    ]
+  },
+  {
+    "id": "report_surface:ca54cbb50996",
+    "kind": "report_template",
+    "module": "l10n_ar_withholding",
+    "module_id": "module:f2eb5bb16ee0",
+    "path": "addons/l10n_ar_withholding/views/report_payment_receipt_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:536af5c68fcf",
+    "kind": "report_template",
+    "module": "l10n_au",
+    "module_id": "module:ebf878d8ca8d",
+    "path": "addons/l10n_au/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_au.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:8b8396651d5b",
+    "kind": "report_template",
+    "module": "l10n_br_sales",
+    "module_id": "module:6e4ea2d3e37e",
+    "path": "addons/l10n_br_sales/report/report_invoice_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:f9e636f401de",
+    "kind": "report_template",
+    "module": "l10n_br_sales",
+    "module_id": "module:6e4ea2d3e37e",
+    "path": "addons/l10n_br_sales/report/sale_order_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_br_sales.document_tax_totals_brazil",
+      "l10n_br_sales.report_saleorder_document_brazil",
+      "sale.report_saleorder_document"
+    ]
+  },
+  {
+    "id": "report_surface:a8ea2443e7f3",
+    "kind": "report_template",
+    "module": "l10n_ca",
+    "module_id": "module:6eb59c65cd18",
+    "path": "addons/l10n_ca/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:38d26a27badf",
+    "kind": "report_template",
+    "module": "l10n_ca",
+    "module_id": "module:6eb59c65cd18",
+    "path": "addons/l10n_ca/views/report_template.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_ca.pst_external_layout"
+    ]
+  },
+  {
+    "id": "report_surface:d22803203344",
+    "kind": "report_asset_bundle",
+    "module": "l10n_ch",
+    "module_id": "module:711b65694636",
+    "path": "addons/l10n_ch/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "l10n_ch/static/src/scss/**/*"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0d11e049f8d1",
+    "kind": "report_template",
+    "module": "l10n_ch",
+    "module_id": "module:711b65694636",
+    "path": "addons/l10n_ch/report/swissqr_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_ch.l10n_ch_swissqr_template",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:9dee5fe27163",
+    "kind": "report_stylesheet",
+    "module": "l10n_ch",
+    "module_id": "module:711b65694636",
+    "path": "addons/l10n_ch/static/src/scss/report_swissqr.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3e1c2fad95f4",
+    "kind": "report_template",
+    "module": "l10n_cl",
+    "module_id": "module:cb7677797322",
+    "path": "addons/l10n_cl/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.document_tax_totals",
+      "l10n_cl.custom_footer",
+      "l10n_cl.informations",
+      "l10n_cl.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:aea2c2a3200b",
+    "kind": "report_template",
+    "module": "l10n_cn",
+    "module_id": "module:a964ec81f6e7",
+    "path": "addons/l10n_cn/views/report_voucher.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_cn.external_layout_boxed",
+      "l10n_cn.report_voucher_document",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:4ef745d0b04f",
+    "kind": "report_template",
+    "module": "l10n_cz",
+    "module_id": "module:c5ec7468b2cb",
+    "path": "addons/l10n_cz/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3e259c12e9d1",
+    "kind": "report_template",
+    "module": "l10n_cz",
+    "module_id": "module:c5ec7468b2cb",
+    "path": "addons/l10n_cz/views/report_template.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_cz.registry_vat_external_layout"
+    ]
+  },
+  {
+    "id": "report_surface:35373b1eb6d1",
+    "kind": "report_asset_bundle",
+    "module": "l10n_din5008",
+    "module_id": "module:5c2224ec5bab",
+    "path": "addons/l10n_din5008/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "l10n_din5008/static/src/**/*"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:69792b4e304c",
+    "kind": "report_template",
+    "module": "l10n_din5008",
+    "module_id": "module:5c2224ec5bab",
+    "path": "addons/l10n_din5008/data/report_layout.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:e7ccb338409c",
+    "kind": "report_template",
+    "module": "l10n_din5008",
+    "module_id": "module:5c2224ec5bab",
+    "path": "addons/l10n_din5008/report/din5008_account_move_layout.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c02cb5ba0db0",
+    "kind": "report_template",
+    "module": "l10n_din5008",
+    "module_id": "module:5c2224ec5bab",
+    "path": "addons/l10n_din5008/report/din5008_base_document_layout.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:dccb09d4b039",
+    "kind": "report_template",
+    "module": "l10n_din5008",
+    "module_id": "module:5c2224ec5bab",
+    "path": "addons/l10n_din5008/report/din5008_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0db51e7fb399",
+    "kind": "report_stylesheet",
+    "module": "l10n_din5008",
+    "module_id": "module:5c2224ec5bab",
+    "path": "addons/l10n_din5008/static/src/scss/report_din5008.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:8962ffae6f5c",
+    "kind": "report_template",
+    "module": "l10n_din5008_expense",
+    "module_id": "module:e4e9bec04811",
+    "path": "addons/l10n_din5008_expense/report/hr_expense_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:a040c1344b0d",
+    "kind": "report_template",
+    "module": "l10n_din5008_purchase",
+    "module_id": "module:8ee97a44eea3",
+    "path": "addons/l10n_din5008_purchase/report/din5008_purchase_order_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_din5008_purchase.report_common_purchase_din5008_template_address_block",
+      "l10n_din5008_purchase.report_common_purchase_din5008_template_document_information",
+      "l10n_din5008_purchase.report_common_purchase_din5008_template_document_title"
+    ]
+  },
+  {
+    "id": "report_surface:8a60dd20d6d4",
+    "kind": "report_template",
+    "module": "l10n_din5008_repair",
+    "module_id": "module:258b969a4d05",
+    "path": "addons/l10n_din5008_repair/report/din5008_repair_order_layout.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:f1821a235e04",
+    "kind": "report_template",
+    "module": "l10n_din5008_repair",
+    "module_id": "module:258b969a4d05",
+    "path": "addons/l10n_din5008_repair/report/din5008_repair_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:8ac8d19a49ab",
+    "kind": "report_template",
+    "module": "l10n_din5008_sale",
+    "module_id": "module:b0bc657878c7",
+    "path": "addons/l10n_din5008_sale/report/din5008_sale_order_layout.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:ae939672dbac",
+    "kind": "report_template",
+    "module": "l10n_din5008_sale",
+    "module_id": "module:b0bc657878c7",
+    "path": "addons/l10n_din5008_sale/report/din5008_sale_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:06276a3208ff",
+    "kind": "report_template",
+    "module": "l10n_din5008_stock",
+    "module_id": "module:36b5451d19e1",
+    "path": "addons/l10n_din5008_stock/report/din5008_stock_picking_layout.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:1fc6e28bd7f5",
+    "kind": "report_template",
+    "module": "l10n_din5008_stock",
+    "module_id": "module:36b5451d19e1",
+    "path": "addons/l10n_din5008_stock/report/din5008_stock_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:71d2fd7a223b",
+    "kind": "report_template",
+    "module": "l10n_eg_edi_eta",
+    "module_id": "module:ca83fcc2932b",
+    "path": "addons/l10n_eg_edi_eta/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:b509660777b6",
+    "kind": "report_template",
+    "module": "l10n_es",
+    "module_id": "module:0881fff07ec8",
+    "path": "addons/l10n_es/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:46830d37996e",
+    "kind": "report_template",
+    "module": "l10n_es_edi_tbai",
+    "module_id": "module:db83b9abe4ed",
+    "path": "addons/l10n_es_edi_tbai/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:f003c194e2f0",
+    "kind": "report_template",
+    "module": "l10n_es_edi_verifactu",
+    "module_id": "module:13e2018c2c0d",
+    "path": "addons/l10n_es_edi_verifactu/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3294e0437350",
+    "kind": "report_template",
+    "module": "l10n_fr_account",
+    "module_id": "module:c69a50b12c7b",
+    "path": "addons/l10n_fr_account/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:9d71cd871f8e",
+    "kind": "report_template",
+    "module": "l10n_fr_facturx_chorus_pro",
+    "module_id": "module:6b732f0ebeee",
+    "path": "addons/l10n_fr_facturx_chorus_pro/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d16e1cf205ec",
+    "kind": "report_template",
+    "module": "l10n_fr_pos_cert",
+    "module_id": "module:22138bebaf21",
+    "path": "addons/l10n_fr_pos_cert/report/pos_hash_integrity.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:bca4337c77c7",
+    "kind": "report_asset_bundle",
+    "module": "l10n_gcc_invoice",
+    "module_id": "module:8b13334b70b0",
+    "path": "addons/l10n_gcc_invoice/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "l10n_gcc_invoice/static/src/scss/styles.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:25ed807cb719",
+    "kind": "report_template",
+    "module": "l10n_gcc_invoice",
+    "module_id": "module:8b13334b70b0",
+    "path": "addons/l10n_gcc_invoice/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.document_tax_totals",
+      "account.document_tax_totals_company_currency_template",
+      "account.report_invoice_document",
+      "l10n_gcc_invoice.l10n_gcc_report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:aea995a0926d",
+    "kind": "report_template",
+    "module": "l10n_gcc_invoice_stock_account",
+    "module_id": "module:3dd81bbc77e0",
+    "path": "addons/l10n_gcc_invoice_stock_account/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:99255ed85c98",
+    "kind": "report_template",
+    "module": "l10n_gr_edi",
+    "module_id": "module:8d489219be6c",
+    "path": "addons/l10n_gr_edi/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_gr_edi.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:866b83bc8d83",
+    "kind": "report_template",
+    "module": "l10n_hr_edi",
+    "module_id": "module:0d384f990223",
+    "path": "addons/l10n_hr_edi/views/report_invoice_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:e1c419ff38fb",
+    "kind": "report_template",
+    "module": "l10n_hu_edi",
+    "module_id": "module:0b6412b0d77d",
+    "path": "addons/l10n_hu_edi/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_hu_edi.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:48d4ae015481",
+    "kind": "report_template",
+    "module": "l10n_hu_edi",
+    "module_id": "module:0b6412b0d77d",
+    "path": "addons/l10n_hu_edi/views/report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "#{custom_header}"
+    ]
+  },
+  {
+    "id": "report_surface:b1fa6f562012",
+    "kind": "report_template",
+    "module": "l10n_in",
+    "module_id": "module:f06d91f39709",
+    "path": "addons/l10n_in/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_in.l10n_in_report_invoice_document_inherit",
+      "l10n_in.place_of_supply"
+    ]
+  },
+  {
+    "id": "report_surface:6e4dc31aa52e",
+    "kind": "report_template",
+    "module": "l10n_in_ewaybill",
+    "module_id": "module:73420886ce3c",
+    "path": "addons/l10n_in_ewaybill/report/ewaybill_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 1,
+    "template_calls": [
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:96605a217dd4",
+    "kind": "report_template",
+    "module": "l10n_in_ewaybill",
+    "module_id": "module:73420886ce3c",
+    "path": "addons/l10n_in_ewaybill/report/ewaybill_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:56ac2e440e0f",
+    "kind": "report_template",
+    "module": "l10n_in_ewaybill_irn",
+    "module_id": "module:8e27a822995c",
+    "path": "addons/l10n_in_ewaybill_irn/report/ewaybill_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3066f287f763",
+    "kind": "report_template",
+    "module": "l10n_in_ewaybill_stock",
+    "module_id": "module:68eaf9cfb73f",
+    "path": "addons/l10n_in_ewaybill_stock/report/ewaybill_report_inherit.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:1c58dc13a361",
+    "kind": "report_template",
+    "module": "l10n_in_stock",
+    "module_id": "module:4d40f9c50b00",
+    "path": "addons/l10n_in_stock/views/report_stockpicking_operations.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d3cadb60d828",
+    "kind": "report_template",
+    "module": "l10n_it_edi",
+    "module_id": "module:6dab168839bb",
+    "path": "addons/l10n_it_edi/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:67fe90057273",
+    "kind": "report_template",
+    "module": "l10n_it_edi_doi",
+    "module_id": "module:64b54aae199d",
+    "path": "addons/l10n_it_edi_doi/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:169c064298e5",
+    "kind": "report_template",
+    "module": "l10n_it_stock_ddt",
+    "module_id": "module:694aa4366d6b",
+    "path": "addons/l10n_it_stock_ddt/report/l10n_it_ddt_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_it_stock_ddt.report_ddt_view",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:34ccfa5a4704",
+    "kind": "report_template",
+    "module": "l10n_jo_edi",
+    "module_id": "module:3b870c6e5727",
+    "path": "addons/l10n_jo_edi/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_jo_edi.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:9afc3b95c0f7",
+    "kind": "report_template",
+    "module": "l10n_ke_edi_tremol",
+    "module_id": "module:067e2227d817",
+    "path": "addons/l10n_ke_edi_tremol/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:dcc5ef6aaefd",
+    "kind": "report_template",
+    "module": "l10n_latam_check",
+    "module_id": "module:37c4b11040b9",
+    "path": "addons/l10n_latam_check/views/report_payment_receipt_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3a4502d9cad8",
+    "kind": "report_template",
+    "module": "l10n_latam_invoice_document",
+    "module_id": "module:c7a5dab0d4af",
+    "path": "addons/l10n_latam_invoice_document/report/invoice_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:79ce7adcc0f9",
+    "kind": "report_template",
+    "module": "l10n_latam_invoice_document",
+    "module_id": "module:c7a5dab0d4af",
+    "path": "addons/l10n_latam_invoice_document/views/report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "#{custom_header}"
+    ]
+  },
+  {
+    "id": "report_surface:ba08e8603c88",
+    "kind": "report_template",
+    "module": "l10n_mu_account",
+    "module_id": "module:cc031c68456a",
+    "path": "addons/l10n_mu_account/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_mu_account.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:e74245d0be19",
+    "kind": "report_template",
+    "module": "l10n_my_edi",
+    "module_id": "module:8e145c82b9aa",
+    "path": "addons/l10n_my_edi/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_my_edi.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:161c02ed7bdf",
+    "kind": "report_template",
+    "module": "l10n_my_ubl_pint",
+    "module_id": "module:9cd1b89edc62",
+    "path": "addons/l10n_my_ubl_pint/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_my_ubl_pint.sst_ttx_registration_number_external_layout"
+    ]
+  },
+  {
+    "id": "report_surface:ad6c22bc29c1",
+    "kind": "report_template",
+    "module": "l10n_nz",
+    "module_id": "module:475d625e53b6",
+    "path": "addons/l10n_nz/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_nz.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:6f4dd24f9d34",
+    "kind": "report_template",
+    "module": "l10n_ph",
+    "module_id": "module:5ad4208f850d",
+    "path": "addons/l10n_ph/views/report_disbursement_voucher_template.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_ph.report_disbursement_voucher_document",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:fe67d840b831",
+    "kind": "report_template",
+    "module": "l10n_ph",
+    "module_id": "module:5ad4208f850d",
+    "path": "addons/l10n_ph/views/report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_ph.report_disbursement_voucher_document_footer"
+    ]
+  },
+  {
+    "id": "report_surface:825186bf754f",
+    "kind": "report_template",
+    "module": "l10n_ro_edi_stock",
+    "module_id": "module:0504379b0275",
+    "path": "addons/l10n_ro_edi_stock/report/report_deliveryslip.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c2c018c6879f",
+    "kind": "report_template",
+    "module": "l10n_ro_edi_stock_batch",
+    "module_id": "module:fea4b4f0c376",
+    "path": "addons/l10n_ro_edi_stock_batch/report/report_picking_batch.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:96e5a0b73e6e",
+    "kind": "report_template",
+    "module": "l10n_rs",
+    "module_id": "module:5afb9985eb04",
+    "path": "addons/l10n_rs/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:58c5ee33cb85",
+    "kind": "report_asset_bundle",
+    "module": "l10n_sa",
+    "module_id": "module:7c30011ed8bb",
+    "path": "addons/l10n_sa/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "l10n_sa/static/src/scss/styles.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:790ceda1b055",
+    "kind": "report_template",
+    "module": "l10n_sa",
+    "module_id": "module:7c30011ed8bb",
+    "path": "addons/l10n_sa/data/report_paperformat_data.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:7f27721d98f3",
+    "kind": "report_template",
+    "module": "l10n_sa",
+    "module_id": "module:7c30011ed8bb",
+    "path": "addons/l10n_sa/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_gcc_invoice.l10n_gcc_document_tax_totals",
+      "l10n_gcc_invoice.l10n_gcc_document_tax_totals_company_currency_template",
+      "l10n_sa.l10n_sa_report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:39645660d0f2",
+    "kind": "report_template",
+    "module": "l10n_sa",
+    "module_id": "module:7c30011ed8bb",
+    "path": "addons/l10n_sa/views/report_templates_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_sa.l10n_sa_additional_footer"
+    ]
+  },
+  {
+    "id": "report_surface:169e2ac196a9",
+    "kind": "report_template",
+    "module": "l10n_sa_edi",
+    "module_id": "module:68dc4bb01d42",
+    "path": "addons/l10n_sa_edi/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:75daaabaaf71",
+    "kind": "report_template",
+    "module": "l10n_sk",
+    "module_id": "module:87252f6cb1fb",
+    "path": "addons/l10n_sk/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:744fcec41b8e",
+    "kind": "report_template",
+    "module": "l10n_sk",
+    "module_id": "module:87252f6cb1fb",
+    "path": "addons/l10n_sk/views/report_template.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "l10n_sk.vat_registry_tax_id_external_layout"
+    ]
+  },
+  {
+    "id": "report_surface:742ec051eae9",
+    "kind": "report_template",
+    "module": "l10n_th",
+    "module_id": "module:ba79d3083bd7",
+    "path": "addons/l10n_th/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_th.report_invoice_document",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:64931d261934",
+    "kind": "report_template",
+    "module": "l10n_zm_account",
+    "module_id": "module:27069fb99104",
+    "path": "addons/l10n_zm_account/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "account.report_invoice_document",
+      "l10n_zm_account.report_invoice_document"
+    ]
+  },
+  {
+    "id": "report_surface:5f11c02f989e",
+    "kind": "report_template",
+    "module": "loyalty",
+    "module_id": "module:247e333cff8d",
+    "path": "addons/loyalty/report/loyalty_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c97668b6a2ac",
+    "kind": "report_template",
+    "module": "loyalty",
+    "module_id": "module:247e333cff8d",
+    "path": "addons/loyalty/report/loyalty_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "loyalty.gift_card_report",
+      "loyalty.loyalty_report",
+      "web.external_layout",
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:561203881835",
+    "kind": "report_template",
+    "module": "lunch",
+    "module_id": "module:bb6390296f82",
+    "path": "addons/lunch/report/lunch_cashmove_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0bb79e810e2c",
+    "kind": "report_template",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "path": "addons/mass_mailing/report/mailing_trace_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3697a7924375",
+    "kind": "report_template",
+    "module": "mass_mailing_sms",
+    "module_id": "module:d773e0800ddc",
+    "path": "addons/mass_mailing_sms/report/mailing_trace_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3af31f978e36",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/mrp_production_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "mrp.report_mrp_production_components",
+      "web.basic_layout",
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:d113f19ac569",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/mrp_report_bom_structure.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "mrp.report_mrp_bom",
+      "mrp.report_mrp_bom_pdf_line",
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:b42c78fc3994",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/mrp_report_mo_overview.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "mrp.mo_overview_byproducts",
+      "mrp.mo_overview_components",
+      "mrp.mo_overview_content",
+      "mrp.mo_overview_line",
+      "mrp.mo_overview_operations",
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:43f7807b3ed8",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/mrp_report_views_main.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:54dda3f5cfa2",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/mrp_workorder_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "mrp.report_mrp_production_components",
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:042d9d2625ab",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/mrp_zebra_production_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:18f850803538",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/report_deliveryslip.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "mrp.stock_report_delivery_kit_sections",
+      "mrp.stock_report_delivery_no_kit_section",
+      "stock.stock_report_delivery_aggregated_move_lines",
+      "stock.stock_report_delivery_has_serial_move_line"
+    ]
+  },
+  {
+    "id": "report_surface:33e704e7eca8",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/report_stock_reception.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d6c34942ab54",
+    "kind": "report_template",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "path": "addons/mrp/report/report_stock_rule.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_stock_rule_left_arrow",
+      "stock.report_stock_rule_right_arrow"
+    ]
+  },
+  {
+    "id": "report_surface:e2779339991d",
+    "kind": "report_template",
+    "module": "mrp_account",
+    "module_id": "module:37e5404aaf52",
+    "path": "addons/mrp_account/report/report_mrp_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:2a6de88efaa0",
+    "kind": "report_template",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "path": "addons/point_of_sale/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:683db4c61be2",
+    "kind": "report_template",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "path": "addons/point_of_sale/views/report_saledetails.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "point_of_sale.pos_daily_sales_html_container",
+      "point_of_sale.pos_daily_sales_report_layout",
+      "point_of_sale.pos_session_sales_details",
+      "web.basic_layout",
+      "web.report_assets_common"
+    ]
+  },
+  {
+    "id": "report_surface:484b38d3a999",
+    "kind": "report_template",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "path": "addons/point_of_sale/views/report_userlabel.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:6b073bf972b4",
+    "kind": "report_asset_bundle",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "path": "addons/product/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "product/static/src/scss/report_label_sheet.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0691206c0278",
+    "kind": "report_template",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "path": "addons/product/report/product_packaging.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:f719b59eca90",
+    "kind": "report_template",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "path": "addons/product/report/product_pricelist_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "product.report_pricelist_page",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:10f6af5d1045",
+    "kind": "report_template",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "path": "addons/product/report/product_product_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "product.report_simple_label2x7",
+      "product.report_simple_label4x12",
+      "product.report_simple_label4x12_no_price",
+      "product.report_simple_label4x7",
+      "product.report_simple_label_dymo",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:e2a8f8c12056",
+    "kind": "report_template",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "path": "addons/product/report/product_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:189f98ff7d19",
+    "kind": "report_template",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "path": "addons/product/report/product_template_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "product.report_productlabel",
+      "product.report_productlabel_dymo",
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:c8c260eb0edc",
+    "kind": "report_stylesheet",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "path": "addons/product/static/src/scss/report_label_sheet.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:76b903e2cfc9",
+    "kind": "report_template",
+    "module": "product_expiry",
+    "module_id": "module:be1eba947b9f",
+    "path": "addons/product_expiry/report/report_deliveryslip.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:fde6cdb746d4",
+    "kind": "report_template",
+    "module": "product_expiry",
+    "module_id": "module:be1eba947b9f",
+    "path": "addons/product_expiry/report/report_lot_barcode.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:ed5b155039cb",
+    "kind": "report_template",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "path": "addons/project/report/project_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:f384c7efd8c2",
+    "kind": "report_template",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "path": "addons/project/report/project_task_burndown_chart_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0c75125c777f",
+    "kind": "report_template",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "path": "addons/purchase/report/purchase_bill_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:e8831a53ff49",
+    "kind": "report_template",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "path": "addons/purchase/report/purchase_order_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "purchase.document_tax_totals",
+      "purchase.report_purchaseorder_document",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:c5b9951be030",
+    "kind": "report_template",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "path": "addons/purchase/report/purchase_quotation_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "purchase.report_purchasequotation_document",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:315fea48625a",
+    "kind": "report_template",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "path": "addons/purchase/report/purchase_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:a298910184a6",
+    "kind": "report_template",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "path": "addons/purchase/report/purchase_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:26473a4eeee4",
+    "kind": "report_template",
+    "module": "purchase_product_matrix",
+    "module_id": "module:8d0f47aa4103",
+    "path": "addons/purchase_product_matrix/report/purchase_order_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "product_matrix.matrix"
+    ]
+  },
+  {
+    "id": "report_surface:8d794b9b7da2",
+    "kind": "report_template",
+    "module": "purchase_product_matrix",
+    "module_id": "module:8d0f47aa4103",
+    "path": "addons/purchase_product_matrix/report/purchase_quotation_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "product_matrix.matrix"
+    ]
+  },
+  {
+    "id": "report_surface:5b173cf7bc7d",
+    "kind": "report_template",
+    "module": "purchase_requisition",
+    "module_id": "module:819d216e66ad",
+    "path": "addons/purchase_requisition/report/purchase_requisition_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:b3747edfdd4e",
+    "kind": "report_template",
+    "module": "purchase_requisition",
+    "module_id": "module:819d216e66ad",
+    "path": "addons/purchase_requisition/report/report_purchaserequisition.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "purchase_requisition.report_purchaserequisition_document",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:f8ba35a237b9",
+    "kind": "report_template",
+    "module": "purchase_stock",
+    "module_id": "module:cf558d113e5c",
+    "path": "addons/purchase_stock/report/purchase_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:94f7b7f66599",
+    "kind": "report_template",
+    "module": "purchase_stock",
+    "module_id": "module:cf558d113e5c",
+    "path": "addons/purchase_stock/report/purchase_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:1785f34351b4",
+    "kind": "report_template",
+    "module": "purchase_stock",
+    "module_id": "module:cf558d113e5c",
+    "path": "addons/purchase_stock/report/report_stock_rule.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_stock_rule_left_arrow",
+      "stock.report_stock_rule_right_arrow"
+    ]
+  },
+  {
+    "id": "report_surface:b2f036b5ec6a",
+    "kind": "report_template",
+    "module": "purchase_stock",
+    "module_id": "module:cf558d113e5c",
+    "path": "addons/purchase_stock/report/vendor_delay_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:b666693a8b69",
+    "kind": "report_template",
+    "module": "repair",
+    "module_id": "module:102faee7db41",
+    "path": "addons/repair/report/repair_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:648a988b9a0c",
+    "kind": "report_template",
+    "module": "repair",
+    "module_id": "module:102faee7db41",
+    "path": "addons/repair/report/repair_templates_repair_order.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "repair.report_repairorder",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:2aba71f931e7",
+    "kind": "report_asset_bundle",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "path": "addons/sale/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "sale/static/src/scss/sale_report.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:b93e628b6e21",
+    "kind": "report_template",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "path": "addons/sale/report/account_invoice_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:9b38ca6b35b0",
+    "kind": "report_template",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "path": "addons/sale/report/ir_actions_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:8358fce05877",
+    "kind": "report_template",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "path": "addons/sale/report/ir_actions_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "sale.document_tax_totals",
+      "sale.report_saleorder_document",
+      "sale.report_saleorder_raw",
+      "web.external_layout",
+      "web.html_container",
+      "web.html_preview_container"
+    ]
+  },
+  {
+    "id": "report_surface:363dd1a315bc",
+    "kind": "report_template",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "path": "addons/sale/report/sale_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:8861841dac11",
+    "kind": "report_template",
+    "module": "sale_pdf_quote_builder",
+    "module_id": "module:e73fddadeae4",
+    "path": "addons/sale_pdf_quote_builder/report/ir_actions_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:775d545cb4e1",
+    "kind": "report_template",
+    "module": "sale_product_matrix",
+    "module_id": "module:c0fff6ca3e87",
+    "path": "addons/sale_product_matrix/report/sale_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "product_matrix.matrix"
+    ]
+  },
+  {
+    "id": "report_surface:4ac6a4f6f75e",
+    "kind": "report_template",
+    "module": "sale_stock",
+    "module_id": "module:7b9007010a0c",
+    "path": "addons/sale_stock/report/sale_order_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:2d812f8ea0b1",
+    "kind": "report_template",
+    "module": "sale_stock",
+    "module_id": "module:7b9007010a0c",
+    "path": "addons/sale_stock/report/stock_report_deliveryslip.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:9baae474d4c4",
+    "kind": "report_template",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "path": "addons/sale_timesheet/report/project_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:2b6e2fb70e24",
+    "kind": "report_template",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "path": "addons/sale_timesheet/report/report_timesheet_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "hr_timesheet.timesheet_table",
+      "sale_timesheet.timesheet_sale_page",
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:76ee73b9b22e",
+    "kind": "report_template",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "path": "addons/sale_timesheet/report/timesheets_analysis_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:394935063014",
+    "kind": "report_template",
+    "module": "snailmail",
+    "module_id": "module:a01933cc7d61",
+    "path": "addons/snailmail/views/report_assets.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "snailmail.report_assets_snailmail"
+    ]
+  },
+  {
+    "id": "report_surface:a6004260533a",
+    "kind": "report_asset_bundle",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "stock/static/src/scss/report_stock_reception.scss",
+      "stock/static/src/scss/report_stock_rule.scss",
+      "stock/static/src/scss/report_stockpicking_operations.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:53010d4acef1",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/package_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.label_package_template_view"
+    ]
+  },
+  {
+    "id": "report_surface:d8aad5f6fc88",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/packaging_barcode.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3de1974abbcd",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/picking_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:3c227f0bc266",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/product_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.alternative_zpl_label",
+      "stock.jewelry_zpl_label",
+      "stock.normal_zpl_label",
+      "stock.small_zpl_label"
+    ]
+  },
+  {
+    "id": "report_surface:d18a0645ed1b",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_deliveryslip.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_delivery_document",
+      "stock.stock_report_delivery_aggregated_move_lines",
+      "stock.stock_report_delivery_has_serial_move_line",
+      "stock.stock_report_delivery_no_package_section_line",
+      "stock.stock_report_delivery_package_section_line",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:928fd3e051a0",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_location_barcode.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_generic_barcode",
+      "web.basic_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:ffffee8c2d34",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_lot_barcode.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:91efe843ed05",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_package_barcode.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_package_barcode",
+      "stock.report_package_barcode_content",
+      "stock.report_package_barcode_small",
+      "web.basic_layout"
+    ]
+  },
+  {
+    "id": "report_surface:f6bdcfa9cbae",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_return_slip.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_return_slip",
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:a8b9d207a1f6",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_stock_quantity.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0c5c3674d1c2",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_stock_reception.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_reception_body",
+      "web.basic_layout",
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:c1ea6d7995c4",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_stock_rule.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_stock_rule_left_arrow",
+      "stock.report_stock_rule_line",
+      "stock.report_stock_rule_right_arrow",
+      "stock.report_stock_rule_suspension_points",
+      "stock.report_stock_rule_vertical_bar",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:581fca72149e",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_stockinventory.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:7e30fa3d3ab7",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/report_stockpicking_operations.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.report_generic_barcode",
+      "web.report_layout"
+    ]
+  },
+  {
+    "id": "report_surface:d3e75b8a7582",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/report/stock_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:6541a81dadd0",
+    "kind": "report_stylesheet",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/static/src/scss/report_stock_reception.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:329501f049b4",
+    "kind": "report_stylesheet",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/static/src/scss/report_stock_rule.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:dec2d7d8ff79",
+    "kind": "report_stylesheet",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/static/src/scss/report_stockpicking_operations.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:2b12405e25d0",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/static/src/xml/report_stock_reception.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:e7d0e2da8387",
+    "kind": "report_template",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "path": "addons/stock/views/report_stock_traceability.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "stock.assets_stock_print_report",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:92c312458846",
+    "kind": "report_template",
+    "module": "stock_account",
+    "module_id": "module:77313e48b42b",
+    "path": "addons/stock_account/report/account_invoice_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:1d1ac73928fe",
+    "kind": "report_template",
+    "module": "stock_account",
+    "module_id": "module:77313e48b42b",
+    "path": "addons/stock_account/report/stock_avco_audit_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:fcc03da4c23c",
+    "kind": "report_template",
+    "module": "stock_account",
+    "module_id": "module:77313e48b42b",
+    "path": "addons/stock_account/report/stock_valuation_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:b0b05cb87213",
+    "kind": "report_template",
+    "module": "stock_account",
+    "module_id": "module:77313e48b42b",
+    "path": "addons/stock_account/views/report_invoice.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:674cf7c575ef",
+    "kind": "report_template",
+    "module": "stock_delivery",
+    "module_id": "module:90590c3e86a0",
+    "path": "addons/stock_delivery/report/product_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c6700341b966",
+    "kind": "report_template",
+    "module": "stock_delivery",
+    "module_id": "module:90590c3e86a0",
+    "path": "addons/stock_delivery/views/report_deliveryslip.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c5bc1c9b3210",
+    "kind": "report_template",
+    "module": "stock_delivery",
+    "module_id": "module:90590c3e86a0",
+    "path": "addons/stock_delivery/views/report_package_barcode.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:fc59c8c87883",
+    "kind": "report_template",
+    "module": "stock_delivery",
+    "module_id": "module:90590c3e86a0",
+    "path": "addons/stock_delivery/views/report_shipping.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:9137e45643f9",
+    "kind": "report_template",
+    "module": "stock_fleet",
+    "module_id": "module:295055f94fb9",
+    "path": "addons/stock_fleet/report/report_picking_batch.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:76760df46ec3",
+    "kind": "report_template",
+    "module": "stock_picking_batch",
+    "module_id": "module:06c18c59e36a",
+    "path": "addons/stock_picking_batch/report/report_picking_batch.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:f927fe5706cc",
+    "kind": "report_template",
+    "module": "stock_picking_batch",
+    "module_id": "module:06c18c59e36a",
+    "path": "addons/stock_picking_batch/report/stock_picking_batch_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:392fc137b3cc",
+    "kind": "report_asset_bundle",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "path": "addons/survey/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "survey/static/src/scss/survey_reports.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c27b5e29b0cd",
+    "kind": "report_template",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "path": "addons/survey/report/survey_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:bc4791352f37",
+    "kind": "report_template",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "path": "addons/survey/report/survey_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "survey.certification_report_view_general",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:a59ad0852874",
+    "kind": "report_template",
+    "module": "test_event_full",
+    "module_id": "module:7728631d248b",
+    "path": "addons/test_event_full/views/event_registration_templates_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:dea4153f352a",
+    "kind": "report_template",
+    "module": "test_mail",
+    "module_id": "module:61a7dfbf6afc",
+    "path": "addons/test_mail/data/mail_template_data.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.external_layout",
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:f41301a38e98",
+    "kind": "report_asset_bundle",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/__manifest__.py",
+    "bundle": "web.assets_web_print",
+    "asset_paths": [
+      "web/static/src/scss/functions.scss",
+      "web/static/src/scss/primary_variables_print.scss",
+      "web/static/src/**/*.print_variables.scss",
+      [
+        "include",
+        "web.assets_backend"
+      ]
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:e9e35bbe12ff",
+    "kind": "report_asset_bundle",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "web/static/src/scss/functions.scss",
+      "web/static/src/scss/utils.scss",
+      [
+        "include",
+        "web._assets_primary_variables"
+      ],
+      [
+        "include",
+        "web._assets_secondary_variables"
+      ],
+      "web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+      [
+        "include",
+        "web._assets_helpers"
+      ],
+      [
+        "include",
+        "web._assets_backend_helpers"
+      ],
+      "web/static/src/scss/pre_variables.scss",
+      "web/static/lib/bootstrap/scss/_variables.scss",
+      "web/static/lib/bootstrap/scss/_variables-dark.scss",
+      "web/static/lib/bootstrap/scss/_maps.scss",
+      [
+        "include",
+        "web._assets_bootstrap_backend"
+      ],
+      [
+        "remove",
+        "web/static/src/scss/utilities_custom_backend.scss"
+      ],
+      [
+        "remove",
+        "web/static/src/scss/bootstrap_review_backend.scss"
+      ],
+      [
+        "after",
+        "web/static/src/scss/utilities_custom.scss",
+        "web/static/src/webclient/actions/reports/utilities_custom_report.scss"
+      ],
+      "web/static/lib/popper/popper.js",
+      "web/static/lib/bootstrap/js/dist/util/index.js",
+      "web/static/lib/bootstrap/js/dist/dom/data.js",
+      "web/static/lib/bootstrap/js/dist/dom/event-handler.js",
+      "web/static/lib/bootstrap/js/dist/dom/manipulator.js",
+      "web/static/lib/bootstrap/js/dist/dom/selector-engine.js",
+      "web/static/lib/bootstrap/js/dist/util/config.js",
+      "web/static/lib/bootstrap/js/dist/util/component-functions.js",
+      "web/static/lib/bootstrap/js/dist/util/backdrop.js",
+      "web/static/lib/bootstrap/js/dist/util/focustrap.js",
+      "web/static/lib/bootstrap/js/dist/util/sanitizer.js",
+      "web/static/lib/bootstrap/js/dist/util/scrollbar.js",
+      "web/static/lib/bootstrap/js/dist/util/swipe.js",
+      "web/static/lib/bootstrap/js/dist/util/template-factory.js",
+      "web/static/lib/bootstrap/js/dist/base-component.js",
+      "web/static/lib/bootstrap/js/dist/alert.js",
+      "web/static/lib/bootstrap/js/dist/button.js",
+      "web/static/lib/bootstrap/js/dist/carousel.js",
+      "web/static/lib/bootstrap/js/dist/collapse.js",
+      "web/static/lib/bootstrap/js/dist/dropdown.js",
+      "web/static/lib/bootstrap/js/dist/modal.js",
+      "web/static/lib/bootstrap/js/dist/offcanvas.js",
+      "web/static/lib/bootstrap/js/dist/tooltip.js",
+      "web/static/lib/bootstrap/js/dist/popover.js",
+      "web/static/lib/bootstrap/js/dist/scrollspy.js",
+      "web/static/lib/bootstrap/js/dist/tab.js",
+      "web/static/lib/bootstrap/js/dist/toast.js",
+      "base/static/src/css/description.css",
+      "web/static/src/libs/fontawesome/css/font-awesome.css",
+      "web/static/src/scss/fontawesome_overridden.scss",
+      "web/static/lib/odoo_ui_icons/*",
+      "web/static/fonts/fonts.scss",
+      "web/static/src/webclient/actions/reports/bootstrap_review_report.scss",
+      "web/static/src/webclient/actions/reports/report.scss",
+      "web/static/src/webclient/actions/reports/report_tables.scss",
+      "web/static/src/webclient/actions/reports/layout_assets/layout_*.scss",
+      "web/static/asset_styles_company_report.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:ce82baf2d008",
+    "kind": "report_asset_bundle",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/__manifest__.py",
+    "bundle": "web.report_assets_pdf",
+    "asset_paths": [
+      "web/static/src/webclient/actions/reports/reset.min.css"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0159cfe4b9f4",
+    "kind": "report_template",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/data/report_layout.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d9d614a7a62e",
+    "kind": "report_template",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/static/src/views/view_components/report_view_measures.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:18507cd45158",
+    "kind": "report_template",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/static/src/webclient/actions/reports/report_action.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:7162ca36ca4d",
+    "kind": "report_stylesheet",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/static/src/webclient/actions/reports/report_tables.scss",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:b9f0efea4458",
+    "kind": "report_template",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "path": "addons/web/views/report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 1,
+    "template_calls": [
+      "web.address_layout",
+      "web.external_layout",
+      "web.external_layout_standard",
+      "web.html_container",
+      "web.html_preview_container",
+      "web.internal_layout",
+      "web.report_assets_common",
+      "web.report_assets_pdf",
+      "web.report_invoice_wizard_preview",
+      "web.report_layout",
+      "web.report_preview_layout",
+      "{{company.external_report_layout_id.sudo().key}}"
+    ]
+  },
+  {
+    "id": "report_surface:362d9af930be",
+    "kind": "report_template",
+    "module": "website_crm_partner_assign",
+    "module_id": "module:6bb2b90e1c24",
+    "path": "addons/website_crm_partner_assign/report/crm_partner_report_view.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:d7b65a2c2e1e",
+    "kind": "report_asset_bundle",
+    "module": "website_event_exhibitor",
+    "module_id": "module:049c9213c45d",
+    "path": "addons/website_event_exhibitor/__manifest__.py",
+    "bundle": "web.report_assets_common",
+    "asset_paths": [
+      "/website_event_exhibitor/static/src/scss/event_full_page_ticket_report.scss"
+    ],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:11e9d28d8b7c",
+    "kind": "report_template",
+    "module": "website_event_exhibitor",
+    "module_id": "module:049c9213c45d",
+    "path": "addons/website_event_exhibitor/report/website_event_exhibitor_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:a48c81cf2dc9",
+    "kind": "report_template",
+    "module": "website_event_exhibitor",
+    "module_id": "module:049c9213c45d",
+    "path": "addons/website_event_exhibitor/report/website_event_exhibitor_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:0e64fdcf7ef9",
+    "kind": "report_template",
+    "module": "website_event_sale",
+    "module_id": "module:1d0da1fd4e55",
+    "path": "addons/website_event_sale/report/event_sale_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:feaf41b440be",
+    "kind": "report_template",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "path": "addons/website_sale/report/sale_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:2f5c985ba696",
+    "kind": "report_template",
+    "module": "website_sale_slides",
+    "module_id": "module:c408ebcc4b43",
+    "path": "addons/website_sale_slides/report/sale_report_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:95fba097719d",
+    "kind": "report_template",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "path": "odoo/addons/base/data/report_paperformat_data.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:c7282783fe6a",
+    "kind": "report_template",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "path": "odoo/addons/base/report/ir_model_report.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:006f1652fc2e",
+    "kind": "report_template",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "path": "odoo/addons/base/report/ir_model_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.html_container"
+    ]
+  },
+  {
+    "id": "report_surface:6e289256cea1",
+    "kind": "report_template",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "path": "odoo/addons/base/report/ir_module_report_templates.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": [
+      "web.html_container",
+      "web.internal_layout"
+    ]
+  },
+  {
+    "id": "report_surface:9e24a43425b6",
+    "kind": "report_template",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "path": "odoo/addons/base/report/ir_module_reports.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:3b09c2e382a3",
+    "kind": "report_stylesheet",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "path": "odoo/addons/base/report/mako_template.css",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  },
+  {
+    "id": "report_surface:4064b0540477",
+    "kind": "report_template",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "path": "odoo/addons/base/views/report_paperformat_views.xml",
+    "bundle": null,
+    "asset_paths": [],
+    "inline_style_count": 0,
+    "template_calls": []
+  }
+]

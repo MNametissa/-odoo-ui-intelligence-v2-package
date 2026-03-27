@@ -1,0 +1,373 @@
+[
+  {
+    "id": "finding:e653cdf32d40",
+    "kind": "change_surface",
+    "title": "global_recolor",
+    "summary": "Global recoloring and removal of residual Odoo color traces.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:793f75cfb224",
+    "kind": "change_surface",
+    "title": "theme_switcher",
+    "summary": "Runtime or build-time theme switching across backend and frontend surfaces.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:0dd6862ebca4",
+    "kind": "change_surface",
+    "title": "shell_navigation_sidebar",
+    "summary": "Shell redesign, sidebar insertion, top navigation replacement, and systray alignment.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:6bbb301bcfb6",
+    "kind": "change_surface",
+    "title": "spacing_normalization",
+    "summary": "Normalization of spacing, density, sizing, and layout rhythm.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:3af645265288",
+    "kind": "change_surface",
+    "title": "border_radius_cleanup",
+    "summary": "Cleanup of border, radius, and shadow consistency.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:87711d69687d",
+    "kind": "change_surface",
+    "title": "hover_focus_state_cleanup",
+    "summary": "State harmonization for hover, focus, active, selected, disabled, and readonly/edit states.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:042e35068324",
+    "kind": "change_surface",
+    "title": "cross_app_harmonization",
+    "summary": "Shared UI normalization across app-specific divergences and override-heavy modules.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:a8ae2551fdb0",
+    "kind": "change_surface",
+    "title": "report_print_restyling",
+    "summary": "Printed and PDF report restyling across QWeb layouts, report assets, and print-specific CSS.",
+    "path_count": 40
+  },
+  {
+    "id": "finding:103e4a53a059",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #FFFFFF appears 205 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:e0cbe8482b09",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #fff appears 181 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:585d5ce34cb5",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #ffffff appears 162 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:b9b4f9431ac2",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #000000 appears 155 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:f31d2a04a702",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #875A7B appears 129 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:c0911d613034",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #000 appears 114 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:88663eda9392",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #454748 appears 93 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:b43b849e4f6d",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #FF0000 appears 37 times.",
+    "path_count": 17
+  },
+  {
+    "id": "finding:9d9a54b15d84",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #ff0000 appears 37 times.",
+    "path_count": 9
+  },
+  {
+    "id": "finding:895e2e70bff4",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #eb6d00 appears 37 times.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:bb9e1ce5af00",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #212529 appears 36 times.",
+    "path_count": 14
+  },
+  {
+    "id": "finding:b3ff27659cf8",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #0074d9 appears 36 times.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:caeb119e2900",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #F1F1F1 appears 34 times.",
+    "path_count": 20
+  },
+  {
+    "id": "finding:0acabfd62a04",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #0d6efd appears 32 times.",
+    "path_count": 4
+  },
+  {
+    "id": "finding:9ee54775f16f",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #374151 appears 30 times.",
+    "path_count": 9
+  },
+  {
+    "id": "finding:c23b3c425863",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #c4e4ff appears 29 times.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:38a99e093d12",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #ffe1c8 appears 29 times.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:022feb1912ee",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #495057 appears 27 times.",
+    "path_count": 7
+  },
+  {
+    "id": "finding:4ecd8895b602",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #6c757d appears 26 times.",
+    "path_count": 7
+  },
+  {
+    "id": "finding:75259a8dae20",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #dee2e6 appears 25 times.",
+    "path_count": 10
+  },
+  {
+    "id": "finding:9e6a01ed431d",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #999999 appears 25 times.",
+    "path_count": 8
+  },
+  {
+    "id": "finding:d8f249c89513",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #FFF appears 25 times.",
+    "path_count": 14
+  },
+  {
+    "id": "finding:cc85cd053e33",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #4EA7F2 appears 24 times.",
+    "path_count": 3
+  },
+  {
+    "id": "finding:b436fc6079c4",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #676F7B appears 23 times.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:cc1f8f943744",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #444 appears 23 times.",
+    "path_count": 3
+  },
+  {
+    "id": "finding:0ddf5757ec89",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #111827 appears 22 times.",
+    "path_count": 11
+  },
+  {
+    "id": "finding:bada40e99524",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #E7E9ED appears 21 times.",
+    "path_count": 6
+  },
+  {
+    "id": "finding:174f3e78ff10",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #ddd appears 21 times.",
+    "path_count": 10
+  },
+  {
+    "id": "finding:6f5ad02fdc54",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #f8f9fa appears 21 times.",
+    "path_count": 5
+  },
+  {
+    "id": "finding:2c05c9d3dee1",
+    "kind": "trap",
+    "title": "hardcoded_color_residue",
+    "summary": "Raw color #333333 appears 20 times.",
+    "path_count": 4
+  },
+  {
+    "id": "finding:66242dee3526",
+    "kind": "trap",
+    "title": "state_asymmetry",
+    "summary": "Hover state coverage significantly exceeds focus-state coverage.",
+    "path_count": 21
+  },
+  {
+    "id": "finding:91cb653b8dc8",
+    "kind": "trap",
+    "title": "cross_app_divergence",
+    "summary": "638 modules expose frontend-relevant surfaces, increasing harmonization risk.",
+    "path_count": 25
+  },
+  {
+    "id": "finding:f7ac377c2edd",
+    "kind": "trap",
+    "title": "report_print_hotspot",
+    "summary": "2 report template files contain inline style blocks or preview-only CSS.",
+    "path_count": 2
+  },
+  {
+    "id": "finding:c1a6c0c757b2",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_account_views.xml targeting analytic.view_account_analytic_account_form.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:4166edb4feb7",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_account_views.xml targeting analytic.view_account_analytic_account_list.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:5a33aa646ec0",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_distribution_model_views.xml targeting analytic.account_analytic_distribution_model_tree_view.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:5d9c50c827ac",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_distribution_model_views.xml targeting analytic.account_analytic_distribution_model_form_view.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:afad7c04e6c3",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_form.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:a7d7869ac8d6",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_tree.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:823415029e81",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_filter.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:f6973682c456",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_pivot.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:ce2da5f70929",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_plan_views.xml targeting analytic.account_analytic_plan_form_view.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:05ed55d5eeca",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account_move_line_view_kanban.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:8523552c7707",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_move_line_tree.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:99220dee145a",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_move_tree.",
+    "path_count": 1
+  }
+]

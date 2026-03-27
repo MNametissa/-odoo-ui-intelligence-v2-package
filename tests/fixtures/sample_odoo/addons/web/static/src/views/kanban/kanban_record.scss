@@ -1,0 +1,9 @@
+.o_kanban_record {
+    .o_attachment_image > img {
+        border-radius: var(--Attachment-Image-border-radius, #{$border-radius});
+    }
+
+    &.o-kanban-button-new {
+        border-radius: 0;
+    }
+}

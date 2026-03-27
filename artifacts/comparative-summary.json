@@ -1,0 +1,277 @@
+{
+  "available": true,
+  "csv_catalogs": [
+    {
+      "name": "app-interface.csv",
+      "rows": 30,
+      "columns": [
+        "No",
+        "Category",
+        "Issue",
+        "Keywords",
+        "Platform",
+        "Description",
+        "Do",
+        "Don't",
+        "Code Example Good",
+        "Code Example Bad",
+        "Severity"
+      ]
+    },
+    {
+      "name": "charts.csv",
+      "rows": 25,
+      "columns": [
+        "No",
+        "Data Type",
+        "Keywords",
+        "Best Chart Type",
+        "Secondary Options",
+        "When to Use",
+        "When NOT to Use",
+        "Data Volume Threshold",
+        "Color Guidance",
+        "Accessibility Grade",
+        "Accessibility Notes",
+        "A11y Fallback",
+        "Library Recommendation",
+        "Interactive Level"
+      ]
+    },
+    {
+      "name": "colors.csv",
+      "rows": 161,
+      "columns": [
+        "No",
+        "Product Type",
+        "Primary",
+        "On Primary",
+        "Secondary",
+        "On Secondary",
+        "Accent",
+        "On Accent",
+        "Background",
+        "Foreground",
+        "Card",
+        "Card Foreground",
+        "Muted",
+        "Muted Foreground",
+        "Border",
+        "Destructive",
+        "On Destructive",
+        "Ring",
+        "Notes"
+      ]
+    },
+    {
+      "name": "design.csv",
+      "rows": 1601,
+      "columns": [
+        "Bauhaus（包豪斯）"
+      ]
+    },
+    {
+      "name": "draft.csv",
+      "rows": 1602,
+      "columns": [
+        "# NOTE: 此文件仅作为设计备份/参考文档，当前搜索引擎与 CLI 不会读取或执行本文件内容。"
+      ]
+    },
+    {
+      "name": "google-fonts.csv",
+      "rows": 1923,
+      "columns": [
+        "Family",
+        "Category",
+        "Stroke",
+        "Classifications",
+        "Keywords",
+        "Styles",
+        "Variable Axes",
+        "Subsets",
+        "Designers",
+        "Popularity Rank",
+        "Trending Rank",
+        "Is Noto",
+        "Date Added",
+        "Last Modified",
+        "Google Fonts URL"
+      ]
+    },
+    {
+      "name": "icons.csv",
+      "rows": 105,
+      "columns": [
+        "No",
+        "Category",
+        "Icon Name",
+        "Keywords",
+        "Library",
+        "Import Code",
+        "Usage",
+        "Best For",
+        "Style"
+      ]
+    },
+    {
+      "name": "landing.csv",
+      "rows": 34,
+      "columns": [
+        "No",
+        "Pattern Name",
+        "Keywords",
+        "Section Order",
+        "Primary CTA Placement",
+        "Color Strategy",
+        "Recommended Effects",
+        "Conversion Optimization"
+      ]
+    },
+    {
+      "name": "products.csv",
+      "rows": 161,
+      "columns": [
+        "No",
+        "Product Type",
+        "Keywords",
+        "Primary Style Recommendation",
+        "Secondary Styles",
+        "Landing Page Pattern",
+        "Dashboard Style (if applicable)",
+        "Color Palette Focus",
+        "Key Considerations"
+      ]
+    },
+    {
+      "name": "react-performance.csv",
+      "rows": 44,
+      "columns": [
+        "No",
+        "Category",
+        "Issue",
+        "Keywords",
+        "Platform",
+        "Description",
+        "Do",
+        "Don't",
+        "Code Example Good",
+        "Code Example Bad",
+        "Severity"
+      ]
+    },
+    {
+      "name": "styles.csv",
+      "rows": 84,
+      "columns": [
+        "No",
+        "Style Category",
+        "Type",
+        "Keywords",
+        "Primary Colors",
+        "Secondary Colors",
+        "Effects & Animation",
+        "Best For",
+        "Do Not Use For",
+        "Light Mode ✓",
+        "Dark Mode ✓",
+        "Performance",
+        "Accessibility",
+        "Mobile-Friendly",
+        "Conversion-Focused",
+        "Framework Compatibility",
+        "Era/Origin",
+        "Complexity",
+        "AI Prompt Keywords",
+        "CSS/Technical Keywords",
+        "Implementation Checklist",
+        "Design System Variables"
+      ]
+    },
+    {
+      "name": "typography.csv",
+      "rows": 73,
+      "columns": [
+        "No",
+        "Font Pairing Name",
+        "Category",
+        "Heading Font",
+        "Body Font",
+        "Mood/Style Keywords",
+        "Best For",
+        "Google Fonts URL",
+        "CSS Import",
+        "Tailwind Config",
+        "Notes"
+      ]
+    },
+    {
+      "name": "ui-reasoning.csv",
+      "rows": 161,
+      "columns": [
+        "No",
+        "UI_Category",
+        "Recommended_Pattern",
+        "Style_Priority",
+        "Color_Mood",
+        "Typography_Mood",
+        "Key_Effects",
+        "Decision_Rules",
+        "Anti_Patterns",
+        "Severity"
+      ]
+    },
+    {
+      "name": "ux-guidelines.csv",
+      "rows": 99,
+      "columns": [
+        "No",
+        "Category",
+        "Issue",
+        "Platform",
+        "Description",
+        "Do",
+        "Don't",
+        "Code Example Good",
+        "Code Example Bad",
+        "Severity"
+      ]
+    }
+  ],
+  "scripts": [
+    "src/ui-ux-pro-max/scripts/core.py",
+    "src/ui-ux-pro-max/scripts/design_system.py",
+    "src/ui-ux-pro-max/scripts/search.py"
+  ],
+  "cli_files": [
+    "cli/src/commands/init.ts",
+    "cli/src/commands/update.ts",
+    "cli/src/commands/versions.ts",
+    "cli/src/index.ts",
+    "cli/src/types/index.ts",
+    "cli/src/utils/detect.ts",
+    "cli/src/utils/extract.ts",
+    "cli/src/utils/github.ts",
+    "cli/src/utils/logger.ts",
+    "cli/src/utils/template.ts"
+  ],
+  "useful_ideas": [
+    "Searchable intelligence tables are a strong pattern for repeatable UI reasoning.",
+    "Portable installer and update CLI shape should be mirrored for future registry refreshes.",
+    "Decision-engine framing is useful when paired with real source-derived evidence."
+  ],
+  "insufficiencies": [
+    "It does not reverse-engineer a live application codebase or map cross-layer dependencies.",
+    "It lacks view inheritance, asset override, selector hotspot, and residue-trap analysis.",
+    "Its reasoning is category-driven rather than source-trace-driven, which is insufficient for Odoo UI transformations."
+  ],
+  "absorb": [
+    "Portable CLI/update flow",
+    "Search-friendly data catalogs",
+    "Decision summaries for human/agent consumption"
+  ],
+  "reject": [
+    "Static style advice as a substitute for source-grounded Odoo mapping",
+    "Framework-agnostic conclusions without layer evidence"
+  ],
+  "headline": "# [UI UX Pro Max](https://uupm.cc)"
+}

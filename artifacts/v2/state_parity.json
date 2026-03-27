@@ -1,0 +1,10 @@
+{
+  "scope": "all",
+  "checked_components": 1,
+  "failures": [],
+  "summary": {
+    "ok": 1,
+    "with_gaps": 0,
+    "high_severity": 0
+  }
+}

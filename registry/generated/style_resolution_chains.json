@@ -1,0 +1,569 @@
+[
+  {
+    "id": "style_chain:c44ad851bb04",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "family": "navbar.desktop",
+    "metric": "height",
+    "steps": [
+      "$o-navbar-height in navbar.variables.scss",
+      "--o-navbar-height printed in navbar.scss",
+      ".o_main_navbar height uses var(--o-navbar-height)"
+    ]
+  },
+  {
+    "id": "style_chain:d33fdd7b9e5c",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "family": "navbar.desktop",
+    "metric": "entry_border_radius",
+    "steps": [
+      "$o-navbar-entry-border-radius in navbar.variables.scss",
+      "%-main-navbar-entry-base border-radius uses $o-navbar-entry-border-radius"
+    ]
+  },
+  {
+    "id": "style_chain:0c0ecd4e8fdf",
+    "metric_id": "resolved_metric:0c0ecd4e8fdf",
+    "family": "navbar.desktop",
+    "metric": "padding_vertical",
+    "steps": [
+      "$o-navbar-padding-v declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:36a1de5a6a75",
+    "metric_id": "resolved_metric:36a1de5a6a75",
+    "family": "navbar.desktop",
+    "metric": "entry_padding_horizontal",
+    "steps": [
+      "$o-navbar-entry-padding-h declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:a78db60bc5af",
+    "metric_id": "resolved_metric:a78db60bc5af",
+    "family": "navbar.desktop",
+    "metric": "entry_font_size",
+    "steps": [
+      "$o-navbar-entry-font-size declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:14ba2c0439f9",
+    "metric_id": "resolved_metric:14ba2c0439f9",
+    "family": "navbar.desktop",
+    "metric": "entry_color",
+    "steps": [
+      "$o-navbar-entry-color declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:3e0a4077bbd9",
+    "metric_id": "resolved_metric:3e0a4077bbd9",
+    "family": "navbar.desktop",
+    "metric": "entry_color_hover",
+    "steps": [
+      "$o-navbar-entry-color--hover declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:69ab9471caa5",
+    "metric_id": "resolved_metric:69ab9471caa5",
+    "family": "navbar.desktop",
+    "metric": "entry_background_hover",
+    "steps": [
+      "$o-navbar-entry-bg--hover declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:c795de4491cf",
+    "metric_id": "resolved_metric:c795de4491cf",
+    "family": "navbar.desktop",
+    "metric": "background",
+    "steps": [
+      "$o-navbar-background declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:cf7bf0178d7a",
+    "metric_id": "resolved_metric:cf7bf0178d7a",
+    "family": "navbar.desktop",
+    "metric": "border_bottom",
+    "steps": [
+      "$o-navbar-border-bottom declared in navbar.variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:0ff2d4839d18",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "family": "navbar.desktop",
+    "metric": "padding_top",
+    "steps": [
+      "padding-top declaration parsed for selector containing .o_main_navbar",
+      "tinycss2 extracted value $o-navbar-padding-v"
+    ]
+  },
+  {
+    "id": "style_chain:453670b7b994",
+    "metric_id": "resolved_metric:453670b7b994",
+    "family": "navbar.desktop",
+    "metric": "padding_bottom",
+    "steps": [
+      "padding-bottom declaration parsed for selector containing .o_main_navbar",
+      "tinycss2 extracted value $o-navbar-padding-v"
+    ]
+  },
+  {
+    "id": "style_chain:15a251e9c3e2",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "family": "navbar.desktop",
+    "metric": "background_runtime_rule",
+    "steps": [
+      "background declaration parsed for selector containing .o_main_navbar",
+      "tinycss2 extracted value $o-navbar-background"
+    ]
+  },
+  {
+    "id": "style_chain:07e5fb4bb7aa",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "family": "navbar.desktop",
+    "metric": "font_size_runtime_rule",
+    "steps": [
+      "font-size declaration parsed for selector containing .o_main_navbar",
+      "tinycss2 extracted value $o-navbar-font-size"
+    ]
+  },
+  {
+    "id": "style_chain:3e8d0940e9d9",
+    "metric_id": "resolved_metric:3e8d0940e9d9",
+    "family": "card.bootstrap",
+    "metric": "radius",
+    "steps": [
+      "$o-border-radius declared in primary_variables.scss",
+      "$border-radius aliases set in bootstrap_overridden.scss",
+      "$card-border-radius resolves from Bootstrap variable layer"
+    ]
+  },
+  {
+    "id": "style_chain:caf4b63511f8",
+    "metric_id": "resolved_metric:caf4b63511f8",
+    "family": "card.bootstrap",
+    "metric": "radius_sm",
+    "steps": [
+      "$o-border-radius-sm declared in primary_variables.scss",
+      "$border-radius aliases set in bootstrap_overridden.scss",
+      "$card-border-radius resolves from Bootstrap variable layer"
+    ]
+  },
+  {
+    "id": "style_chain:5f636b54adbc",
+    "metric_id": "resolved_metric:5f636b54adbc",
+    "family": "card.bootstrap",
+    "metric": "radius_lg",
+    "steps": [
+      "$o-border-radius-lg declared in primary_variables.scss",
+      "$border-radius aliases set in bootstrap_overridden.scss",
+      "$card-border-radius resolves from Bootstrap variable layer"
+    ]
+  },
+  {
+    "id": "style_chain:c61933ceab82",
+    "metric_id": "resolved_metric:c61933ceab82",
+    "family": "input.base",
+    "metric": "padding_y_compact",
+    "steps": [
+      "$o-input-padding-y declared in primary_variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:32cb1b163684",
+    "metric_id": "resolved_metric:32cb1b163684",
+    "family": "input.base",
+    "metric": "padding_x_compact",
+    "steps": [
+      "$o-input-padding-x declared in primary_variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:43e03c88e9d0",
+    "metric_id": "resolved_metric:43e03c88e9d0",
+    "family": "input.base",
+    "metric": "background_token",
+    "steps": [
+      "$o-input-bg declared in primary_variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:5d7a3e56dbcd",
+    "metric_id": "resolved_metric:5d7a3e56dbcd",
+    "family": "input.base",
+    "metric": "required_border_color",
+    "steps": [
+      "$o-input-border-required declared in primary_variables.scss"
+    ]
+  },
+  {
+    "id": "style_chain:b7c8587a5d27",
+    "metric_id": "resolved_metric:b7c8587a5d27",
+    "family": "dialog.modal",
+    "metric": "radius",
+    "steps": [
+      "$modal-content-border-radius declared in bootstrap_overridden.scss"
+    ]
+  },
+  {
+    "id": "style_chain:cc5a4940d785",
+    "metric_id": "resolved_metric:cc5a4940d785",
+    "family": "popover.default",
+    "metric": "radius",
+    "steps": [
+      "$popover-border-radius declared in bootstrap_overridden.scss"
+    ]
+  },
+  {
+    "id": "style_chain:b478a8d64f2d",
+    "metric_id": "resolved_metric:b478a8d64f2d",
+    "family": "input.base",
+    "metric": "padding_y",
+    "steps": [
+      "$input-btn-padding-y declared in bootstrap_overridden.scss",
+      "Bootstrap input/button shared padding variable."
+    ]
+  },
+  {
+    "id": "style_chain:3de0e8424399",
+    "metric_id": "resolved_metric:3de0e8424399",
+    "family": "input.base",
+    "metric": "padding_x",
+    "steps": [
+      "$input-btn-padding-x declared in bootstrap_overridden.scss",
+      "Bootstrap input/button shared padding variable."
+    ]
+  },
+  {
+    "id": "style_chain:048d93b64a71",
+    "metric_id": "resolved_metric:048d93b64a71",
+    "family": "input.base",
+    "metric": "padding_y_sm",
+    "steps": [
+      "$input-btn-padding-y-sm declared in bootstrap_overridden.scss",
+      "Bootstrap input/button shared padding variable."
+    ]
+  },
+  {
+    "id": "style_chain:0ff7d14acf65",
+    "metric_id": "resolved_metric:0ff7d14acf65",
+    "family": "input.base",
+    "metric": "padding_x_sm",
+    "steps": [
+      "$input-btn-padding-x-sm declared in bootstrap_overridden.scss",
+      "Bootstrap input/button shared padding variable."
+    ]
+  },
+  {
+    "id": "style_chain:852dea411bb6",
+    "metric_id": "resolved_metric:852dea411bb6",
+    "family": "input.base",
+    "metric": "padding_y_lg",
+    "steps": [
+      "$input-btn-padding-y-lg declared in bootstrap_overridden.scss",
+      "Bootstrap input/button shared padding variable."
+    ]
+  },
+  {
+    "id": "style_chain:4a7355acb8ba",
+    "metric_id": "resolved_metric:4a7355acb8ba",
+    "family": "input.base",
+    "metric": "padding_x_lg",
+    "steps": [
+      "$input-btn-padding-x-lg declared in bootstrap_overridden.scss",
+      "Bootstrap input/button shared padding variable."
+    ]
+  },
+  {
+    "id": "style_chain:f138caca8e2c",
+    "metric_id": "resolved_metric:f138caca8e2c",
+    "family": "button.base",
+    "metric": "font_weight",
+    "steps": [
+      "$btn-font-weight declared in bootstrap_overridden.scss"
+    ]
+  },
+  {
+    "id": "style_chain:538f58a2b2c9",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "family": "button.base",
+    "metric": "border_radius",
+    "steps": [
+      "$btn-border-radius-lg declared in bootstrap_overridden.scss"
+    ]
+  },
+  {
+    "id": "style_chain:733edcc21da2",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "family": "card.form_sheet",
+    "metric": "radius",
+    "steps": [
+      "--formView-sheet-border-radius defaults to 0 in form controller",
+      "card.form_sheet mobile/base radius falls back to 0"
+    ]
+  },
+  {
+    "id": "style_chain:fd7da0addd1e",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "family": "card.form_sheet",
+    "metric": "radius",
+    "steps": [
+      "--formView-sheet-border-radius-md resolves to $border-radius",
+      "md+ form sheet uses the shared Bootstrap/Odoo radius token"
+    ]
+  },
+  {
+    "id": "style_chain:bc5ebac0a340",
+    "metric_id": "resolved_metric:bc5ebac0a340",
+    "family": "card.kanban_record",
+    "metric": "attachment_image_radius",
+    "steps": [
+      "Attachment image border radius falls back to $border-radius"
+    ]
+  },
+  {
+    "id": "style_chain:400685e94d78",
+    "metric_id": "resolved_metric:400685e94d78",
+    "family": "card.kanban_record",
+    "metric": "new_button_radius",
+    "steps": [
+      "o-kanban-button-new explicitly sets border-radius: 0"
+    ]
+  },
+  {
+    "id": "style_chain:e74e31d3e840",
+    "metric_id": "resolved_metric:e74e31d3e840",
+    "family": "card.pos_product",
+    "metric": "image_top_radius",
+    "steps": [
+      "POS product card top image uses $border-radius-lg on top corners"
+    ]
+  },
+  {
+    "id": "style_chain:a008e6bf1b95",
+    "metric_id": "resolved_metric:a008e6bf1b95",
+    "family": "card.pos_product",
+    "metric": "image_top_left_radius",
+    "steps": [
+      "POS product card top-left radius uses $border-radius-lg"
+    ]
+  },
+  {
+    "id": "style_chain:aa96c05ce4b5",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "family": "control_panel.default",
+    "metric": "border_bottom",
+    "steps": [
+      "border-bottom declaration parsed for selector containing .o_control_panel",
+      "tinycss2 extracted value var(--ControlPanel-border-bottom, #{$o-control-panel-border-bottom})"
+    ]
+  },
+  {
+    "id": "style_chain:81e25e2c60a3",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "family": "control_panel.default",
+    "metric": "background_color",
+    "steps": [
+      "background-color declaration parsed for selector containing .o_control_panel",
+      "tinycss2 extracted value $o-control-panel-background-color"
+    ]
+  },
+  {
+    "id": "style_chain:c899c0c8c7f5",
+    "metric_id": "resolved_metric:c899c0c8c7f5",
+    "family": "search_view.default",
+    "metric": "background_color",
+    "steps": [
+      "background-color declaration parsed for selector containing .o_searchview",
+      "tinycss2 extracted value var(--SearchBar-background-color)"
+    ]
+  },
+  {
+    "id": "style_chain:7ebbbc2cd744",
+    "metric_id": "resolved_metric:7ebbbc2cd744",
+    "family": "search_view.default",
+    "metric": "border",
+    "steps": [
+      "border declaration parsed for selector containing .o_searchview",
+      "tinycss2 extracted value $input-border-width solid $border-color"
+    ]
+  },
+  {
+    "id": "style_chain:5710609b948b",
+    "metric_id": "resolved_metric:5710609b948b",
+    "family": "dropdown.menu",
+    "metric": "font_size",
+    "steps": [
+      "font-size declaration parsed for selector containing .o-dropdown--menu",
+      "tinycss2 extracted value $dropdown-font-size"
+    ]
+  },
+  {
+    "id": "style_chain:9d63e1fed56d",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "family": "dropdown.menu",
+    "metric": "margin_top",
+    "steps": [
+      "margin-top declaration parsed for selector containing .o-dropdown--menu",
+      "tinycss2 extracted value var(--Dropdown_menu-margin-y, #{map-get($spacers, 1)})"
+    ]
+  },
+  {
+    "id": "style_chain:bbdeebfaf43a",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "family": "dropdown.menu",
+    "metric": "margin_bottom",
+    "steps": [
+      "margin-bottom declaration parsed for selector containing .o-dropdown--menu",
+      "tinycss2 extracted value var(--Dropdown_menu-margin-y, #{map-get($spacers, 1)})"
+    ]
+  },
+  {
+    "id": "style_chain:3beeb3fe9658",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "family": "button.base",
+    "metric": "focus_hover_box_shadow",
+    "steps": [
+      "box-shadow declaration parsed for selector containing .btn:focus:hover",
+      "tinycss2 extracted value none"
+    ]
+  },
+  {
+    "id": "style_chain:5555333c36fe",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "family": "input.base",
+    "metric": "border_bottom_width",
+    "steps": [
+      "border-width declaration parsed for selector containing .o_input",
+      "tinycss2 extracted value 0 0 $input-border-width 0"
+    ]
+  },
+  {
+    "id": "style_chain:f2c517ceba5f",
+    "metric_id": "resolved_metric:f2c517ceba5f",
+    "family": "input.base",
+    "metric": "padding",
+    "steps": [
+      "padding declaration parsed for selector containing .o_input",
+      "tinycss2 extracted value $o-input-padding-y $o-input-padding-x"
+    ]
+  },
+  {
+    "id": "style_chain:3216abae2c13",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "family": "input.base",
+    "metric": "background_color",
+    "steps": [
+      "background-color declaration parsed for selector containing .o_input",
+      "tinycss2 extracted value var(--o-input-background-color, #{$input-bg})"
+    ]
+  },
+  {
+    "id": "style_chain:78101f32bdca",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "family": "report.layout",
+    "metric": "font_family",
+    "steps": [
+      "$o-default-report-font declared in report.scss"
+    ]
+  },
+  {
+    "id": "style_chain:f4f2d357eef1",
+    "metric_id": "resolved_metric:f4f2d357eef1",
+    "family": "report.layout",
+    "metric": "margin_token",
+    "steps": [
+      "$o-default-report-margins declared in report.scss"
+    ]
+  },
+  {
+    "id": "style_chain:63132288161b",
+    "metric_id": "resolved_metric:63132288161b",
+    "family": "report.page",
+    "metric": "padding_x",
+    "steps": [
+      "$container-padding-x declared in bootstrap_overridden_report.scss"
+    ]
+  },
+  {
+    "id": "style_chain:f931df17a8d4",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "family": "report.page",
+    "metric": "font_size",
+    "steps": [
+      "$font-size-base declared in bootstrap_overridden_report.scss"
+    ]
+  },
+  {
+    "id": "style_chain:79cc16ee6cd4",
+    "metric_id": "resolved_metric:79cc16ee6cd4",
+    "family": "report.page",
+    "metric": "border_radius_lg",
+    "steps": [
+      "$border-radius-lg declared in bootstrap_overridden_report.scss"
+    ]
+  },
+  {
+    "id": "style_chain:29312db88f58",
+    "metric_id": "resolved_metric:29312db88f58",
+    "family": "report.page",
+    "metric": "table_cell_padding_y",
+    "steps": [
+      "$table-cell-padding-y declared in bootstrap_overridden_report.scss"
+    ]
+  },
+  {
+    "id": "style_chain:ff5e60b47450",
+    "metric_id": "resolved_metric:ff5e60b47450",
+    "family": "report.page",
+    "metric": "table_cell_padding_x",
+    "steps": [
+      "$table-cell-padding-x declared in bootstrap_overridden_report.scss"
+    ]
+  },
+  {
+    "id": "style_chain:98009bf3585a",
+    "metric_id": "resolved_metric:98009bf3585a",
+    "family": "report.layout",
+    "metric": "padding",
+    "steps": [
+      "padding declaration parsed for selector containing .o_body_html, .o_body_pdf.o_css_margins",
+      "tinycss2 extracted value 0 $o-default-report-margins"
+    ]
+  },
+  {
+    "id": "style_chain:cabb204dc74d",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "family": "report.layout",
+    "metric": "line_height",
+    "steps": [
+      "line-height declaration parsed for selector containing body",
+      "tinycss2 extracted value 1.5"
+    ]
+  },
+  {
+    "id": "style_chain:39a4d3fe33b9",
+    "metric_id": "resolved_metric:39a4d3fe33b9",
+    "family": "report.page",
+    "metric": "button_radius",
+    "steps": [
+      "border-radius declaration parsed for selector containing .btn",
+      "tinycss2 extracted value 0.25rem"
+    ]
+  },
+  {
+    "id": "style_chain:dd0db6860f74",
+    "metric_id": "resolved_metric:dd0db6860f74",
+    "family": "report.page",
+    "metric": "button_font_size",
+    "steps": [
+      "font-size declaration parsed for selector containing .btn",
+      "tinycss2 extracted value #{$btn-font-size}"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "breakpoint_profile:83d6311e87d4",
+    "name": "mobile",
+    "description": "Base/mobile styles before md breakpoint promotion."
+  },
+  {
+    "id": "breakpoint_profile:a194cb734524",
+    "name": "md_up",
+    "description": "Styles active at md and above."
+  },
+  {
+    "id": "breakpoint_profile:1405df66cbe2",
+    "name": "base",
+    "description": "Styles shared across breakpoints unless overridden."
+  }
+]

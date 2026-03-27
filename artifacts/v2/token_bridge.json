@@ -1,0 +1,93 @@
+{
+  "candidate_tokens": [
+    {
+      "id": "token_candidate:be148d9b6f0e",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#FFFFFF",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:61ff39149147",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#fff",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:a343dcf02152",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#ffffff",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:d4c3487dbe1a",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#000000",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:e76da1a991c7",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#875A7B",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:83799b98fa96",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#000",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:9753b404727c",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#454748",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:9d8c7a869fc2",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#FF0000",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:638080d965c6",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#ff0000",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:9208975b314a",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#eb6d00",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:c3007d5d29fb",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#212529",
+      "occurrence_count": 1
+    },
+    {
+      "id": "token_candidate:1657a61cfb23",
+      "bucket": "surface",
+      "token": "surface.color",
+      "value": "#0074d9",
+      "occurrence_count": 1
+    }
+  ],
+  "risky_hardcodes": [],
+  "notes": [
+    "Adopt semantic tokens before scenario-specific restyling. Shell, surface, feedback, control, and report buckets should remain independent.",
+    "Treat report and print surfaces as separate token consumers to avoid false success during backend-only recolors."
+  ]
+}

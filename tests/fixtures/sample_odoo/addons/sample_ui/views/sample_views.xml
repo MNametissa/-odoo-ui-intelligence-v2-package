@@ -1,0 +1,27 @@
+<odoo>
+  <record id="view_sample_form" model="ir.ui.view">
+    <field name="name">sample.ui.form</field>
+    <field name="model">sample.ui</field>
+    <field name="arch" type="xml">
+      <form class="o_sample_form">
+        <header>
+          <button name="action_confirm" type="object" string="Confirm" class="btn btn-primary"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet class="o_form_sheet">
+          <div class="oe_button_box">
+            <button class="oe_stat_button">Stat</button>
+          </div>
+          <notebook>
+            <page string="Main">
+              <group>
+                <field name="name"/>
+              </group>
+            </page>
+          </notebook>
+          <div class="o-mail-Thread chatter">Chatter</div>
+        </sheet>
+      </form>
+    </field>
+  </record>
+</odoo>

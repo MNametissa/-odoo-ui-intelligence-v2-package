@@ -1,0 +1,42 @@
+{
+  "source_graph": {
+    "node_count": 14483,
+    "edge_count": 60536,
+    "kinds": {
+      "application": 20,
+      "asset": 773,
+      "change_surface": 8,
+      "component": 30,
+      "component_family": 9,
+      "js_entity": 5757,
+      "module": 638,
+      "owl_component": 1087,
+      "pattern": 9,
+      "template": 2354,
+      "trap": 121,
+      "view": 3677
+    }
+  },
+  "semantic_anatomy": {
+    "count": 8,
+    "surface_names": [
+      "shell.navbar",
+      "shell.control_panel",
+      "form.sheet",
+      "form.header",
+      "dialog.modal",
+      "list.view",
+      "kanban.card",
+      "report.layout"
+    ]
+  },
+  "token_bridge": {
+    "candidate_token_count": 12,
+    "risky_hardcode_count": 0
+  },
+  "state_parity": {
+    "ok": 1,
+    "with_gaps": 0,
+    "high_severity": 0
+  }
+}

@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "trap:78d2edb9bb13",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #FFFFFF appears 205 times.",
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/account_peppol/data/mail_templates_email_layouts.xml",
+      "addons/auth_signup/data/mail_template_data.xml",
+      "addons/auth_signup/views/auth_signup_templates_email.xml",
+      "addons/auth_totp_mail/data/mail_template_data.xml",
+      "addons/base_install_request/data/mail_template_data.xml",
+      "addons/calendar/data/mail_template_data.xml",
+      "addons/event/data/mail_template_data.xml",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/hr_expense/data/mail_templates.xml",
+      "addons/hr_recruitment/data/mail_template_data.xml",
+      "addons/hr_recruitment_survey/data/mail_template_data.xml",
+      "addons/html_builder/static/src/scss/builder.variables.scss",
+      "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+      "addons/html_editor/static/src/scss/html_editor.variables.scss",
+      "addons/im_livechat/data/mail_templates.xml",
+      "addons/im_livechat/static/tests/livechat_test_helpers.js",
+      "addons/im_livechat/views/im_livechat_channel_views.xml",
+      "addons/loyalty/data/mail_template_data.xml",
+      "addons/mail/data/mail_templates_chatter.xml"
+    ]
+  },
+  {
+    "id": "trap:0a105f525db2",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #fff appears 181 times.",
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/api_doc/static/src/doc_client.css",
+      "addons/auth_totp_mail/data/mail_template_data.xml",
+      "addons/barcodes/static/src/components/barcode_scanner.scss",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/hr_expense/static/src/scss/hr_expense.scss",
+      "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+      "addons/html_builder/static/src/core/editor.edit.scss",
+      "addons/html_editor/static/lib/cropperjs/cropper.css",
+      "addons/html_editor/static/lib/diff2html/diff2html.min.css",
+      "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+      "addons/html_editor/static/src/main/chatgpt/language_selector.dark.scss",
+      "addons/html_editor/static/src/main/media/image_transformation.scss",
+      "addons/html_editor/static/src/main/table/table_align_selector.dark.scss",
+      "addons/html_editor/static/src/main/table/table_menu.scss",
+      "addons/html_editor/static/src/main/toolbar/toolbar.scss",
+      "addons/html_editor/static/src/others/collaboration/collaboration_selection.scss",
+      "addons/mail/data/mail_templates_email_layouts.xml",
+      "addons/mail/data/security_notifications_templates.xml",
+      "addons/mail/static/src/discuss/call/common/call_invitation.scss"
+    ]
+  },
+  {
+    "id": "trap:ec257fc0cb2f",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #ffffff appears 162 times.",
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/api_doc/static/src/doc_client.css",
+      "addons/digest/data/digest_data.xml",
+      "addons/html_editor/static/src/main/link/link_popover.js",
+      "addons/im_livechat/data/mail_templates.xml",
+      "addons/loyalty/data/mail_template_data.xml",
+      "addons/mail/data/mail_templates_chatter.xml",
+      "addons/mail/static/src/core/common/message.js",
+      "addons/mail/static/tests/inline/convert_inline.test.js",
+      "addons/marketing_card/data/card_template_data.xml",
+      "addons/mass_mailing/data/mailing_data_templates.xml",
+      "addons/mass_mailing/static/src/themes/theme_selector/theme_selector.scss",
+      "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+      "addons/payment_xendit/static/src/js/auth_ui.js",
+      "addons/point_of_sale/static/lib/qrcode.js",
+      "addons/point_of_sale/static/src/app/services/render_service.js",
+      "addons/pos_self_order/static/src/app/kiosk_style.js",
+      "addons/rating/static/src/scss/rating_templates.scss",
+      "addons/sale/data/mail_template_data.xml",
+      "addons/spreadsheet/static/src/helpers/model.js"
+    ]
+  },
+  {
+    "id": "trap:4541f0e027db",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #000000 appears 155 times.",
+    "paths": [
+      "addons/html_builder/static/src/core/building_blocks/builder_colorpicker.scss",
+      "addons/html_editor/static/src/main/font/gradient_picker/gradient_picker.js",
+      "addons/html_editor/static/src/scss/html_editor.variables.scss",
+      "addons/html_editor/static/tests/color_selector.test.js",
+      "addons/html_editor/static/tests/paste.test.js",
+      "addons/mail/static/src/views/web/fields/html_mail_field/convert_inline.js",
+      "addons/mail/static/tests/inline/convert_inline.test.js",
+      "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+      "addons/point_of_sale/static/lib/qrcode.js",
+      "addons/point_of_sale/static/src/app/screens/receipt_screen/receipt_screen.scss",
+      "addons/point_of_sale/static/src/css/pos_receipts.css",
+      "addons/pos_restaurant/static/src/app/screens/floor_screen/floor_screen.xml",
+      "addons/pos_self_order/static/src/app/kiosk_style.js",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+      "addons/spreadsheet/static/tests/charts/model/odoo_chart_plugin.test.js",
+      "addons/test_sale_product_configurators/static/tests/tours/product_configurator_edition_ui.js",
+      "addons/test_sale_product_configurators/static/tests/tours/product_configurator_ui.js",
+      "addons/web/static/lib/pdfjs/build/pdf.js",
+      "addons/web/static/lib/pdfjs/build/pdf.worker.js"
+    ]
+  },
+  {
+    "id": "trap:be54ef4dfb90",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #875A7B appears 129 times.",
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/account_peppol/data/mail_templates_email_layouts.xml",
+      "addons/auth_signup/data/mail_template_data.xml",
+      "addons/auth_signup/views/auth_signup_templates_email.xml",
+      "addons/auth_totp_mail/data/mail_template_data.xml",
+      "addons/base_install_request/data/mail_template_data.xml",
+      "addons/calendar/data/mail_template_data.xml",
+      "addons/crm/data/mail_template_demo.xml",
+      "addons/event/data/mail_template_data.xml",
+      "addons/event/report/event_event_templates.xml",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/hr_expense/data/mail_templates.xml",
+      "addons/hr_recruitment/data/mail_template_data.xml",
+      "addons/hr_recruitment_survey/data/mail_template_data.xml",
+      "addons/im_livechat/data/mail_templates.xml",
+      "addons/im_livechat/static/tests/livechat_test_helpers.js",
+      "addons/im_livechat/views/im_livechat_channel_views.xml",
+      "addons/loyalty/data/mail_template_data.xml",
+      "addons/lunch/data/mail_template_data.xml",
+      "addons/lunch/views/lunch_product_views.xml"
+    ]
+  },
+  {
+    "id": "trap:5729f8a53de6",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #000 appears 114 times.",
+    "paths": [
+      "addons/delivery/static/src/js/location_selector/map/map.xml",
+      "addons/html_editor/static/lib/cropperjs/cropper.css",
+      "addons/html_editor/static/src/main/chatgpt/language_selector.scss",
+      "addons/html_editor/static/src/main/font/color_picker_gradient_tab.scss",
+      "addons/html_editor/static/src/main/table/table_align_selector.scss",
+      "addons/html_editor/static/src/others/collaboration/collaboration_selection.scss",
+      "addons/mail/static/tests/gif_picker/gif_picker.test.js",
+      "addons/onboarding/static/src/scss/onboarding.scss",
+      "addons/pos_self_order/static/src/app/primary_variables.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+      "addons/web/static/lib/ace/ace.js",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/bootstrap/scss/_buttons.scss",
+      "addons/web/static/lib/bootstrap/scss/_variables.scss",
+      "addons/web/static/lib/qunit/qunit-2.9.1.css",
+      "addons/web/static/src/core/effects/rainbow_man.xml",
+      "addons/web/static/src/core/install_scoped_app/install_scoped_app.xml",
+      "addons/web/static/src/core/ui/block_ui.scss",
+      "addons/web/static/src/scss/pre_variables.scss"
+    ]
+  },
+  {
+    "id": "trap:4547834c5200",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #454748 appears 93 times.",
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/account_peppol/data/mail_templates_email_layouts.xml",
+      "addons/auth_signup/data/mail_template_data.xml",
+      "addons/auth_signup/views/auth_signup_templates_email.xml",
+      "addons/crm/data/mail_template_demo.xml",
+      "addons/event/data/mail_template_data.xml",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/im_livechat/data/mail_templates.xml",
+      "addons/lunch/data/mail_template_data.xml",
+      "addons/mail/data/mail_templates_chatter.xml",
+      "addons/mail/data/mail_templates_email_layouts.xml",
+      "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+      "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+      "addons/project/data/mail_template_data.xml",
+      "addons/project/data/mail_template_demo.xml",
+      "addons/sale/data/mail_template_data.xml",
+      "addons/website_crm_partner_assign/data/mail_template_data.xml",
+      "addons/website_event_track/data/mail_template_data.xml",
+      "addons/website_profile/data/mail_template_data.xml",
+      "addons/website_sale/data/mail_template_data.xml"
+    ]
+  },
+  {
+    "id": "trap:bc358c997603",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #FF0000 appears 37 times.",
+    "paths": [
+      "addons/html_builder/static/tests/custom_tab/builder_components/builder_colorpicker.test.js",
+      "addons/html_builder/static/tests/operation.test.js",
+      "addons/html_editor/static/tests/color.test.js",
+      "addons/html_editor/static/tests/color_selector.test.js",
+      "addons/html_editor/static/tests/link/button.test.js",
+      "addons/html_editor/static/tests/paste.test.js",
+      "addons/mail/static/src/core/common/link_preview.scss",
+      "addons/sale/static/src/js/product_template_attribute_line/product_template_attribute_line.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/web/static/src/core/color_picker/custom_color_picker/custom_color_picker.js",
+      "addons/web/static/tests/core/color_picker.test.js",
+      "addons/website/static/tests/builder/image_shape.test.js",
+      "addons/website/static/tests/builder/website_builder/dynamic_svg_option.test.js",
+      "addons/website/static/tests/builder/website_builder/popup_option.test.js",
+      "addons/website/static/tests/builder/website_builder/steps_options.test.js",
+      "addons/website/static/tests/tours/website_page_options.js",
+      "addons/website_sale/static/src/scss/product_configurator.scss"
+    ]
+  },
+  {
+    "id": "trap:6f0d4f841177",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #ff0000 appears 37 times.",
+    "paths": [
+      "addons/html_editor/static/tests/color.test.js",
+      "addons/html_editor/static/tests/color_selector.test.js",
+      "addons/html_editor/static/tests/format/remove_format.test.js",
+      "addons/html_editor/static/tests/paste.test.js",
+      "addons/html_editor/static/tests/utils/color.test.js",
+      "addons/mail/static/tests/inline/html_mail_field.test.js",
+      "addons/pos_self_order/static/src/app/kiosk_style.js",
+      "addons/website/static/src/scss/primary_variables.scss",
+      "addons/website/static/tests/tours/website_page_options.js"
+    ]
+  },
+  {
+    "id": "trap:83dd661ed3dd",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #eb6d00 appears 37 times.",
+    "paths": [
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+    ]
+  },
+  {
+    "id": "trap:1f132a104c27",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #212529 appears 36 times.",
+    "paths": [
+      "addons/html_editor/static/src/scss/html_editor.variables.scss",
+      "addons/mail/static/src/discuss/call/common/call_context_menu.scss",
+      "addons/mass_mailing/static/src/scss/themes/theme_default.scss",
+      "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+      "addons/point_of_sale/static/src/css/customer_facing_display.css",
+      "addons/portal/static/src/scss/bootstrap_overridden.scss",
+      "addons/survey/static/src/interactions/survey_session_chart.js",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/bootstrap/scss/_variables.scss",
+      "addons/web/static/src/scss/pre_variables.scss",
+      "addons/web/static/src/scss/primary_variables.scss",
+      "addons/web/static/src/scss/primary_variables_print.scss",
+      "addons/web/views/report_templates.xml",
+      "addons/website/static/src/scss/bootstrap_overridden.scss"
+    ]
+  },
+  {
+    "id": "trap:a4d4e18bacf3",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #0074d9 appears 36 times.",
+    "paths": [
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+    ]
+  },
+  {
+    "id": "trap:77d4efae1ebd",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #F1F1F1 appears 34 times.",
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/account_peppol/data/mail_templates_email_layouts.xml",
+      "addons/auth_signup/data/mail_template_data.xml",
+      "addons/auth_signup/views/auth_signup_templates_email.xml",
+      "addons/crm/data/mail_template_demo.xml",
+      "addons/event/data/mail_template_data.xml",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/hr_timesheet/report/report_timesheet_templates.xml",
+      "addons/im_livechat/data/mail_templates.xml",
+      "addons/iot_drivers/static/src/app/css/homepage.css",
+      "addons/loyalty/data/mail_template_data.xml",
+      "addons/lunch/data/mail_template_data.xml",
+      "addons/mail/data/mail_templates_chatter.xml",
+      "addons/mail/data/mail_templates_email_layouts.xml",
+      "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+      "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+      "addons/mrp_account/report/report_mrp_templates.xml",
+      "addons/website_crm_partner_assign/data/mail_template_data.xml",
+      "addons/website_event_track/data/mail_template_data.xml",
+      "addons/website_profile/data/mail_template_data.xml"
+    ]
+  },
+  {
+    "id": "trap:608eb4b6a1b5",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #0d6efd appears 32 times.",
+    "paths": [
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/bootstrap/scss/_variables.scss",
+      "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+      "addons/web/static/src/scss/pre_variables.scss"
+    ]
+  },
+  {
+    "id": "trap:2273b2cd016f",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #374151 appears 30 times.",
+    "paths": [
+      "addons/calendar/data/mail_template_data.xml",
+      "addons/digest/data/digest_data.xml",
+      "addons/event/static/src/scss/event_full_page_ticket_responsive_html_report.scss",
+      "addons/iot_drivers/static/src/app/css/homepage.css",
+      "addons/pos_self_order/static/src/app/primary_variables.scss",
+      "addons/project_todo/data/todo_template.xml",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_extended.dark.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss"
+    ]
+  },
+  {
+    "id": "trap:696df01eab2c",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #c4e4ff appears 29 times.",
+    "paths": [
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+    ]
+  },
+  {
+    "id": "trap:07d794749103",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #ffe1c8 appears 29 times.",
+    "paths": [
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+    ]
+  },
+  {
+    "id": "trap:5cdddb83088d",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #495057 appears 27 times.",
+    "paths": [
+      "addons/html_editor/static/src/scss/html_editor.variables.scss",
+      "addons/html_editor/static/tests/paste.test.js",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/bootstrap/scss/_variables.scss",
+      "addons/web/static/src/scss/pre_variables.scss",
+      "addons/web/static/src/scss/primary_variables.scss",
+      "addons/web/static/src/scss/primary_variables_print.scss"
+    ]
+  },
+  {
+    "id": "trap:71cc2d6d77b2",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #6c757d appears 26 times.",
+    "paths": [
+      "addons/mass_mailing/views/themes_templates.xml",
+      "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/bootstrap/scss/_variables.scss",
+      "addons/web/static/src/scss/pre_variables.scss",
+      "addons/web/static/src/scss/primary_variables.scss",
+      "addons/web/static/src/scss/primary_variables_print.scss"
+    ]
+  },
+  {
+    "id": "trap:f417b52729fa",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #dee2e6 appears 25 times.",
+    "paths": [
+      "addons/account/static/src/components/grouped_view_widget/grouped_view_widget.xml",
+      "addons/im_livechat/data/mail_templates.xml",
+      "addons/portal/static/src/scss/bootstrap_overridden.scss",
+      "addons/sale/data/mail_template_data.xml",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/bootstrap/scss/_variables.scss",
+      "addons/web/static/src/scss/pre_variables.scss",
+      "addons/web/static/src/scss/primary_variables.scss",
+      "addons/web/static/src/scss/primary_variables_print.scss"
+    ]
+  },
+  {
+    "id": "trap:9bce7b1caa6d",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #999999 appears 25 times.",
+    "paths": [
+      "addons/crm/data/mail_template_demo.xml",
+      "addons/hr_expense/data/mail_templates.xml",
+      "addons/im_livechat/data/mail_templates.xml",
+      "addons/loyalty/data/mail_template_data.xml",
+      "addons/mail/data/mail_templates_email_layouts.xml",
+      "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+      "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+      "addons/website_slides/data/mail_templates.xml"
+    ]
+  },
+  {
+    "id": "trap:87c253371728",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #FFF appears 25 times.",
+    "paths": [
+      "addons/mail/static/src/core/common/composer.scss",
+      "addons/mail/static/src/core/common/core.scss",
+      "addons/onboarding/static/src/scss/onboarding.scss",
+      "addons/point_of_sale/static/src/app/components/odoo_logo/odoo_logo.xml",
+      "addons/pos_self_order/static/src/app/primary_variables.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/web/static/lib/qunit/qunit-2.9.1.css",
+      "addons/web/static/src/core/color_picker/color_picker.scss",
+      "addons/web/static/src/scss/animation.scss",
+      "addons/website/static/src/client_actions/configurator/configurator.scss",
+      "addons/website/static/src/components/website_loader/website_loader.scss",
+      "addons/website/static/src/libs/zoomodoo/zoomodoo.scss",
+      "addons/website/static/src/scss/bootstrap_overridden.scss",
+      "addons/website/views/website_templates.xml"
+    ]
+  },
+  {
+    "id": "trap:fe661a0932f7",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #4EA7F2 appears 24 times.",
+    "paths": [
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/spreadsheet/static/tests/charts/model/odoo_chart_plugin.test.js",
+      "addons/web/static/tests/views/graph/graph_view.test.js"
+    ]
+  },
+  {
+    "id": "trap:11cf36f1ce4f",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #676F7B appears 23 times.",
+    "paths": [
+      "addons/calendar/data/mail_template_data.xml"
+    ]
+  },
+  {
+    "id": "trap:2774ec32e0bc",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #444 appears 23 times.",
+    "paths": [
+      "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+      "addons/web/static/lib/ace/ace.js"
+    ]
+  },
+  {
+    "id": "trap:331c6513eb65",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #111827 appears 22 times.",
+    "paths": [
+      "addons/calendar/data/mail_template_data.xml",
+      "addons/mail/static/src/discuss/call/common/meeting.scss",
+      "addons/mail/static/tests/inline/html_mail_field.test.js",
+      "addons/pos_self_order/static/src/app/primary_variables.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_extended.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss",
+      "addons/web/static/src/views/fields/journal_dashboard_graph/journal_dashboard_graph_field.js",
+      "addons/web/static/src/views/graph/graph_renderer.js",
+      "addons/website/static/src/components/website_loader/website_loader.scss",
+      "addons/website/views/snippets/s_cta_mobile.xml"
+    ]
+  },
+  {
+    "id": "trap:477e56d0ed5f",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #E7E9ED appears 21 times.",
+    "paths": [
+      "addons/calendar/data/mail_template_data.xml",
+      "addons/event/data/mail_template_data.xml",
+      "addons/iot_drivers/static/src/app/css/homepage.css",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+      "addons/spreadsheet/static/src/public_readonly_app/public_readonly.scss",
+      "addons/website_event_track/data/mail_template_data.xml"
+    ]
+  },
+  {
+    "id": "trap:1152edc0bd14",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #ddd appears 21 times.",
+    "paths": [
+      "addons/crm/static/src/views/crm_form/crm_pls_tooltip_button.scss",
+      "addons/html_editor/static/lib/diff2html/diff2html.min.css",
+      "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+      "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+      "addons/portal/static/src/scss/portal.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+      "addons/web/static/lib/ace/ace.js",
+      "addons/web/static/lib/fullcalendar/core/index.global.js",
+      "addons/web/views/memory_template.xml"
+    ]
+  },
+  {
+    "id": "trap:0dcbc11973f7",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #f8f9fa appears 21 times.",
+    "paths": [
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/bootstrap/scss/_variables.scss",
+      "addons/web/static/src/scss/pre_variables.scss",
+      "addons/web/static/src/scss/primary_variables.scss",
+      "addons/web/static/src/scss/primary_variables_print.scss"
+    ]
+  },
+  {
+    "id": "trap:38e594fdd18e",
+    "kind": "hardcoded_color_residue",
+    "severity": "high",
+    "summary": "Raw color #333333 appears 20 times.",
+    "paths": [
+      "addons/loyalty/data/mail_template_data.xml",
+      "addons/loyalty/report/loyalty_report_templates.xml",
+      "addons/website/static/src/scss/primary_variables.scss",
+      "odoo/addons/base/static/src/css/description.css"
+    ]
+  },
+  {
+    "id": "trap:ea1f455b538f",
+    "kind": "state_asymmetry",
+    "severity": "high",
+    "summary": "Hover state coverage significantly exceeds focus-state coverage.",
+    "paths": [
+      "addons/account/static/src/components/document_state/document_state_field.scss",
+      "addons/account/static/src/components/product_catalog/search/search_panel.scss",
+      "addons/account/static/src/components/tax_totals/tax_totals.css",
+      "addons/account/static/src/scss/account_journal_dashboard.scss",
+      "addons/account_peppol/static/src/css/account_peppol.scss",
+      "addons/api_doc/static/src/doc_client.css",
+      "addons/board/static/tests/add_to_dashboard.test.js",
+      "addons/calendar/static/src/scss/calendar.scss",
+      "addons/event/static/src/scss/event.scss",
+      "addons/event/static/src/scss/event_full_page_ticket_responsive_html_report.scss",
+      "addons/google_calendar/static/src/scss/google_calendar.scss",
+      "addons/hr_expense/static/src/scss/hr_expense.scss",
+      "addons/hr_holidays/static/src/components/accrual_level/accrual_levels.scss",
+      "addons/hr_holidays/static/src/dashboard/time_off_card.scss",
+      "addons/hr_holidays/static/src/dashboard/time_off_dashboard.scss",
+      "addons/hr_holidays/static/src/views/calendar/calendar_renderer.scss",
+      "addons/hr_org_chart/static/src/fields/hr_org_chart.scss",
+      "addons/hr_recruitment/static/src/applicant_char/applicant_char.scss",
+      "addons/hr_recruitment/views/hr_recruitment_stage_views.xml",
+      "addons/hr_work_entry/static/src/views/work_entry_calendar/work_entry_calendar.scss",
+      "addons/html_builder/static/src/core/builder_overlay/builder_overlay.scss"
+    ]
+  },
+  {
+    "id": "trap:936ad5ec4b06",
+    "kind": "cross_app_divergence",
+    "severity": "high",
+    "summary": "638 modules expose frontend-relevant surfaces, increasing harmonization risk.",
+    "paths": [
+      "addons/account",
+      "addons/account_add_gln",
+      "addons/account_check_printing",
+      "addons/account_debit_note",
+      "addons/account_edi",
+      "addons/account_edi_proxy_client",
+      "addons/account_edi_ubl_cii",
+      "addons/account_fleet",
+      "addons/account_payment",
+      "addons/account_peppol",
+      "addons/account_peppol_advanced_fields",
+      "addons/account_qr_code_emv",
+      "addons/account_qr_code_sepa",
+      "addons/account_tax_python",
+      "addons/account_test",
+      "addons/account_update_tax_tags",
+      "addons/analytic",
+      "addons/api_doc",
+      "addons/attachment_indexation",
+      "addons/auth_ldap",
+      "addons/auth_oauth",
+      "addons/auth_passkey",
+      "addons/auth_passkey_portal",
+      "addons/auth_password_policy",
+      "addons/auth_password_policy_portal"
+    ]
+  },
+  {
+    "id": "trap:a2aa4edfce75",
+    "kind": "report_print_hotspot",
+    "severity": "high",
+    "summary": "2 report template files contain inline style blocks or preview-only CSS.",
+    "paths": [
+      "addons/l10n_in_ewaybill/report/ewaybill_report.xml",
+      "addons/web/views/report_templates.xml"
+    ]
+  },
+  {
+    "id": "trap:f252252b7933",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_account_views.xml targeting analytic.view_account_analytic_account_form.",
+    "paths": [
+      "addons/account/views/account_analytic_account_views.xml"
+    ]
+  },
+  {
+    "id": "trap:c7f4da7fe48f",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_account_views.xml targeting analytic.view_account_analytic_account_list.",
+    "paths": [
+      "addons/account/views/account_analytic_account_views.xml"
+    ]
+  },
+  {
+    "id": "trap:7fb4ba03a8a7",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_distribution_model_views.xml targeting analytic.account_analytic_distribution_model_tree_view.",
+    "paths": [
+      "addons/account/views/account_analytic_distribution_model_views.xml"
+    ]
+  },
+  {
+    "id": "trap:dde5ca75d0c1",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_distribution_model_views.xml targeting analytic.account_analytic_distribution_model_form_view.",
+    "paths": [
+      "addons/account/views/account_analytic_distribution_model_views.xml"
+    ]
+  },
+  {
+    "id": "trap:2b46520f306d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_form.",
+    "paths": [
+      "addons/account/views/account_analytic_line_views.xml"
+    ]
+  },
+  {
+    "id": "trap:806a755127d5",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_tree.",
+    "paths": [
+      "addons/account/views/account_analytic_line_views.xml"
+    ]
+  },
+  {
+    "id": "trap:04cfa402f14f",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_filter.",
+    "paths": [
+      "addons/account/views/account_analytic_line_views.xml"
+    ]
+  },
+  {
+    "id": "trap:a344c50cf4ac",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_line_views.xml targeting analytic.view_account_analytic_line_pivot.",
+    "paths": [
+      "addons/account/views/account_analytic_line_views.xml"
+    ]
+  },
+  {
+    "id": "trap:0d1d41a63242",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_analytic_plan_views.xml targeting analytic.account_analytic_plan_form_view.",
+    "paths": [
+      "addons/account/views/account_analytic_plan_views.xml"
+    ]
+  },
+  {
+    "id": "trap:6cad87e6fad1",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account_move_line_view_kanban.",
+    "paths": [
+      "addons/account/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:4bfdd1944e29",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_move_line_tree.",
+    "paths": [
+      "addons/account/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:d855c23326ea",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_move_tree.",
+    "paths": [
+      "addons/account/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:06b19d4f8c21",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_invoice_tree.",
+    "paths": [
+      "addons/account/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:424f0cca82c8",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_in_invoice_tree.",
+    "paths": [
+      "addons/account/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:2a3e7dd63057",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_account_invoice_filter.",
+    "paths": [
+      "addons/account/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:e155052128f6",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_payment_view.xml targeting account.view_account_payment_tree.",
+    "paths": [
+      "addons/account/views/account_payment_view.xml"
+    ]
+  },
+  {
+    "id": "trap:259847022706",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_tax_views.xml targeting account.view_tax_tree.",
+    "paths": [
+      "addons/account/views/account_tax_views.xml"
+    ]
+  },
+  {
+    "id": "trap:cfcb2dde907d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/account_tax_views.xml targeting account.account_tax_view_tree.",
+    "paths": [
+      "addons/account/views/account_tax_views.xml"
+    ]
+  },
+  {
+    "id": "trap:f51c52b36017",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/base_document_layout_views.xml targeting web.view_base_document_layout.",
+    "paths": [
+      "addons/account/views/base_document_layout_views.xml"
+    ]
+  },
+  {
+    "id": "trap:8bd98bcfe0cc",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/digest_views.xml targeting digest.digest_digest_view_form.",
+    "paths": [
+      "addons/account/views/digest_views.xml"
+    ]
+  },
+  {
+    "id": "trap:77c45313f9e4",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/ir_actions_views.xml targeting base.act_report_xml_view.",
+    "paths": [
+      "addons/account/views/ir_actions_views.xml"
+    ]
+  },
+  {
+    "id": "trap:ab6d0d6aa267",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/ir_module_views.xml targeting base.view_module_filter.",
+    "paths": [
+      "addons/account/views/ir_module_views.xml"
+    ]
+  },
+  {
+    "id": "trap:a74bc8ea3992",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/partner_view.xml targeting base.view_partner_form.",
+    "paths": [
+      "addons/account/views/partner_view.xml"
+    ]
+  },
+  {
+    "id": "trap:5d1957872a68",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/partner_view.xml targeting base.view_partner_tree.",
+    "paths": [
+      "addons/account/views/partner_view.xml"
+    ]
+  },
+  {
+    "id": "trap:f368722bbd7c",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/partner_view.xml targeting base.view_res_partner_filter.",
+    "paths": [
+      "addons/account/views/partner_view.xml"
+    ]
+  },
+  {
+    "id": "trap:45fd96db5052",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/product_view.xml targeting product.product_template_list_view_sellable.",
+    "paths": [
+      "addons/account/views/product_view.xml"
+    ]
+  },
+  {
+    "id": "trap:9359e8da3ca2",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/product_view.xml targeting product.product_template_list_view_purchasable.",
+    "paths": [
+      "addons/account/views/product_view.xml"
+    ]
+  },
+  {
+    "id": "trap:35e6448cd757",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/product_view.xml targeting product.product_template_form_view.",
+    "paths": [
+      "addons/account/views/product_view.xml"
+    ]
+  },
+  {
+    "id": "trap:f0008fca107e",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/product_view.xml targeting product.product_category_form_view.",
+    "paths": [
+      "addons/account/views/product_view.xml"
+    ]
+  },
+  {
+    "id": "trap:a0d3fe0a6a50",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/product_views.xml targeting product.product_view_search_catalog.",
+    "paths": [
+      "addons/account/views/product_views.xml"
+    ]
+  },
+  {
+    "id": "trap:0aa75774b5e8",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/product_views.xml targeting product.product_product_view_form_normalized.",
+    "paths": [
+      "addons/account/views/product_views.xml"
+    ]
+  },
+  {
+    "id": "trap:9d20e402e7ac",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/res_company_views.xml targeting base.view_company_form.",
+    "paths": [
+      "addons/account/views/res_company_views.xml"
+    ]
+  },
+  {
+    "id": "trap:5f2acb33ff4b",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/res_config_settings_views.xml targeting base.res_config_settings_view_form.",
+    "paths": [
+      "addons/account/views/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:1dfdf8e97c5a",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/res_config_settings_views.xml targeting base_setup.res_config_settings_view_form.",
+    "paths": [
+      "addons/account/views/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:6b55757d8dab",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/res_country_group_view.xml targeting base.view_country_group_form.",
+    "paths": [
+      "addons/account/views/res_country_group_view.xml"
+    ]
+  },
+  {
+    "id": "trap:6f1daa608b3f",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/res_currency.xml targeting base.view_currency_form.",
+    "paths": [
+      "addons/account/views/res_currency.xml"
+    ]
+  },
+  {
+    "id": "trap:549f8ea87996",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account/views/res_partner_bank_views.xml targeting base.view_partner_bank_form.",
+    "paths": [
+      "addons/account/views/res_partner_bank_views.xml"
+    ]
+  },
+  {
+    "id": "trap:499d84125618",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/res_partner_bank_views.xml targeting base.view_partner_bank_search.",
+    "paths": [
+      "addons/account/views/res_partner_bank_views.xml"
+    ]
+  },
+  {
+    "id": "trap:528e370a0d59",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account/views/uom_uom_views.xml targeting uom.product_uom_form_view.",
+    "paths": [
+      "addons/account/views/uom_uom_views.xml"
+    ]
+  },
+  {
+    "id": "trap:a54ca1400b1a",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_add_gln/views/res_partner_views.xml targeting base.view_partner_form.",
+    "paths": [
+      "addons/account_add_gln/views/res_partner_views.xml"
+    ]
+  },
+  {
+    "id": "trap:c7dff950ac1f",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_check_printing/views/account_journal_views.xml targeting account.account_journal_dashboard_kanban_view.",
+    "paths": [
+      "addons/account_check_printing/views/account_journal_views.xml"
+    ]
+  },
+  {
+    "id": "trap:75bb7f04415c",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_check_printing/views/account_journal_views.xml targeting account.view_account_journal_form.",
+    "paths": [
+      "addons/account_check_printing/views/account_journal_views.xml"
+    ]
+  },
+  {
+    "id": "trap:7aa62611b5a4",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account_check_printing/views/account_payment_views.xml targeting account.view_account_payment_form.",
+    "paths": [
+      "addons/account_check_printing/views/account_payment_views.xml"
+    ]
+  },
+  {
+    "id": "trap:afe2916f7278",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_check_printing/views/account_payment_views.xml targeting account.view_account_payment_search.",
+    "paths": [
+      "addons/account_check_printing/views/account_payment_views.xml"
+    ]
+  },
+  {
+    "id": "trap:7a5d2682c2cf",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_check_printing/views/res_config_settings_views.xml targeting account.res_config_settings_view_form.",
+    "paths": [
+      "addons/account_check_printing/views/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:5523f6e08e3f",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_debit_note/views/account_journal_views.xml targeting account.view_account_journal_form.",
+    "paths": [
+      "addons/account_debit_note/views/account_journal_views.xml"
+    ]
+  },
+  {
+    "id": "trap:cde67084eb8b",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_debit_note/views/account_move_view.xml targeting account.view_move_form.",
+    "paths": [
+      "addons/account_debit_note/views/account_move_view.xml"
+    ]
+  },
+  {
+    "id": "trap:51e4bffa1dea",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_debit_note/views/account_move_view.xml targeting account.view_account_move_filter.",
+    "paths": [
+      "addons/account_debit_note/views/account_move_view.xml"
+    ]
+  },
+  {
+    "id": "trap:e3d899fad474",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_debit_note/views/account_move_view.xml targeting account.view_account_invoice_filter.",
+    "paths": [
+      "addons/account_debit_note/views/account_move_view.xml"
+    ]
+  },
+  {
+    "id": "trap:9fb302205bf2",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_debit_note/views/account_move_view.xml targeting account.view_account_move_line_filter.",
+    "paths": [
+      "addons/account_debit_note/views/account_move_view.xml"
+    ]
+  },
+  {
+    "id": "trap:01030d7e8fac",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi/views/account_journal_views.xml targeting account.view_account_journal_form.",
+    "paths": [
+      "addons/account_edi/views/account_journal_views.xml"
+    ]
+  },
+  {
+    "id": "trap:1d17eb051e1d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi/views/account_move_views.xml targeting account.view_out_invoice_tree.",
+    "paths": [
+      "addons/account_edi/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:d022f9760ced",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi/views/account_move_views.xml targeting account.view_out_credit_note_tree.",
+    "paths": [
+      "addons/account_edi/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:a45eafa62ee9",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi/views/account_move_views.xml targeting account.view_in_invoice_refund_tree.",
+    "paths": [
+      "addons/account_edi/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:9a65c077d6dc",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi/views/account_move_views.xml targeting account.view_in_invoice_bill_tree.",
+    "paths": [
+      "addons/account_edi/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:5db19e742694",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi/views/account_move_views.xml targeting account.view_account_invoice_filter.",
+    "paths": [
+      "addons/account_edi/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:49d68fa5dea5",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account_edi/views/account_move_views.xml targeting account.view_move_form.",
+    "paths": [
+      "addons/account_edi/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:e20e977be4e7",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi_ubl_cii/views/account_tax_views.xml targeting account.view_tax_form.",
+    "paths": [
+      "addons/account_edi_ubl_cii/views/account_tax_views.xml"
+    ]
+  },
+  {
+    "id": "trap:67de889e2655",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_edi_ubl_cii/views/res_partner_views.xml targeting account.view_partner_property_form.",
+    "paths": [
+      "addons/account_edi_ubl_cii/views/res_partner_views.xml"
+    ]
+  },
+  {
+    "id": "trap:8731410dd0a5",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_fleet/views/account_move_views.xml targeting account.view_move_form.",
+    "paths": [
+      "addons/account_fleet/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:f3350772a7cb",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_fleet/views/account_move_views.xml targeting account.view_move_tree.",
+    "paths": [
+      "addons/account_fleet/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:4bebca20b17d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_fleet/views/account_move_views.xml targeting account.view_move_line_tree.",
+    "paths": [
+      "addons/account_fleet/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:e4f9f8941d82",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_fleet/views/fleet_vehicle_log_services_views.xml targeting fleet.fleet_vehicle_log_services_view_form.",
+    "paths": [
+      "addons/account_fleet/views/fleet_vehicle_log_services_views.xml"
+    ]
+  },
+  {
+    "id": "trap:417311767800",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_fleet/views/fleet_vehicle_views.xml targeting fleet.fleet_vehicle_view_form.",
+    "paths": [
+      "addons/account_fleet/views/fleet_vehicle_views.xml"
+    ]
+  },
+  {
+    "id": "trap:b375b18f5e77",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_payment/views/account_journal_views.xml targeting account.view_account_journal_form.",
+    "paths": [
+      "addons/account_payment/views/account_journal_views.xml"
+    ]
+  },
+  {
+    "id": "trap:ce426e41ce2a",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account_payment/views/account_move_views.xml targeting account.view_move_form.",
+    "paths": [
+      "addons/account_payment/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:1df8a646d0fe",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account_payment/views/account_payment_views.xml targeting account.view_account_payment_form.",
+    "paths": [
+      "addons/account_payment/views/account_payment_views.xml"
+    ]
+  },
+  {
+    "id": "trap:9b786f0016fb",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_payment/views/payment_provider_views.xml targeting payment.payment_provider_form.",
+    "paths": [
+      "addons/account_payment/views/payment_provider_views.xml"
+    ]
+  },
+  {
+    "id": "trap:a05dd9c169d8",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_payment/views/payment_transaction_views.xml targeting payment.payment_transaction_form.",
+    "paths": [
+      "addons/account_payment/views/payment_transaction_views.xml"
+    ]
+  },
+  {
+    "id": "trap:f26eb4e143af",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_payment/wizards/account_payment_register_views.xml targeting account.view_account_payment_register_form.",
+    "paths": [
+      "addons/account_payment/wizards/account_payment_register_views.xml"
+    ]
+  },
+  {
+    "id": "trap:323fdddf659a",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_payment/wizards/payment_link_wizard_views.xml targeting payment.payment_link_wizard_view_form.",
+    "paths": [
+      "addons/account_payment/wizards/payment_link_wizard_views.xml"
+    ]
+  },
+  {
+    "id": "trap:3846df75c4ae",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_payment/wizards/res_config_settings_views.xml targeting account.res_config_settings_view_form.",
+    "paths": [
+      "addons/account_payment/wizards/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:511eb61acbca",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_peppol/views/account_move_views.xml targeting account.view_move_form.",
+    "paths": [
+      "addons/account_peppol/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:7e4d717ba572",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_peppol/views/account_move_views.xml targeting account.view_out_invoice_tree.",
+    "paths": [
+      "addons/account_peppol/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:b8555a03178e",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_peppol/views/account_move_views.xml targeting account.view_out_credit_note_tree.",
+    "paths": [
+      "addons/account_peppol/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:f413d345aff1",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_peppol/views/account_move_views.xml targeting account.view_account_invoice_filter.",
+    "paths": [
+      "addons/account_peppol/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:201f22cf5c5d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_peppol/views/res_config_settings_views.xml targeting account.res_config_settings_view_form.",
+    "paths": [
+      "addons/account_peppol/views/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:7c69b475efed",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/account_peppol/views/res_partner_views.xml targeting account_edi_ubl_cii.view_partner_property_form.",
+    "paths": [
+      "addons/account_peppol/views/res_partner_views.xml"
+    ]
+  },
+  {
+    "id": "trap:b94d2f3d443d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_peppol_advanced_fields/views/account_move_views.xml targeting account.view_move_form.",
+    "paths": [
+      "addons/account_peppol_advanced_fields/views/account_move_views.xml"
+    ]
+  },
+  {
+    "id": "trap:74185b25d9cf",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_qr_code_emv/views/res_bank_views.xml targeting base.view_partner_bank_form.",
+    "paths": [
+      "addons/account_qr_code_emv/views/res_bank_views.xml"
+    ]
+  },
+  {
+    "id": "trap:c7cbe3b263e1",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_tax_python/views/account_tax_views.xml targeting account.view_tax_form.",
+    "paths": [
+      "addons/account_tax_python/views/account_tax_views.xml"
+    ]
+  },
+  {
+    "id": "trap:512ea3fa50d7",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/account_update_tax_tags/views/res_config_settings_views.xml targeting account.res_config_settings_view_form.",
+    "paths": [
+      "addons/account_update_tax_tags/views/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:f42a5a166b5d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/analytic/views/analytic_account_views.xml targeting analytic.view_account_analytic_account_list.",
+    "paths": [
+      "addons/analytic/views/analytic_account_views.xml"
+    ]
+  },
+  {
+    "id": "trap:835ea3fb5f7f",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/auth_ldap/views/res_config_settings_views.xml targeting base_setup.res_config_settings_view_form.",
+    "paths": [
+      "addons/auth_ldap/views/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:a42cf1c41f78",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/auth_oauth/views/res_config_settings_views.xml targeting base_setup.res_config_settings_view_form.",
+    "paths": [
+      "addons/auth_oauth/views/res_config_settings_views.xml"
+    ]
+  },
+  {
+    "id": "trap:7b5480f9f68d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "high",
+    "summary": "view_inheritance hotspot in addons/auth_passkey/views/res_users_identitycheck_views.xml targeting base.res_users_identitycheck_view_form.",
+    "paths": [
+      "addons/auth_passkey/views/res_users_identitycheck_views.xml"
+    ]
+  },
+  {
+    "id": "trap:2a63cc6fd59a",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/auth_passkey/views/res_users_views.xml targeting base.view_users_form.",
+    "paths": [
+      "addons/auth_passkey/views/res_users_views.xml"
+    ]
+  },
+  {
+    "id": "trap:8095a8a0171d",
+    "kind": "view_inheritance_hotspot",
+    "severity": "medium",
+    "summary": "view_inheritance hotspot in addons/auth_passkey/views/res_users_views.xml targeting base.view_users_form_simple_modif.",
+    "paths": [
+      "addons/auth_passkey/views/res_users_views.xml"
+    ]
+  }
+]

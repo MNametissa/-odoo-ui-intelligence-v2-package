@@ -1,0 +1,43 @@
+[
+  {
+    "id": "coverage_report:source_scope_coverage",
+    "name": "source_scope_coverage",
+    "values": {
+      "modules_scanned": 638,
+      "modules_total": 638,
+      "files_scanned": 20421,
+      "files_total": 20421,
+      "modules_percent": 100.0,
+      "files_percent": 100.0
+    }
+  },
+  {
+    "id": "coverage_report:ui_surface_coverage",
+    "name": "ui_surface_coverage",
+    "values": {
+      "ui_relevant_files_scanned": 10636,
+      "ui_relevant_files_total": 10636,
+      "ui_relevant_files_percent": 100.0
+    }
+  },
+  {
+    "id": "coverage_report:roots",
+    "name": "module_roots",
+    "values": {
+      "roots": [
+        {
+          "root": "addons",
+          "module_count": 614,
+          "relevant_file_count": 19928,
+          "ui_relevant_file_count": 10527
+        },
+        {
+          "root": "odoo/addons",
+          "module_count": 24,
+          "relevant_file_count": 493,
+          "ui_relevant_file_count": 109
+        }
+      ]
+    }
+  }
+]

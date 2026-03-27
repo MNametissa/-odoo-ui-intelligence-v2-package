@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Odoo UI Intelligence Registry",
+  "type": "object",
+  "required": [
+    "meta",
+    "applications",
+    "modules",
+    "files",
+    "views",
+    "view_inheritance_links",
+    "xml_patterns",
+    "templates",
+    "js_entities",
+    "owl_components",
+    "foundations",
+    "style_values",
+    "color_values",
+    "components",
+    "component_families",
+    "component_variants",
+    "component_states",
+    "patterns",
+    "report_surfaces",
+    "assets",
+    "selectors",
+    "classes",
+    "overrides",
+    "change_surfaces",
+    "traps",
+    "duplication_groups",
+    "findings",
+    "reports",
+    "resolved_metrics",
+    "metric_evidence",
+    "style_resolution_chains",
+    "breakpoint_profiles",
+    "runtime_proofs",
+    "runtime_surface_profiles",
+    "responsive_runtime_summaries",
+    "coverage_reports",
+    "uupm_references",
+    "relationships"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object"
+    },
+    "applications": {
+      "type": "array"
+    },
+    "modules": {
+      "type": "array"
+    },
+    "files": {
+      "type": "array"
+    },
+    "views": {
+      "type": "array"
+    },
+    "view_inheritance_links": {
+      "type": "array"
+    },
+    "xml_patterns": {
+      "type": "array"
+    },
+    "templates": {
+      "type": "array"
+    },
+    "js_entities": {
+      "type": "array"
+    },
+    "owl_components": {
+      "type": "array"
+    },
+    "foundations": {
+      "type": "object"
+    },
+    "style_values": {
+      "type": "array"
+    },
+    "color_values": {
+      "type": "array"
+    },
+    "components": {
+      "type": "array"
+    },
+    "component_families": {
+      "type": "array"
+    },
+    "component_variants": {
+      "type": "array"
+    },
+    "component_states": {
+      "type": "array"
+    },
+    "patterns": {
+      "type": "array"
+    },
+    "report_surfaces": {
+      "type": "array"
+    },
+    "assets": {
+      "type": "array"
+    },
+    "selectors": {
+      "type": "array"
+    },
+    "classes": {
+      "type": "array"
+    },
+    "overrides": {
+      "type": "array"
+    },
+    "change_surfaces": {
+      "type": "array"
+    },
+    "traps": {
+      "type": "array"
+    },
+    "duplication_groups": {
+      "type": "array"
+    },
+    "findings": {
+      "type": "array"
+    },
+    "reports": {
+      "type": "array"
+    },
+    "resolved_metrics": {
+      "type": "array"
+    },
+    "metric_evidence": {
+      "type": "array"
+    },
+    "style_resolution_chains": {
+      "type": "array"
+    },
+    "breakpoint_profiles": {
+      "type": "array"
+    },
+    "runtime_proofs": {
+      "type": "array"
+    },
+    "runtime_surface_profiles": {
+      "type": "array"
+    },
+    "responsive_runtime_summaries": {
+      "type": "array"
+    },
+    "coverage_reports": {
+      "type": "array"
+    },
+    "uupm_references": {
+      "type": "array"
+    },
+    "relationships": {
+      "type": "array"
+    }
+  }
+}

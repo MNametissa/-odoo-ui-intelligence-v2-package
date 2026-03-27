@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "resolved_metric:c44ad851bb04",
+    "family": "navbar.desktop",
+    "metric": "height",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "46px",
+    "unit": "px",
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      3
+    ],
+    "resolution_chain_id": "style_chain:c44ad851bb04",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "46px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "46px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "46px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "45px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "46px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "46px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "46px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "45px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "46px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "46px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "45px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "46px",
+        "selector": ".o_main_navbar"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:d33fdd7b9e5c",
+    "family": "navbar.desktop",
+    "metric": "entry_border_radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "0",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      12,
+      40
+    ],
+    "resolution_chain_id": "style_chain:d33fdd7b9e5c",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:0c0ecd4e8fdf",
+    "family": "navbar.desktop",
+    "metric": "padding_vertical",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "0px",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      4,
+      39,
+      58
+    ],
+    "resolution_chain_id": "style_chain:0c0ecd4e8fdf"
+  },
+  {
+    "id": "resolved_metric:36a1de5a6a75",
+    "family": "navbar.desktop",
+    "metric": "entry_padding_horizontal",
+    "breakpoint": "base",
+    "state": "default",
+    "value": ".63em",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      11,
+      56,
+      57
+    ],
+    "resolution_chain_id": "style_chain:36a1de5a6a75"
+  },
+  {
+    "id": "resolved_metric:a78db60bc5af",
+    "family": "navbar.desktop",
+    "metric": "entry_font_size",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "1em",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      15,
+      43
+    ],
+    "resolution_chain_id": "style_chain:a78db60bc5af"
+  },
+  {
+    "id": "resolved_metric:14ba2c0439f9",
+    "family": "navbar.desktop",
+    "metric": "entry_color",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "rgba($o-white, .9)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      13,
+      14,
+      18,
+      22,
+      46,
+      47
+    ],
+    "resolution_chain_id": "style_chain:14ba2c0439f9"
+  },
+  {
+    "id": "resolved_metric:3e0a4077bbd9",
+    "family": "navbar.desktop",
+    "metric": "entry_color_hover",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-white",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      14,
+      18,
+      47
+    ],
+    "resolution_chain_id": "style_chain:3e0a4077bbd9"
+  },
+  {
+    "id": "resolved_metric:69ab9471caa5",
+    "family": "navbar.desktop",
+    "metric": "entry_background_hover",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "rgba($o-black, .08)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      16,
+      19
+    ],
+    "resolution_chain_id": "style_chain:69ab9471caa5"
+  },
+  {
+    "id": "resolved_metric:c795de4491cf",
+    "family": "navbar.desktop",
+    "metric": "background",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-brand-odoo",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      7
+    ],
+    "resolution_chain_id": "style_chain:c795de4491cf"
+  },
+  {
+    "id": "resolved_metric:cf7bf0178d7a",
+    "family": "navbar.desktop",
+    "metric": "border_bottom",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "1px solid darken($o-brand-odoo, 10%)",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      8
+    ],
+    "resolution_chain_id": "style_chain:cf7bf0178d7a"
+  },
+  {
+    "id": "resolved_metric:0ff2d4839d18",
+    "family": "navbar.desktop",
+    "metric": "padding_top",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-navbar-padding-v",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      11,
+      224
+    ],
+    "resolution_chain_id": "style_chain:0ff2d4839d18",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:453670b7b994",
+    "family": "navbar.desktop",
+    "metric": "padding_bottom",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-navbar-padding-v",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      12
+    ],
+    "resolution_chain_id": "style_chain:453670b7b994",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:15a251e9c3e2",
+    "family": "navbar.desktop",
+    "metric": "background_runtime_rule",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-navbar-background",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      14,
+      155,
+      159,
+      163
+    ],
+    "resolution_chain_id": "style_chain:15a251e9c3e2",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "rgba(0, 0, 0, 0)",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "rgba(0, 0, 0, 0)",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgba(0, 0, 0, 0)",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "rgb(113, 99, 158)",
+        "selector": ".o_main_navbar"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:07e5fb4bb7aa",
+    "family": "navbar.desktop",
+    "metric": "font_size_runtime_rule",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-navbar-font-size",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      15,
+      200,
+      207,
+      238
+    ],
+    "resolution_chain_id": "style_chain:07e5fb4bb7aa",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "14px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "14px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "16.8px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "14px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "14px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "14px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "16.8px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "14px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "14px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "16.8px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "14px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "14px",
+        "selector": ".o_main_navbar"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:3e8d0940e9d9",
+    "family": "card.bootstrap",
+    "metric": "radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(4px)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      218,
+      219,
+      220
+    ],
+    "resolution_chain_id": "style_chain:3e8d0940e9d9"
+  },
+  {
+    "id": "resolved_metric:caf4b63511f8",
+    "family": "card.bootstrap",
+    "metric": "radius_sm",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(3px)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      219
+    ],
+    "resolution_chain_id": "style_chain:caf4b63511f8"
+  },
+  {
+    "id": "resolved_metric:5f636b54adbc",
+    "family": "card.bootstrap",
+    "metric": "radius_lg",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(6px)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      220
+    ],
+    "resolution_chain_id": "style_chain:5f636b54adbc"
+  },
+  {
+    "id": "resolved_metric:c61933ceab82",
+    "family": "input.base",
+    "metric": "padding_y_compact",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "2px",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      166
+    ],
+    "resolution_chain_id": "style_chain:c61933ceab82"
+  },
+  {
+    "id": "resolved_metric:32cb1b163684",
+    "family": "input.base",
+    "metric": "padding_x_compact",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "4px",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      167
+    ],
+    "resolution_chain_id": "style_chain:32cb1b163684"
+  },
+  {
+    "id": "resolved_metric:43e03c88e9d0",
+    "family": "input.base",
+    "metric": "background_token",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "transparent",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      169,
+      170
+    ],
+    "resolution_chain_id": "style_chain:43e03c88e9d0"
+  },
+  {
+    "id": "resolved_metric:5d7a3e56dbcd",
+    "family": "input.base",
+    "metric": "required_border_color",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-brand-primary",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      171
+    ],
+    "resolution_chain_id": "style_chain:5d7a3e56dbcd"
+  },
+  {
+    "id": "resolved_metric:b7c8587a5d27",
+    "family": "dialog.modal",
+    "metric": "radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$border-radius",
+    "unit": "token",
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      265
+    ],
+    "resolution_chain_id": "style_chain:b7c8587a5d27",
+    "runtime_profiles_available": [
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "single",
+        "value": "0px",
+        "selector": ".o_dialog"
+      },
+      {
+        "profile": "single",
+        "value": "4px",
+        "selector": ".modal .modal-content"
+      },
+      {
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o_dialog .modal-content"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:cc5a4940d785",
+    "family": "popover.default",
+    "metric": "radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$border-radius",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      243
+    ],
+    "resolution_chain_id": "style_chain:cc5a4940d785"
+  },
+  {
+    "id": "resolved_metric:b478a8d64f2d",
+    "family": "input.base",
+    "metric": "padding_y",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(5)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      161,
+      164,
+      167
+    ],
+    "resolution_chain_id": "style_chain:b478a8d64f2d"
+  },
+  {
+    "id": "resolved_metric:3de0e8424399",
+    "family": "input.base",
+    "metric": "padding_x",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(10)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      162,
+      165,
+      168
+    ],
+    "resolution_chain_id": "style_chain:3de0e8424399"
+  },
+  {
+    "id": "resolved_metric:048d93b64a71",
+    "family": "input.base",
+    "metric": "padding_y_sm",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(3)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      164
+    ],
+    "resolution_chain_id": "style_chain:048d93b64a71"
+  },
+  {
+    "id": "resolved_metric:0ff7d14acf65",
+    "family": "input.base",
+    "metric": "padding_x_sm",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(8)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      165
+    ],
+    "resolution_chain_id": "style_chain:0ff7d14acf65"
+  },
+  {
+    "id": "resolved_metric:852dea411bb6",
+    "family": "input.base",
+    "metric": "padding_y_lg",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(6)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      167
+    ],
+    "resolution_chain_id": "style_chain:852dea411bb6"
+  },
+  {
+    "id": "resolved_metric:4a7355acb8ba",
+    "family": "input.base",
+    "metric": "padding_x_lg",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "o-to-rem(12)",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      168
+    ],
+    "resolution_chain_id": "style_chain:4a7355acb8ba"
+  },
+  {
+    "id": "resolved_metric:f138caca8e2c",
+    "family": "button.base",
+    "metric": "font_weight",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$font-weight-bold",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      174
+    ],
+    "resolution_chain_id": "style_chain:f138caca8e2c"
+  },
+  {
+    "id": "resolved_metric:538f58a2b2c9",
+    "family": "button.base",
+    "metric": "border_radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$border-radius",
+    "unit": "token",
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      176
+    ],
+    "resolution_chain_id": "style_chain:538f58a2b2c9",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "phone_portrait",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_portrait",
+      "phone_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "desktop",
+      "desktop",
+      "desktop",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "6px 0px 0px 6px",
+        "selector": ".btn-secondary"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "laptop",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn"
+      },
+      {
+        "profile": "laptop",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "desktop",
+        "value": "0px 4px 4px 0px",
+        "selector": ".btn"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:733edcc21da2",
+    "family": "card.form_sheet",
+    "metric": "radius",
+    "breakpoint": "mobile",
+    "state": "default",
+    "value": "0",
+    "unit": "raw",
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/views/form/form_controller.scss",
+    "line_hits": [
+      1030
+    ],
+    "resolution_chain_id": "style_chain:733edcc21da2",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "phone_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "desktop",
+      "desktop",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_form_view .o_form_sheet"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet"
+      },
+      {
+        "profile": "desktop",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "desktop",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet"
+      },
+      {
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:fd7da0addd1e",
+    "family": "card.form_sheet",
+    "metric": "radius",
+    "breakpoint": "md_up",
+    "state": "default",
+    "value": "$border-radius",
+    "unit": "token",
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/views/form/form_controller.scss",
+    "line_hits": [
+      264
+    ],
+    "resolution_chain_id": "style_chain:fd7da0addd1e",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "phone_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "desktop",
+      "desktop",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_form_view .o_form_sheet"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet"
+      },
+      {
+        "profile": "desktop",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "desktop",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet"
+      },
+      {
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
+      },
+      {
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o_form_view .o_form_sheet"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:bc5ebac0a340",
+    "family": "card.kanban_record",
+    "metric": "attachment_image_radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$border-radius",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/views/kanban/kanban_record.scss",
+    "line_hits": [
+      142
+    ],
+    "resolution_chain_id": "style_chain:bc5ebac0a340"
+  },
+  {
+    "id": "resolved_metric:400685e94d78",
+    "family": "card.kanban_record",
+    "metric": "new_button_radius",
+    "breakpoint": "base",
+    "state": "new_button",
+    "value": "0",
+    "unit": "raw",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/views/kanban/kanban_record.scss",
+    "line_hits": [
+      159
+    ],
+    "resolution_chain_id": "style_chain:400685e94d78"
+  },
+  {
+    "id": "resolved_metric:e74e31d3e840",
+    "family": "card.pos_product",
+    "metric": "image_top_radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$border-radius-lg",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/point_of_sale/static/src/app/components/product_card/product_card.scss",
+    "line_hits": [
+      23,
+      24
+    ],
+    "resolution_chain_id": "style_chain:e74e31d3e840"
+  },
+  {
+    "id": "resolved_metric:a008e6bf1b95",
+    "family": "card.pos_product",
+    "metric": "image_top_left_radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$border-radius-lg",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/point_of_sale/static/src/app/components/product_card/product_card.scss",
+    "line_hits": [
+      24
+    ],
+    "resolution_chain_id": "style_chain:a008e6bf1b95"
+  },
+  {
+    "id": "resolved_metric:aa96c05ce4b5",
+    "family": "control_panel.default",
+    "metric": "border_bottom",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "var(--ControlPanel-border-bottom, #{$o-control-panel-border-bottom})",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/search/control_panel/control_panel.scss",
+    "line_hits": [
+      2
+    ],
+    "resolution_chain_id": "style_chain:aa96c05ce4b5",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_landscape",
+      "laptop",
+      "desktop",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "0px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "laptop",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "desktop",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "wide",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "single",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "single",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "single",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:81e25e2c60a3",
+    "family": "control_panel.default",
+    "metric": "background_color",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-control-panel-background-color",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/search/control_panel/control_panel.scss",
+    "line_hits": [
+      3,
+      139,
+      186,
+      192
+    ],
+    "resolution_chain_id": "style_chain:81e25e2c60a3",
+    "runtime_profiles_available": [
+      "custom_320x568",
+      "custom_2560x1440",
+      "phone_portrait",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_landscape",
+      "laptop",
+      "desktop",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_320x568",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "custom_2560x1440",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "laptop",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "desktop",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "wide",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "single",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "single",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "single",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:c899c0c8c7f5",
+    "family": "search_view.default",
+    "metric": "background_color",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "var(--SearchBar-background-color)",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/search/search_panel/search_view.scss",
+    "line_hits": [
+      2,
+      4,
+      55,
+      70
+    ],
+    "resolution_chain_id": "style_chain:c899c0c8c7f5"
+  },
+  {
+    "id": "resolved_metric:7ebbbc2cd744",
+    "family": "search_view.default",
+    "metric": "border",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$input-border-width solid $border-color",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/search/search_panel/search_view.scss",
+    "line_hits": [
+      5,
+      8,
+      12,
+      13
+    ],
+    "resolution_chain_id": "style_chain:7ebbbc2cd744"
+  },
+  {
+    "id": "resolved_metric:5710609b948b",
+    "family": "dropdown.menu",
+    "metric": "font_size",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$dropdown-font-size",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/core/dropdown/dropdown.scss",
+    "line_hits": [
+      71
+    ],
+    "resolution_chain_id": "style_chain:5710609b948b",
+    "runtime_profiles_available": [
+      "custom_2560x1440",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_landscape",
+      "laptop",
+      "desktop",
+      "wide",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_landscape",
+      "laptop",
+      "desktop",
+      "wide",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "custom_2560x1440",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "laptop",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "desktop",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "wide",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "laptop",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "desktop",
+        "value": "14px",
+        "selector": ".o-dropdown--menu"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:9d63e1fed56d",
+    "family": "dropdown.menu",
+    "metric": "margin_top",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "var(--Dropdown_menu-margin-y, #{map-get($spacers, 1)})",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/core/dropdown/dropdown.scss",
+    "line_hits": [
+      72,
+      94
+    ],
+    "resolution_chain_id": "style_chain:9d63e1fed56d",
+    "runtime_profiles_available": [
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_landscape",
+      "laptop",
+      "desktop",
+      "wide"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_landscape",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "laptop",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "desktop",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "wide",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:bbdeebfaf43a",
+    "family": "dropdown.menu",
+    "metric": "margin_bottom",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "var(--Dropdown_menu-margin-y, #{map-get($spacers, 1)})",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/core/dropdown/dropdown.scss",
+    "line_hits": [
+      73,
+      95
+    ],
+    "resolution_chain_id": "style_chain:bbdeebfaf43a",
+    "runtime_profiles_available": [
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_landscape",
+      "laptop",
+      "desktop",
+      "wide"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_landscape",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "laptop",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "desktop",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "wide",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:3beeb3fe9658",
+    "family": "button.base",
+    "metric": "focus_hover_box_shadow",
+    "breakpoint": "base",
+    "state": "focus_hover",
+    "value": "none",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/webclient.scss",
+    "line_hits": [
+      46,
+      262,
+      264
+    ],
+    "resolution_chain_id": "style_chain:3beeb3fe9658",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "phone_portrait",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "phone_portrait",
+      "phone_portrait",
+      "phone_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "desktop",
+      "desktop",
+      "desktop",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "none",
+        "selector": ".btn"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "none",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "none",
+        "selector": ".btn-secondary"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "none",
+        "selector": ".btn"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "none",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "none",
+        "selector": ".btn"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "none",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "none",
+        "selector": ".btn"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "none",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "laptop",
+        "value": "none",
+        "selector": ".btn"
+      },
+      {
+        "profile": "laptop",
+        "value": "none",
+        "selector": ".btn-primary"
+      },
+      {
+        "profile": "desktop",
+        "value": "none",
+        "selector": ".btn"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:5555333c36fe",
+    "family": "input.base",
+    "metric": "border_bottom_width",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "0 0 $input-border-width 0",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/views/fields/fields.scss",
+    "line_hits": [
+      51,
+      52,
+      111
+    ],
+    "resolution_chain_id": "style_chain:5555333c36fe",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "desktop",
+      "desktop",
+      "desktop",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "0px",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "0px",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "0px",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "laptop",
+        "value": "0px",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "laptop",
+        "value": "0px",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "desktop",
+        "value": "0px",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "desktop",
+        "value": "0px",
+        "selector": ".form-control"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:f2c517ceba5f",
+    "family": "input.base",
+    "metric": "padding",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "$o-input-padding-y $o-input-padding-x",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/views/fields/fields.scss",
+    "line_hits": [
+      53,
+      63,
+      107,
+      111
+    ],
+    "resolution_chain_id": "style_chain:f2c517ceba5f"
+  },
+  {
+    "id": "resolved_metric:3216abae2c13",
+    "family": "input.base",
+    "metric": "background_color",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "var(--o-input-background-color, #{$input-bg})",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/views/fields/fields.scss",
+    "line_hits": [
+      54,
+      74,
+      242,
+      249
+    ],
+    "resolution_chain_id": "style_chain:3216abae2c13",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "phone_portrait",
+      "phone_landscape",
+      "phone_landscape",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_landscape",
+      "tablet_landscape",
+      "laptop",
+      "laptop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "desktop",
+      "desktop",
+      "desktop",
+      "single",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "rgb(255, 255, 255)",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "rgb(255, 255, 255)",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "phone_landscape",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgb(255, 255, 255)",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "rgb(255, 255, 255)",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "tablet_landscape",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "laptop",
+        "value": "rgb(255, 255, 255)",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "laptop",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".form-control"
+      },
+      {
+        "profile": "desktop",
+        "value": "rgb(255, 255, 255)",
+        "selector": "input.form-control"
+      },
+      {
+        "profile": "desktop",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".form-control"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:78101f32bdca",
+    "family": "report.layout",
+    "metric": "font_family",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "'Lato'",
+    "unit": "token",
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      1,
+      16
+    ],
+    "resolution_chain_id": "style_chain:78101f32bdca",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "tablet_portrait",
+      "desktop",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "Lato",
+        "selector": ".o_body_html"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "Lato",
+        "selector": ".o_body_html"
+      },
+      {
+        "profile": "desktop",
+        "value": "Lato",
+        "selector": ".o_body_html"
+      },
+      {
+        "profile": "single",
+        "value": "Lato",
+        "selector": ".o_body_html"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:f4f2d357eef1",
+    "family": "report.layout",
+    "metric": "margin_token",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "11mm",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      4,
+      25,
+      28,
+      32
+    ],
+    "resolution_chain_id": "style_chain:f4f2d357eef1"
+  },
+  {
+    "id": "resolved_metric:63132288161b",
+    "family": "report.page",
+    "metric": "padding_x",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "16px",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      2
+    ],
+    "resolution_chain_id": "style_chain:63132288161b"
+  },
+  {
+    "id": "resolved_metric:f931df17a8d4",
+    "family": "report.page",
+    "metric": "font_size",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "1rem",
+    "unit": "token",
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      12,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "resolution_chain_id": "style_chain:f931df17a8d4",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "phone_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "desktop",
+      "desktop",
+      "single",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "16px",
+        "selector": ".page"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "16px",
+        "selector": ".article"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "16px",
+        "selector": ".page"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "16px",
+        "selector": ".article"
+      },
+      {
+        "profile": "desktop",
+        "value": "16px",
+        "selector": ".page"
+      },
+      {
+        "profile": "desktop",
+        "value": "16px",
+        "selector": ".article"
+      },
+      {
+        "profile": "single",
+        "value": "16px",
+        "selector": ".page"
+      },
+      {
+        "profile": "single",
+        "value": "16px",
+        "selector": ".article"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:79cc16ee6cd4",
+    "family": "report.page",
+    "metric": "border_radius_lg",
+    "breakpoint": "base",
+    "state": "default",
+    "value": ".75rem",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      33
+    ],
+    "resolution_chain_id": "style_chain:79cc16ee6cd4"
+  },
+  {
+    "id": "resolved_metric:29312db88f58",
+    "family": "report.page",
+    "metric": "table_cell_padding_y",
+    "breakpoint": "base",
+    "state": "default",
+    "value": ".5rem",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      36,
+      38
+    ],
+    "resolution_chain_id": "style_chain:29312db88f58"
+  },
+  {
+    "id": "resolved_metric:ff5e60b47450",
+    "family": "report.page",
+    "metric": "table_cell_padding_x",
+    "breakpoint": "base",
+    "state": "default",
+    "value": ".5rem",
+    "unit": "token",
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      37,
+      39
+    ],
+    "resolution_chain_id": "style_chain:ff5e60b47450"
+  },
+  {
+    "id": "resolved_metric:98009bf3585a",
+    "family": "report.layout",
+    "metric": "padding",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "0 $o-default-report-margins",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      4,
+      5,
+      21,
+      22
+    ],
+    "resolution_chain_id": "style_chain:98009bf3585a"
+  },
+  {
+    "id": "resolved_metric:cabb204dc74d",
+    "family": "report.layout",
+    "metric": "line_height",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "1.5",
+    "unit": null,
+    "confidence": "source_plus_runtime",
+    "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      17,
+      249
+    ],
+    "resolution_chain_id": "style_chain:cabb204dc74d",
+    "runtime_profiles_available": [
+      "phone_portrait",
+      "tablet_portrait",
+      "desktop",
+      "single"
+    ],
+    "runtime_observed_values": [
+      {
+        "profile": "phone_portrait",
+        "value": "24px",
+        "selector": ".o_body_html"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "24px",
+        "selector": ".o_body_html"
+      },
+      {
+        "profile": "desktop",
+        "value": "24px",
+        "selector": ".o_body_html"
+      },
+      {
+        "profile": "single",
+        "value": "24px",
+        "selector": ".o_body_html"
+      }
+    ]
+  },
+  {
+    "id": "resolved_metric:39a4d3fe33b9",
+    "family": "report.page",
+    "metric": "button_radius",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "0.25rem",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      223,
+      255
+    ],
+    "resolution_chain_id": "style_chain:39a4d3fe33b9"
+  },
+  {
+    "id": "resolved_metric:dd0db6860f74",
+    "family": "report.page",
+    "metric": "button_font_size",
+    "breakpoint": "base",
+    "state": "default",
+    "value": "#{$btn-font-size}",
+    "unit": null,
+    "confidence": "source_only",
+    "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      177,
+      181,
+      185,
+      189
+    ],
+    "resolution_chain_id": "style_chain:dd0db6860f74"
+  }
+]

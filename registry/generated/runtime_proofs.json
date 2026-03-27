@@ -1,0 +1,5536 @@
+[
+  {
+    "id": "runtime_proof:e8e991063a33",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:671d68a9fced",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:cf0973805bbb",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:d7697ea27abf",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:26c833661973",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:67db3415857f",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:024d7781d592",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:7d9c22f16790",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:4966fc2b0c3a",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:52c1beb158f4",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:94e6f32c0924",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:020c825459c4",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:45b66167120d",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:77ed8ce6ca20",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:04a273d0b3f4",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:5a787245ed42",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:c733c26c7896",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:d005291854a4",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:c2c807af61fe",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:f16056d0957f",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:65f914f2284d",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:eefe1c4e58db",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:2c805fc41747",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:b81edb0223c9",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:4af7b8c0d4c9",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:1600f3465356",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "45px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:f979506bda38",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:362f78f4f3e3",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:938e2f9d7f8c",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:4cab43c4c4ed",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:f0f34297e0a2",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:a45a41cd0ebb",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:578902c44f3a",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:f9b684a8ba58",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:0ec929e4f714",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:40382e38c3e6",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:81f056997d3c",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:b3bd8452f025",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:d321125e67b5",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:eb61f3fedc33",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:c3a1f94f441e",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:23c77ad4e318",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:f0d8fb5dac4c",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:0470aacb148e",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:2d474f032471",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:dfd444e21383",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:5b613eee99c6",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:818f27a0e146",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:e8fbc89c5883",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:0698f8e34cb7",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:83b354fb24c9",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:377188d179c7",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:5ff714c50858",
+    "metric_id": "resolved_metric:0c0ecd4e8fdf",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:8971cee4b39b",
+    "metric_id": "resolved_metric:36a1de5a6a75",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:0d0c88b2d15f",
+    "metric_id": "resolved_metric:a78db60bc5af",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:602489b88749",
+    "metric_id": "resolved_metric:14ba2c0439f9",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:bc473149f97e",
+    "metric_id": "resolved_metric:3e0a4077bbd9",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:ee12af500ef9",
+    "metric_id": "resolved_metric:69ab9471caa5",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:bbe5c2855d67",
+    "metric_id": "resolved_metric:c795de4491cf",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:35d5f146c43c",
+    "metric_id": "resolved_metric:cf7bf0178d7a",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:c2730cc41241",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:c34b5e9642c9",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:17b620fa7a3e",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:5ae3fd096277",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:46929aacf140",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:346adf105199",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:51ea9597e46c",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:264a53dbb970",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:77788d2fb6fb",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:14dbb8b6e249",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:c8f77b9a54ca",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:b53fc3ac4283",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:27e04a371a4b",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:e5b12d7b0377",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:346695d8bcb6",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:c0f6a5655843",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:b2d627b2bf6d",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:3788aca45af0",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:05dbe9e667ce",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:37472f7e9511",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:680bf5e23d69",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:7e2cbc0ee920",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:f754808b7237",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:902225d71da2",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:255b43b45398",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:0d51523dcb26",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:713abd687564",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:726190c74937",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:fd687fb75b05",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:1837be8db66e",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:985cf9327760",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:4adb9e74c3b0",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:d9ef10227465",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:1a91aef4b395",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:a3661b1c62ca",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:34faef3824ee",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:a657f3f7984d",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:f1b555fb018a",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:b986270c547b",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:97ee1d7176a5",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:9c0ad1b68143",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:84619c092dc6",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:6b52366ff805",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:dc30026787e9",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:c534a56fdbeb",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:180da1600a8d",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:44a49fd9f3fb",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:681c9b92d20d",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:c7e2cd5a8479",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:4e7ca81a3ec4",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:e6d36c4e7487",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:e0a352c6e73e",
+    "metric_id": "resolved_metric:453670b7b994",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:d86d9edd3d86",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:59d19f0f70f6",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:c8888c13c5e1",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:53b64bd54159",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:cb8e07bae733",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:5bb177be2b22",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:86fc82bf8587",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:333265230336",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:0c20a14b05c8",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:85084b91cfcb",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:8fcbe45dbce4",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:198ece0ceaca",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:f59c7f7b1dc7",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:8971a822ea3a",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:9bf55cfc6a3a",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:33a1e1aff263",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:2ad3d8125fda",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:c4134d1d1587",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:2c9418f88a45",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:98b5c14a22bc",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:b8a6526a3a64",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:9942d34c4d76",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:51470ba3e0d0",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:f6cc08c2f7f8",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:3d5708736ad8",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:2e936320a6f5",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:7b13ff2a4585",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:a227a0bef528",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:2266d398e887",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:ab850a03fd3f",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:d550c2a87a9c",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:85cf4f3b3da0",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:d533ef9ae0d1",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:6949d5ab4c96",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:095b71e1ff37",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:8c09fd57d0d9",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:d3b316b6b7e8",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:990eb3c14f67",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:36330a14b4a3",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:8b19640ddcd1",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:f9d43031f189",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:99d6e65a4f61",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:1f0999a8f6da",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:8386aa948531",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:eb5221d5c890",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:8060baeff2c0",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:c7c2d697557a",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:9bf7e0526a77",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:3402ed723ca8",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:f50f4310207e",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_main_navbar",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:d280993745c1",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_menu_brand",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16.8px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:fa25ed64c50e",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_navbar_apps_menu",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:817ac90471a5",
+    "metric_id": "resolved_metric:3e8d0940e9d9",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:695dc5f9c34c",
+    "metric_id": "resolved_metric:caf4b63511f8",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:3001e0fb16de",
+    "metric_id": "resolved_metric:5f636b54adbc",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:d220ffd10585",
+    "metric_id": "resolved_metric:c61933ceab82",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:79b58039ec9d",
+    "metric_id": "resolved_metric:32cb1b163684",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:42fd6d2cc531",
+    "metric_id": "resolved_metric:43e03c88e9d0",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:dc02256c21dc",
+    "metric_id": "resolved_metric:5d7a3e56dbcd",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:1f8f57bd338e",
+    "metric_id": "resolved_metric:b7c8587a5d27",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_dialog",
+    "breakpoint": "base",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_dialog_probe_v2/runtime-proof.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:6002f6e31aa5",
+    "metric_id": "resolved_metric:b7c8587a5d27",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".modal .modal-content",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_dialog_probe_v2/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:b2e00318a83b",
+    "metric_id": "resolved_metric:b7c8587a5d27",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_dialog .modal-content",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_dialog_probe_v2/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:b20c13a7b7e7",
+    "metric_id": "resolved_metric:cc5a4940d785",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:52a3417da284",
+    "metric_id": "resolved_metric:b478a8d64f2d",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:44b047af17f2",
+    "metric_id": "resolved_metric:3de0e8424399",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:dd40f726283d",
+    "metric_id": "resolved_metric:048d93b64a71",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:673f846049d1",
+    "metric_id": "resolved_metric:0ff7d14acf65",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:92764040cfd4",
+    "metric_id": "resolved_metric:852dea411bb6",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:0c967cd7002f",
+    "metric_id": "resolved_metric:4a7355acb8ba",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:907544a4634c",
+    "metric_id": "resolved_metric:f138caca8e2c",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:d5d863067ab1",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "base",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:05393c8724c6",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:2857a3f4ef4e",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "6px 0px 0px 6px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:6f61e7d1bd3e",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:628c01a66042",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:88f8f04ae723",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:06b1928db39f",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:463b360cbd60",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:01674419b8f9",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:2ad1399e08ed",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:0b20f5c94132",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:8b8d10d5c4a4",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:0b2a092b74c2",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:59a6a137339f",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:fe049c6b37b2",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:266c75b3a55c",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:2e318f279fb7",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px 0px 0px 4px",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:06f332d842f5",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px 0px 0px 4px",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:883ea4e25a5b",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:769227ccc046",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:0ab2837bf334",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:7a84f665a3b7",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "mobile",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:657bbe4df2d7",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:a22dc65a4c65",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:836aa8d2c389",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:04ccc8f03e13",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:1d7a9ba0f7f4",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:27fa821b7861",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_probe_v2/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:996b6c175716",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_probe_v2/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:d6dd65b592d3",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "md_up",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:45a3a4ab7fa4",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:c399613986ad",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:85e1795eec72",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:559e2c598e98",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:c0828e81c6b9",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:ac0dc322e838",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_probe_v2/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:fa1c45283648",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_form_view .o_form_sheet",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_form_sheet_probe_v2/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:f492a47d5a62",
+    "metric_id": "resolved_metric:bc5ebac0a340",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:2d2387dccd22",
+    "metric_id": "resolved_metric:400685e94d78",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:7f079e0e028d",
+    "metric_id": "resolved_metric:e74e31d3e840",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:7a866e2d95e5",
+    "metric_id": "resolved_metric:a008e6bf1b95",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:aa09d5c5c061",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:0528092fa7b9",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:44914e943b04",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:bd66b15f2ae3",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:3360c69ca498",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:c66087c8bf88",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:7565b1967485",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:d8fa17c6df57",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:eb1f14c70296",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:20776fda4a93",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:78d7905beaeb",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "base",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:b7a9c9f78103",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "custom_2560x1440",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from custom_2560x1440."
+  },
+  {
+    "id": "runtime_proof:ff9b3a7a31d6",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:16397c4c4041",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:cb56f190a96f",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:3a5c0dcd9d66",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:ca9a71df0588",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:6584a6744590",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:d0f5d813c052",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:5163c4ac172f",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_control_panel",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:6167905f0340",
+    "metric_id": "resolved_metric:c899c0c8c7f5",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:db2236fcbd61",
+    "metric_id": "resolved_metric:7ebbbc2cd744",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:634870b9e0f0",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "base",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:b5153fef1ef8",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:4e6ea49ab7e2",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:b87fe90d57d5",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:72b8f8cf050a",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:f91c44e42348",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:dcbae6ee6043",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:5d436d1d8220",
+    "metric_id": "resolved_metric:5710609b948b",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "artifact_path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:d0cccda18b8b",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "base",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:ed896cad1ea9",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:2e6e149e3ee0",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:c22dbd86bc1e",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:3b9872609818",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:dfe22106f8f9",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:3cd99bb8ed10",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "base",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:eaa372a0a993",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:fe84ef8fd722",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:60473792ffc2",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:142fc39510b6",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:06c562486eaf",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o-dropdown--menu",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "4px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:1a2d32814fc5",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "base",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:d16f517ff83c",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:3063acc091f9",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:6e49e391beee",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:9e76959fa2cc",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:c4f5f877bde1",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:22ebcdc08e95",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:3ab8309bdd63",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:638610cf2ff3",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:31cd40d45247",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:3fdd8d9d21e6",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:7fe5a57a1781",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:bb22aa2c4832",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:f5b356fde4a0",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:e3d2df80e6b2",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:ec376f62041f",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:73c6c44a64f4",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:86c74877e243",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:db26bb0ba764",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:bd5fad62beb8",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-primary",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:6a7fafb01175",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".btn-secondary",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "artifact_path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:f3e40aacd300",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "base",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:014c4f983f7d",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:7b3350821e2b",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:f01cd9900b26",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:7080e23744d9",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:d419beb35798",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:f048dac8f1b1",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:b9722e0575d5",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:2c6a652c8ff3",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:70aa953f095d",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:a8a0141c9d33",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:bd4736f2b2a1",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:df3f4fa7a39d",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:679ce0cc3234",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:ba3268d2b5e9",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_input",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:ba7933c162de",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_searchview input",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:53a757ba1aef",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_input",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:dfa840e59d06",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_searchview input",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:4fd947a68ee2",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_input",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:ad32192eee0e",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "artifact_path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:2c629437db3d",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_searchview input",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "artifact_path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:6b0eaaf48869",
+    "metric_id": "resolved_metric:f2c517ceba5f",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:462d567fa6cf",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "base",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:4ea4b8d70928",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:c117b0295e22",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:88afdfd15ce7",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "phone_landscape",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_landscape."
+  },
+  {
+    "id": "runtime_proof:e4bf3c2c1512",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:57ed09ab1d8e",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:c450a95b3f40",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:e11a07a018ee",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "tablet_landscape",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_landscape."
+  },
+  {
+    "id": "runtime_proof:2a20c60a9889",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:ba178ed6479b",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "laptop",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from laptop."
+  },
+  {
+    "id": "runtime_proof:0a9b050b5998",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:24088a79506d",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:77f5d027fbe8",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": "input.form-control",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:72480167829b",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "wide",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "artifact_path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "notes": "Responsive runtime observation from wide."
+  },
+  {
+    "id": "runtime_proof:e0e67ad3091b",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_input",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:9ce91ef8ce13",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_searchview input",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:e5d8035d1f7e",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_input",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:e7c4d140dcee",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_searchview input",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:89426a7e1a34",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_input",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:219ac8f152c9",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".form-control",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:f512ee37cb93",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_searchview input",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "artifact_path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:0a2a65c149dd",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "base",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "Lato",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:c546cfeb053b",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "Lato",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:c5719ecfc77e",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "Lato",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:0170a5b616d3",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "Lato",
+    "artifact_path": "artifacts/runtime/live_report_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:5a861a7223c2",
+    "metric_id": "resolved_metric:f4f2d357eef1",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:901618e5aa90",
+    "metric_id": "resolved_metric:63132288161b",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:81db59fe524e",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".page",
+    "breakpoint": "base",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:8e72c747c96f",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".article",
+    "breakpoint": "phone_portrait",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from phone_portrait."
+  },
+  {
+    "id": "runtime_proof:4644fdada9cd",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".page",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:900a65195a17",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".article",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:87e073e5bb90",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".page",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:4db3a2a22876",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".article",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:9efd5042a86d",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".page",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:1b775bc74bc9",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".article",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "artifact_path": "artifacts/runtime/live_report_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:0192de6ff453",
+    "metric_id": "resolved_metric:79cc16ee6cd4",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:d1699a57a4f4",
+    "metric_id": "resolved_metric:29312db88f58",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:30c8284468c5",
+    "metric_id": "resolved_metric:ff5e60b47450",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:42acc19b44dc",
+    "metric_id": "resolved_metric:98009bf3585a",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:e2b01936e138",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "base",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "24px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Runtime/browser validation captured for this metric."
+  },
+  {
+    "id": "runtime_proof:611948e9e32c",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "tablet_portrait",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "24px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from tablet_portrait."
+  },
+  {
+    "id": "runtime_proof:c607dcca15a3",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "desktop",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "24px",
+    "artifact_path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "notes": "Responsive runtime observation from desktop."
+  },
+  {
+    "id": "runtime_proof:7db2a8ebcdf2",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "status": "source_plus_runtime",
+    "confidence": "source_plus_runtime",
+    "selector": ".o_body_html",
+    "breakpoint": "single",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "24px",
+    "artifact_path": "artifacts/runtime/live_report_probe/runtime-proof.json",
+    "notes": "Responsive runtime observation from single."
+  },
+  {
+    "id": "runtime_proof:7b42ede4f78e",
+    "metric_id": "resolved_metric:39a4d3fe33b9",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  },
+  {
+    "id": "runtime_proof:a226149c8fc1",
+    "metric_id": "resolved_metric:dd0db6860f74",
+    "status": "source_only",
+    "confidence": "source_only",
+    "selector": null,
+    "breakpoint": "base",
+    "profile": null,
+    "viewport": null,
+    "observed_value": null,
+    "artifact_path": null,
+    "notes": "Runtime/browser validation has not yet been executed for this metric in the current scan."
+  }
+]

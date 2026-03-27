@@ -1,0 +1,3908 @@
+[
+  {
+    "id": "uupm_reference:407671848018",
+    "path": ".claude/skills/banner-design/SKILL.md",
+    "category": "skill",
+    "title": "Banner Design - Multi-Format Creative Banner System",
+    "summary": "---",
+    "line_count": 192,
+    "keywords": [
+      "skills",
+      "banner",
+      "design",
+      "SKILL",
+      "skill"
+    ],
+    "citation_excerpt": "---\nname: ckm:banner-design\ndescription: \"Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI-generated visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display"
+  },
+  {
+    "id": "uupm_reference:88a52b169137",
+    "path": ".claude/skills/banner-design/references/banner-sizes-and-styles.md",
+    "category": "reference_doc",
+    "title": "Banner Sizes & Art Direction Styles Reference",
+    "summary": "| Platform | Type | Size (px) | Aspect Ratio |",
+    "line_count": 118,
+    "keywords": [
+      "skills",
+      "banner",
+      "design",
+      "sizes",
+      "and",
+      "styles",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Banner Sizes & Art Direction Styles Reference\n\n## Complete Banner Sizes"
+  },
+  {
+    "id": "uupm_reference:f7c5235097f3",
+    "path": ".claude/skills/brand/SKILL.md",
+    "category": "skill",
+    "title": "Brand",
+    "summary": "---",
+    "line_count": 97,
+    "keywords": [
+      "skills",
+      "brand",
+      "SKILL",
+      "skill"
+    ],
+    "citation_excerpt": "---\nname: ckm:brand\ndescription: Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides."
+  },
+  {
+    "id": "uupm_reference:c8375932293b",
+    "path": ".claude/skills/brand/references/approval-checklist.md",
+    "category": "reference_doc",
+    "title": "Asset Approval Checklist",
+    "summary": "Comprehensive checklist for reviewing marketing assets before approval.",
+    "line_count": 169,
+    "keywords": [
+      "skills",
+      "brand",
+      "approval",
+      "checklist",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Asset Approval Checklist\n\nComprehensive checklist for reviewing marketing assets before approval."
+  },
+  {
+    "id": "uupm_reference:b81166be0a02",
+    "path": ".claude/skills/brand/references/asset-organization.md",
+    "category": "reference_doc",
+    "title": "Asset Organization Guide",
+    "summary": "Guidelines for organizing marketing assets in a structured, searchable system.",
+    "line_count": 157,
+    "keywords": [
+      "skills",
+      "brand",
+      "asset",
+      "organization",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Asset Organization Guide\n\nGuidelines for organizing marketing assets in a structured, searchable system."
+  },
+  {
+    "id": "uupm_reference:efc27de736ea",
+    "path": ".claude/skills/brand/references/brand-guideline-template.md",
+    "category": "reference_doc",
+    "title": "Brand Guidelines Template",
+    "summary": "Use this template to create comprehensive brand guidelines for any project.",
+    "line_count": 140,
+    "keywords": [
+      "skills",
+      "brand",
+      "guideline",
+      "template",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Brand Guidelines Template\n\nUse this template to create comprehensive brand guidelines for any project."
+  },
+  {
+    "id": "uupm_reference:ccdc43849ac1",
+    "path": ".claude/skills/brand/references/color-palette-management.md",
+    "category": "reference_doc",
+    "title": "Color Palette Management",
+    "summary": "Guidelines for defining, extracting, and enforcing brand colors.",
+    "line_count": 186,
+    "keywords": [
+      "skills",
+      "brand",
+      "color",
+      "palette",
+      "management",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Color Palette Management\n\nGuidelines for defining, extracting, and enforcing brand colors."
+  },
+  {
+    "id": "uupm_reference:9e132f59f5d4",
+    "path": ".claude/skills/brand/references/consistency-checklist.md",
+    "category": "reference_doc",
+    "title": "Brand Consistency Checklist",
+    "summary": "- [ ] Correct logo version used",
+    "line_count": 94,
+    "keywords": [
+      "skills",
+      "brand",
+      "consistency",
+      "checklist",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Brand Consistency Checklist\n\n## Visual Consistency"
+  },
+  {
+    "id": "uupm_reference:d84e7889ae17",
+    "path": ".claude/skills/brand/references/logo-usage-rules.md",
+    "category": "reference_doc",
+    "title": "Logo Usage Rules",
+    "summary": "Guidelines for proper logo implementation across all marketing materials.",
+    "line_count": 185,
+    "keywords": [
+      "skills",
+      "brand",
+      "logo",
+      "usage",
+      "rules",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Logo Usage Rules\n\nGuidelines for proper logo implementation across all marketing materials."
+  },
+  {
+    "id": "uupm_reference:ff5a8b0da24f",
+    "path": ".claude/skills/brand/references/messaging-framework.md",
+    "category": "reference_doc",
+    "title": "Messaging Framework",
+    "summary": "```",
+    "line_count": 85,
+    "keywords": [
+      "skills",
+      "brand",
+      "messaging",
+      "framework",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Messaging Framework\n\n## Framework Structure"
+  },
+  {
+    "id": "uupm_reference:9671440d96a8",
+    "path": ".claude/skills/brand/references/typography-specifications.md",
+    "category": "reference_doc",
+    "title": "Typography Specifications",
+    "summary": "Guidelines for defining and implementing brand typography.",
+    "line_count": 214,
+    "keywords": [
+      "skills",
+      "brand",
+      "typography",
+      "specifications",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Typography Specifications\n\nGuidelines for defining and implementing brand typography."
+  },
+  {
+    "id": "uupm_reference:f73b597aef40",
+    "path": ".claude/skills/brand/references/update.md",
+    "category": "reference_doc",
+    "title": "Overview",
+    "summary": "Update brand colors, typography, and style - automatically syncs to all design system files.",
+    "line_count": 118,
+    "keywords": [
+      "skills",
+      "brand",
+      "update",
+      "reference_doc"
+    ],
+    "citation_excerpt": "Update brand colors, typography, and style - automatically syncs to all design system files.\n\n<args>$ARGUMENTS</args>"
+  },
+  {
+    "id": "uupm_reference:f2a8c12b4be0",
+    "path": ".claude/skills/brand/references/visual-identity.md",
+    "category": "reference_doc",
+    "title": "Visual Identity Basics",
+    "summary": "- **Primary:** Full logo (horizontal/stacked)",
+    "line_count": 96,
+    "keywords": [
+      "skills",
+      "brand",
+      "visual",
+      "identity",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Visual Identity Basics\n\n## Core Visual Elements"
+  },
+  {
+    "id": "uupm_reference:bffbe3199163",
+    "path": ".claude/skills/brand/references/voice-framework.md",
+    "category": "reference_doc",
+    "title": "Brand Voice Framework",
+    "summary": "**Voice** = Brand's personality (consistent)",
+    "line_count": 88,
+    "keywords": [
+      "skills",
+      "brand",
+      "voice",
+      "framework",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Brand Voice Framework\n\n## Voice vs. Tone"
+  },
+  {
+    "id": "uupm_reference:3e67af747fc0",
+    "path": ".claude/skills/brand/scripts/extract-colors.cjs",
+    "category": "misc",
+    "title": "!/usr/bin/env node",
+    "summary": "/**",
+    "line_count": 341,
+    "keywords": [
+      "skills",
+      "brand",
+      "scripts",
+      "extract",
+      "colors",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n/**\n * extract-colors.cjs"
+  },
+  {
+    "id": "uupm_reference:6d701e8c1e57",
+    "path": ".claude/skills/brand/scripts/inject-brand-context.cjs",
+    "category": "misc",
+    "title": "!/usr/bin/env node",
+    "summary": "/**",
+    "line_count": 349,
+    "keywords": [
+      "skills",
+      "brand",
+      "scripts",
+      "inject",
+      "context",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n/**\n * inject-brand-context.cjs"
+  },
+  {
+    "id": "uupm_reference:ded3700a735f",
+    "path": ".claude/skills/brand/scripts/sync-brand-to-tokens.cjs",
+    "category": "misc",
+    "title": "!/usr/bin/env node",
+    "summary": "/**",
+    "line_count": 266,
+    "keywords": [
+      "skills",
+      "brand",
+      "scripts",
+      "sync",
+      "to",
+      "tokens",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n/**\n * sync-brand-to-tokens.cjs"
+  },
+  {
+    "id": "uupm_reference:de26262bc42c",
+    "path": ".claude/skills/brand/scripts/validate-asset.cjs",
+    "category": "misc",
+    "title": "!/usr/bin/env node",
+    "summary": "/**",
+    "line_count": 387,
+    "keywords": [
+      "skills",
+      "brand",
+      "scripts",
+      "validate",
+      "asset",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n/**\n * validate-asset.cjs"
+  },
+  {
+    "id": "uupm_reference:3c395ef92113",
+    "path": ".claude/skills/brand/templates/brand-guidelines-starter.md",
+    "category": "template",
+    "title": "Brand Guidelines v1.0",
+    "summary": "> Last updated: {DATE}",
+    "line_count": 275,
+    "keywords": [
+      "skills",
+      "brand",
+      "guidelines",
+      "starter",
+      "template"
+    ],
+    "citation_excerpt": "# Brand Guidelines v1.0\n\n> Last updated: {DATE}"
+  },
+  {
+    "id": "uupm_reference:cf0b25fe5a46",
+    "path": ".claude/skills/design/SKILL.md",
+    "category": "skill",
+    "title": "Design",
+    "summary": "---",
+    "line_count": 302,
+    "keywords": [
+      "skills",
+      "design",
+      "SKILL",
+      "skill"
+    ],
+    "citation_excerpt": "---\nname: ckm:design\ndescription: \"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15"
+  },
+  {
+    "id": "uupm_reference:1b2228c036fb",
+    "path": ".claude/skills/design/data/cip/deliverables.csv",
+    "category": "misc",
+    "title": "deliverables.csv",
+    "summary": "No,Deliverable,Category,Keywords,Description,Dimensions,File Format,Logo Placement,Color Usage,Typography Notes,Mockup Context,Best Practices,Avoid",
+    "line_count": 51,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "deliverables",
+      "misc"
+    ],
+    "citation_excerpt": "No,Deliverable,Category,Keywords,Description,Dimensions,File Format,Logo Placement,Color Usage,Typography Notes,Mockup Context,Best Practices,Avoid\n1,Primary Logo,Core Identity,logo main primary brand mark,Main logo used as primary brand identifier,Vector scalable,SVG AI EPS PNG,Center prominent,Ful",
+    "row_count": 50,
+    "column_count": 13
+  },
+  {
+    "id": "uupm_reference:95b6529c39de",
+    "path": ".claude/skills/design/data/cip/industries.csv",
+    "category": "misc",
+    "title": "industries.csv",
+    "summary": "No,Industry,Keywords,CIP Style,Primary Colors,Secondary Colors,Typography,Key Deliverables,Mood,Best Practices,Avoid",
+    "line_count": 21,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "industries",
+      "misc"
+    ],
+    "citation_excerpt": "No,Industry,Keywords,CIP Style,Primary Colors,Secondary Colors,Typography,Key Deliverables,Mood,Best Practices,Avoid\n1,Technology,tech software saas startup digital,Modern Tech Geometric,#6366F1 #0EA5E9 #10B981,#8B5CF6 #F8FAFC,Geometric sans modern,Business cards office signage digital templates veh",
+    "row_count": 20,
+    "column_count": 11
+  },
+  {
+    "id": "uupm_reference:f34e0194f945",
+    "path": ".claude/skills/design/data/cip/mockup-contexts.csv",
+    "category": "misc",
+    "title": "mockup-contexts.csv",
+    "summary": "No,Context Name,Category,Keywords,Scene Description,Lighting,Environment,Props,Camera Angle,Background,Style Notes,Best For,Prompt Modifiers",
+    "line_count": 21,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "mockup",
+      "contexts",
+      "misc"
+    ],
+    "citation_excerpt": "No,Context Name,Category,Keywords,Scene Description,Lighting,Environment,Props,Camera Angle,Background,Style Notes,Best For,Prompt Modifiers\n1,Marble Desk,Stationery,marble luxury desk surface premium,Business cards on white marble desk surface,Soft natural daylight,Minimalist desk setup,Pen plant s",
+    "row_count": 20,
+    "column_count": 13
+  },
+  {
+    "id": "uupm_reference:53d0497a6e5f",
+    "path": ".claude/skills/design/data/cip/styles.csv",
+    "category": "misc",
+    "title": "styles.csv",
+    "summary": "No,Style Name,Category,Keywords,Description,Primary Colors,Secondary Colors,Typography,Materials,Finishes,Mood,Best For,Avoid For",
+    "line_count": 21,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "styles",
+      "misc"
+    ],
+    "citation_excerpt": "No,Style Name,Category,Keywords,Description,Primary Colors,Secondary Colors,Typography,Materials,Finishes,Mood,Best For,Avoid For\n1,Corporate Minimal,Professional,minimal clean corporate professional,Clean minimal corporate aesthetics with restrained color use,#0F172A #1E3A8A #FFFFFF,#64748B #E2E8F0",
+    "row_count": 20,
+    "column_count": 13
+  },
+  {
+    "id": "uupm_reference:f5237429f8a9",
+    "path": ".claude/skills/design/data/icon/styles.csv",
+    "category": "misc",
+    "title": "styles.csv",
+    "summary": "id,name,description,stroke_width,fill,best_for,keywords",
+    "line_count": 16,
+    "keywords": [
+      "skills",
+      "design",
+      "icon",
+      "styles",
+      "misc"
+    ],
+    "citation_excerpt": "id,name,description,stroke_width,fill,best_for,keywords\noutlined,Outlined,\"Clean stroke-based icons with no fill, open paths\",2px,none,\"UI interfaces, web apps, dashboards\",\"outline line stroke open clean\"\nfilled,Filled,\"Solid filled shapes with no stroke, bold presence\",0,solid,\"Mobile apps, nav ba",
+    "row_count": 15,
+    "column_count": 7
+  },
+  {
+    "id": "uupm_reference:ff932c4ae81e",
+    "path": ".claude/skills/design/data/logo/colors.csv",
+    "category": "misc",
+    "title": "colors.csv",
+    "summary": "No,Palette Name,Category,Keywords,Primary Hex,Secondary Hex,Accent Hex,Background Hex,Text Hex,Psychology,Best For,Avoid For",
+    "line_count": 56,
+    "keywords": [
+      "skills",
+      "design",
+      "logo",
+      "colors",
+      "misc"
+    ],
+    "citation_excerpt": "No,Palette Name,Category,Keywords,Primary Hex,Secondary Hex,Accent Hex,Background Hex,Text Hex,Psychology,Best For,Avoid For\n1,Classic Blue Trust,Professional,\"trust, stability, corporate, reliable\",#003366,#0055A4,#FFD700,#FFFFFF,#1A1A1A,Trust reliability professionalism,Finance legal healthcare co",
+    "row_count": 55,
+    "column_count": 12
+  },
+  {
+    "id": "uupm_reference:da9d7a4f5228",
+    "path": ".claude/skills/design/data/logo/industries.csv",
+    "category": "misc",
+    "title": "industries.csv",
+    "summary": "No,Industry,Keywords,Recommended Styles,Primary Colors,Typography,Common Symbols,Mood,Best Practices,Avoid",
+    "line_count": 56,
+    "keywords": [
+      "skills",
+      "design",
+      "logo",
+      "industries",
+      "misc"
+    ],
+    "citation_excerpt": "No,Industry,Keywords,Recommended Styles,Primary Colors,Typography,Common Symbols,Mood,Best Practices,Avoid\n1,Technology,tech startup saas software app,Minimalist Abstract Mark Gradient Geometric,#6366F1 #0EA5E9 #10B981,Modern sans-serif geometric,Circuit nodes data infinity loop,Innovative forward-t",
+    "row_count": 55,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:4b6606f0059c",
+    "path": ".claude/skills/design/data/logo/styles.csv",
+    "category": "misc",
+    "title": "styles.csv",
+    "summary": "No,Style Name,Category,Keywords,Primary Colors,Secondary Colors,Typography,Effects,Best For,Avoid For,Complexity,Era",
+    "line_count": 56,
+    "keywords": [
+      "skills",
+      "design",
+      "logo",
+      "styles",
+      "misc"
+    ],
+    "citation_excerpt": "No,Style Name,Category,Keywords,Primary Colors,Secondary Colors,Typography,Effects,Best For,Avoid For,Complexity,Era\n1,Minimalist,General,\"clean, simple, essential, whitespace, geometric, modern\",#000000 #FFFFFF #F5F5F5,Single accent only,Sans-serif thin weight,\"None, sharp edges, high contrast\",Tec",
+    "row_count": 55,
+    "column_count": 12
+  },
+  {
+    "id": "uupm_reference:0074b15a7a9a",
+    "path": ".claude/skills/design/references/banner-sizes-and-styles.md",
+    "category": "reference_doc",
+    "title": "Banner Sizes & Art Direction Styles Reference",
+    "summary": "| Platform | Type | Size (px) | Aspect Ratio |",
+    "line_count": 118,
+    "keywords": [
+      "skills",
+      "design",
+      "banner",
+      "sizes",
+      "and",
+      "styles",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Banner Sizes & Art Direction Styles Reference\n\n## Complete Banner Sizes"
+  },
+  {
+    "id": "uupm_reference:e4030566b416",
+    "path": ".claude/skills/design/references/cip-deliverable-guide.md",
+    "category": "reference_doc",
+    "title": "CIP Deliverable Guide",
+    "summary": "- Vector format (SVG, AI, EPS)",
+    "line_count": 95,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "deliverable",
+      "guide",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# CIP Deliverable Guide\n\n## Core Identity"
+  },
+  {
+    "id": "uupm_reference:381c4552c739",
+    "path": ".claude/skills/design/references/cip-design.md",
+    "category": "reference_doc",
+    "title": "CIP Design Reference",
+    "summary": "Corporate Identity Program design with 50+ deliverables, 20 styles, 20 industries. Generate mockups with Gemini Nano Banana (Flash/Pro).",
+    "line_count": 121,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# CIP Design Reference\n\nCorporate Identity Program design with 50+ deliverables, 20 styles, 20 industries. Generate mockups with Gemini Nano Banana (Flash/Pro)."
+  },
+  {
+    "id": "uupm_reference:48715b491102",
+    "path": ".claude/skills/design/references/cip-prompt-engineering.md",
+    "category": "reference_doc",
+    "title": "CIP Mockup Prompt Engineering",
+    "summary": "```",
+    "line_count": 84,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "prompt",
+      "engineering",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# CIP Mockup Prompt Engineering\n\n## Base Prompt Structure"
+  },
+  {
+    "id": "uupm_reference:a732ed28ca60",
+    "path": ".claude/skills/design/references/cip-style-guide.md",
+    "category": "reference_doc",
+    "title": "CIP Design Style Guide",
+    "summary": "**Industries:** Finance, Legal, Consulting, Tech",
+    "line_count": 68,
+    "keywords": [
+      "skills",
+      "design",
+      "cip",
+      "style",
+      "guide",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# CIP Design Style Guide\n\n## Corporate Minimal"
+  },
+  {
+    "id": "uupm_reference:4e3afaaaf613",
+    "path": ".claude/skills/design/references/design-routing.md",
+    "category": "reference_doc",
+    "title": "Design Routing Guide",
+    "summary": "When to use each design sub-skill.",
+    "line_count": 207,
+    "keywords": [
+      "skills",
+      "design",
+      "routing",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Design Routing Guide\n\nWhen to use each design sub-skill."
+  },
+  {
+    "id": "uupm_reference:afe96a0f21fb",
+    "path": ".claude/skills/design/references/icon-design.md",
+    "category": "reference_doc",
+    "title": "Icon Design Reference",
+    "summary": "AI-powered SVG icon generation using Gemini 3.1 Pro Preview. 15 styles, 12 categories, multi-size export.",
+    "line_count": 122,
+    "keywords": [
+      "skills",
+      "design",
+      "icon",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Icon Design Reference\n\nAI-powered SVG icon generation using Gemini 3.1 Pro Preview. 15 styles, 12 categories, multi-size export."
+  },
+  {
+    "id": "uupm_reference:9e6a16d6d147",
+    "path": ".claude/skills/design/references/logo-color-psychology.md",
+    "category": "reference_doc",
+    "title": "Logo Color Psychology",
+    "summary": "- **Psychology:** Trust, stability, professionalism, calm",
+    "line_count": 101,
+    "keywords": [
+      "skills",
+      "design",
+      "logo",
+      "color",
+      "psychology",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Logo Color Psychology\n\n## Primary Color Meanings"
+  },
+  {
+    "id": "uupm_reference:c0ec568cf886",
+    "path": ".claude/skills/design/references/logo-design.md",
+    "category": "reference_doc",
+    "title": "Logo Design Reference",
+    "summary": "AI-powered logo design with 55+ styles, 30 color palettes, 25 industry guides. Uses Gemini Nano Banana models.",
+    "line_count": 92,
+    "keywords": [
+      "skills",
+      "design",
+      "logo",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Logo Design Reference\n\nAI-powered logo design with 55+ styles, 30 color palettes, 25 industry guides. Uses Gemini Nano Banana models."
+  },
+  {
+    "id": "uupm_reference:7811ff89c9ea",
+    "path": ".claude/skills/design/references/logo-prompt-engineering.md",
+    "category": "reference_doc",
+    "title": "Logo AI Prompt Engineering",
+    "summary": "```",
+    "line_count": 158,
+    "keywords": [
+      "skills",
+      "design",
+      "logo",
+      "prompt",
+      "engineering",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Logo AI Prompt Engineering\n\n## Core Prompt Structure"
+  },
+  {
+    "id": "uupm_reference:ce8283a54be0",
+    "path": ".claude/skills/design/references/logo-style-guide.md",
+    "category": "reference_doc",
+    "title": "Logo Style Guide",
+    "summary": "Text-only logo using custom typography.",
+    "line_count": 109,
+    "keywords": [
+      "skills",
+      "design",
+      "logo",
+      "style",
+      "guide",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Logo Style Guide\n\n## Core Logo Types"
+  },
+  {
+    "id": "uupm_reference:a77eb772e409",
+    "path": ".claude/skills/design/references/slides-copywriting-formulas.md",
+    "category": "reference_doc",
+    "title": "Copywriting Formulas",
+    "summary": "25 formulas for persuasive slide copy.",
+    "line_count": 84,
+    "keywords": [
+      "skills",
+      "design",
+      "slides",
+      "copywriting",
+      "formulas",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Copywriting Formulas\n\n25 formulas for persuasive slide copy."
+  },
+  {
+    "id": "uupm_reference:9af44738f46f",
+    "path": ".claude/skills/design/references/slides-create.md",
+    "category": "reference_doc",
+    "title": "Task",
+    "summary": "Invoke `slides` skill to create persuasive HTML slides using design tokens, Chart.js, and the slide knowledge database.",
+    "line_count": 4,
+    "keywords": [
+      "skills",
+      "design",
+      "slides",
+      "create",
+      "reference_doc"
+    ],
+    "citation_excerpt": "Invoke `slides` skill to create persuasive HTML slides using design tokens, Chart.js, and the slide knowledge database.\n\n## Task"
+  },
+  {
+    "id": "uupm_reference:71cc7b2f727d",
+    "path": ".claude/skills/design/references/slides-html-template.md",
+    "category": "reference_doc",
+    "title": "HTML Slide Template",
+    "summary": "Complete HTML structure with navigation, tokens, and Chart.js integration.",
+    "line_count": 295,
+    "keywords": [
+      "skills",
+      "design",
+      "slides",
+      "html",
+      "template",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# HTML Slide Template\n\nComplete HTML structure with navigation, tokens, and Chart.js integration."
+  },
+  {
+    "id": "uupm_reference:e9fed77ccb6c",
+    "path": ".claude/skills/design/references/slides-layout-patterns.md",
+    "category": "reference_doc",
+    "title": "Layout Patterns",
+    "summary": "25 slide layouts with CSS structures and animation classes.",
+    "line_count": 137,
+    "keywords": [
+      "skills",
+      "design",
+      "slides",
+      "layout",
+      "patterns",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Layout Patterns\n\n25 slide layouts with CSS structures and animation classes."
+  },
+  {
+    "id": "uupm_reference:5227a901962e",
+    "path": ".claude/skills/design/references/slides-strategies.md",
+    "category": "reference_doc",
+    "title": "Slide Strategies",
+    "summary": "15 proven deck structures with emotion arcs.",
+    "line_count": 94,
+    "keywords": [
+      "skills",
+      "design",
+      "slides",
+      "strategies",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Slide Strategies\n\n15 proven deck structures with emotion arcs."
+  },
+  {
+    "id": "uupm_reference:0eed2a955c50",
+    "path": ".claude/skills/design/references/slides.md",
+    "category": "reference_doc",
+    "title": "Slides Reference",
+    "summary": "Strategic HTML presentation design with Chart.js data visualization, design tokens, responsive layouts, and copywriting formulas.",
+    "line_count": 42,
+    "keywords": [
+      "skills",
+      "design",
+      "slides",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Slides Reference\n\nStrategic HTML presentation design with Chart.js data visualization, design tokens, responsive layouts, and copywriting formulas."
+  },
+  {
+    "id": "uupm_reference:4926d439d1a7",
+    "path": ".claude/skills/design/references/social-photos-design.md",
+    "category": "reference_doc",
+    "title": "Social Photos Design Guide",
+    "summary": "Design social media images via HTML/CSS rendering + screenshot export. Orchestrates `ui-ux-pro-max`, `brand`, `design-system`, and `chrome-devtools` skills.",
+    "line_count": 329,
+    "keywords": [
+      "skills",
+      "design",
+      "social",
+      "photos",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Social Photos Design Guide\n\nDesign social media images via HTML/CSS rendering + screenshot export. Orchestrates `ui-ux-pro-max`, `brand`, `design-system`, and `chrome-devtools` skills."
+  },
+  {
+    "id": "uupm_reference:f52a98e1aea2",
+    "path": ".claude/skills/design/scripts/cip/core.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 215,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "cip",
+      "core",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:c1ede6659b04",
+    "path": ".claude/skills/design/scripts/cip/generate.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 484,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "cip",
+      "generate",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:dd262d4d1da2",
+    "path": ".claude/skills/design/scripts/cip/render-html.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 424,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "cip",
+      "render",
+      "html",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:9863c502c986",
+    "path": ".claude/skills/design/scripts/cip/search.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 127,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "cip",
+      "search",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:c9e4e0cbe9f4",
+    "path": ".claude/skills/design/scripts/icon/generate.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 487,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "icon",
+      "generate",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:74d0616a5b29",
+    "path": ".claude/skills/design/scripts/logo/core.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 175,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "logo",
+      "core",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:75a255c80413",
+    "path": ".claude/skills/design/scripts/logo/generate.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 362,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "logo",
+      "generate",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:3766319c6bfb",
+    "path": ".claude/skills/design/scripts/logo/search.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 114,
+    "keywords": [
+      "skills",
+      "design",
+      "scripts",
+      "logo",
+      "search",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:ebeaa9bd3183",
+    "path": ".claude/skills/design-system/SKILL.md",
+    "category": "skill",
+    "title": "Design System",
+    "summary": "---",
+    "line_count": 244,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "SKILL",
+      "skill"
+    ],
+    "citation_excerpt": "---\nname: ckm:design-system\ndescription: Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-complia"
+  },
+  {
+    "id": "uupm_reference:1e299a25dfc5",
+    "path": ".claude/skills/design-system/data/slide-backgrounds.csv",
+    "category": "misc",
+    "title": "slide-backgrounds.csv",
+    "summary": "slide_type,image_category,overlay_style,text_placement,image_sources,search_keywords",
+    "line_count": 11,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "backgrounds",
+      "misc"
+    ],
+    "citation_excerpt": "slide_type,image_category,overlay_style,text_placement,image_sources,search_keywords\nhero,abstract-tech,gradient-dark,center,pexels:unsplash,technology abstract gradient dark\nvision,future-workspace,gradient-brand,left,pexels:unsplash,futuristic office modern workspace",
+    "row_count": 10,
+    "column_count": 6
+  },
+  {
+    "id": "uupm_reference:bad60848aefd",
+    "path": ".claude/skills/design-system/data/slide-charts.csv",
+    "category": "misc",
+    "title": "slide-charts.csv",
+    "summary": "id,chart_type,keywords,best_for,data_type,when_to_use,when_to_avoid,max_categories,slide_context,css_implementation,accessibility_notes,sources",
+    "line_count": 26,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "charts",
+      "misc"
+    ],
+    "citation_excerpt": "id,chart_type,keywords,best_for,data_type,when_to_use,when_to_avoid,max_categories,slide_context,css_implementation,accessibility_notes,sources\n1,Bar Chart Vertical,\"bar, vertical, comparison, categories, ranking\",Comparing values across categories,Categorical discrete,\"Comparing 3-12 categories, sh",
+    "row_count": 25,
+    "column_count": 12
+  },
+  {
+    "id": "uupm_reference:570b6c69506e",
+    "path": ".claude/skills/design-system/data/slide-color-logic.csv",
+    "category": "misc",
+    "title": "slide-color-logic.csv",
+    "summary": "emotion,background,text_color,accent_usage,use_full_bleed,gradient,card_style",
+    "line_count": 14,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "color",
+      "logic",
+      "misc"
+    ],
+    "citation_excerpt": "emotion,background,text_color,accent_usage,use_full_bleed,gradient,card_style\nfrustration,dark-surface,foreground,minimal,false,none,subtle-border\nhope,accent-bleed,dark,none,true,none,none",
+    "row_count": 13,
+    "column_count": 7
+  },
+  {
+    "id": "uupm_reference:2e83ebbfd0a6",
+    "path": ".claude/skills/design-system/data/slide-copy.csv",
+    "category": "misc",
+    "title": "slide-copy.csv",
+    "summary": "id,formula_name,keywords,components,use_case,example_template,emotion_trigger,slide_type,source",
+    "line_count": 26,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "copy",
+      "misc"
+    ],
+    "citation_excerpt": "id,formula_name,keywords,components,use_case,example_template,emotion_trigger,slide_type,source\n1,AIDA,\"aida, attention, interest, desire, action\",Attention→Interest→Desire→Action,Lead-gen CTAs general persuasion,\"{Attention hook} → {Interesting detail} → {Desirable outcome} → {Action step}\",Curiosi",
+    "row_count": 25,
+    "column_count": 9
+  },
+  {
+    "id": "uupm_reference:a1cd2fb190d8",
+    "path": ".claude/skills/design-system/data/slide-layout-logic.csv",
+    "category": "misc",
+    "title": "slide-layout-logic.csv",
+    "summary": "goal,emotion,layout_pattern,direction,visual_weight,break_pattern,use_bg_image",
+    "line_count": 16,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "layout",
+      "logic",
+      "misc"
+    ],
+    "citation_excerpt": "goal,emotion,layout_pattern,direction,visual_weight,break_pattern,use_bg_image\nhook,curiosity,split-hero,visual-right,70-visual,false,true\nproblem,frustration,card-grid,centered,balanced,false,false",
+    "row_count": 15,
+    "column_count": 7
+  },
+  {
+    "id": "uupm_reference:826f4b40c3f1",
+    "path": ".claude/skills/design-system/data/slide-layouts.csv",
+    "category": "misc",
+    "title": "slide-layouts.csv",
+    "summary": "id,layout_name,keywords,use_case,content_zones,visual_weight,cta_placement,recommended_for,avoid_for,css_structure,card_variant,metric_style,quote_style,grid_columns,visual_treatment,animation_class",
+    "line_count": 26,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "layouts",
+      "misc"
+    ],
+    "citation_excerpt": "id,layout_name,keywords,use_case,content_zones,visual_weight,cta_placement,recommended_for,avoid_for,css_structure,card_variant,metric_style,quote_style,grid_columns,visual_treatment,animation_class\n1,Title Slide,\"title, cover, opening, intro, hero\",Opening slide first impression,\"Center: Logo + Tit",
+    "row_count": 25,
+    "column_count": 16
+  },
+  {
+    "id": "uupm_reference:b4954ccb839b",
+    "path": ".claude/skills/design-system/data/slide-strategies.csv",
+    "category": "misc",
+    "title": "slide-strategies.csv",
+    "summary": "id,strategy_name,keywords,slide_count,structure,goal,audience,tone,narrative_arc,key_metrics,sources,emotion_arc,sparkline_beats",
+    "line_count": 16,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "strategies",
+      "misc"
+    ],
+    "citation_excerpt": "id,strategy_name,keywords,slide_count,structure,goal,audience,tone,narrative_arc,key_metrics,sources,emotion_arc,sparkline_beats\n1,YC Seed Deck,\"yc, seed, startup, investor, funding, vc, venture\",\"10-12\",\"1.Title 2.Problem 3.Solution 4.Traction 5.Market 6.Product 7.Business Model 8.Team 9.Financials",
+    "row_count": 15,
+    "column_count": 13
+  },
+  {
+    "id": "uupm_reference:d51cfd070900",
+    "path": ".claude/skills/design-system/data/slide-typography.csv",
+    "category": "misc",
+    "title": "slide-typography.csv",
+    "summary": "content_type,primary_size,secondary_size,accent_size,weight_contrast,letter_spacing,line_height",
+    "line_count": 15,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "slide",
+      "typography",
+      "misc"
+    ],
+    "citation_excerpt": "content_type,primary_size,secondary_size,accent_size,weight_contrast,letter_spacing,line_height\nhero-statement,120px,32px,14px,700-400,tight,1.0\nmetric-callout,96px,18px,12px,700-500,normal,1.1",
+    "row_count": 14,
+    "column_count": 7
+  },
+  {
+    "id": "uupm_reference:bfe8e34e6bae",
+    "path": ".claude/skills/design-system/references/component-specs.md",
+    "category": "reference_doc",
+    "title": "Component Specifications",
+    "summary": "Detailed specs for core components with states and variants.",
+    "line_count": 236,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "component",
+      "specs",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Component Specifications\n\nDetailed specs for core components with states and variants."
+  },
+  {
+    "id": "uupm_reference:7735c9804ed0",
+    "path": ".claude/skills/design-system/references/component-tokens.md",
+    "category": "reference_doc",
+    "title": "Component Tokens",
+    "summary": "Component-specific tokens referencing semantic layer.",
+    "line_count": 214,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "component",
+      "tokens",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Component Tokens\n\nComponent-specific tokens referencing semantic layer."
+  },
+  {
+    "id": "uupm_reference:10a5de8e375b",
+    "path": ".claude/skills/design-system/references/primitive-tokens.md",
+    "category": "reference_doc",
+    "title": "Primitive Tokens",
+    "summary": "Raw design values - foundation of the design system.",
+    "line_count": 203,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "primitive",
+      "tokens",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Primitive Tokens\n\nRaw design values - foundation of the design system."
+  },
+  {
+    "id": "uupm_reference:362135985d1d",
+    "path": ".claude/skills/design-system/references/semantic-tokens.md",
+    "category": "reference_doc",
+    "title": "Semantic Tokens",
+    "summary": "Purpose-based aliases referencing primitive tokens.",
+    "line_count": 215,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "semantic",
+      "tokens",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Semantic Tokens\n\nPurpose-based aliases referencing primitive tokens."
+  },
+  {
+    "id": "uupm_reference:a85f7b5e4e36",
+    "path": ".claude/skills/design-system/references/states-and-variants.md",
+    "category": "reference_doc",
+    "title": "States and Variants",
+    "summary": "Component state definitions and variant patterns.",
+    "line_count": 241,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "states",
+      "and",
+      "variants",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# States and Variants\n\nComponent state definitions and variant patterns."
+  },
+  {
+    "id": "uupm_reference:9a69ea820d6f",
+    "path": ".claude/skills/design-system/references/tailwind-integration.md",
+    "category": "reference_doc",
+    "title": "Tailwind Integration",
+    "summary": "Map design system tokens to Tailwind CSS configuration.",
+    "line_count": 251,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "tailwind",
+      "integration",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Tailwind Integration\n\nMap design system tokens to Tailwind CSS configuration."
+  },
+  {
+    "id": "uupm_reference:2472d9b5130d",
+    "path": ".claude/skills/design-system/references/token-architecture.md",
+    "category": "reference_doc",
+    "title": "Token Architecture",
+    "summary": "Three-layer token system for scalable, themeable design systems.",
+    "line_count": 224,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "token",
+      "architecture",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Token Architecture\n\nThree-layer token system for scalable, themeable design systems."
+  },
+  {
+    "id": "uupm_reference:d5eea933f599",
+    "path": ".claude/skills/design-system/scripts/embed-tokens.cjs",
+    "category": "misc",
+    "title": "!/usr/bin/env node",
+    "summary": "/**",
+    "line_count": 99,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "embed",
+      "tokens",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n/**\n * embed-tokens.cjs"
+  },
+  {
+    "id": "uupm_reference:af095ec7a851",
+    "path": ".claude/skills/design-system/scripts/fetch-background.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 317,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "fetch",
+      "background",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n\"\"\"\nBackground Image Fetcher"
+  },
+  {
+    "id": "uupm_reference:5ff54bf1aef1",
+    "path": ".claude/skills/design-system/scripts/generate-slide.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 753,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "generate",
+      "slide",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:a9a7fc170706",
+    "path": ".claude/skills/design-system/scripts/generate-tokens.cjs",
+    "category": "misc",
+    "title": "!/usr/bin/env node",
+    "summary": "/**",
+    "line_count": 205,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "generate",
+      "tokens",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n/**\n * Generate CSS variables from design tokens JSON"
+  },
+  {
+    "id": "uupm_reference:774e80d63e73",
+    "path": ".claude/skills/design-system/scripts/html-token-validator.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 327,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "html",
+      "token",
+      "validator",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n\"\"\"\nHTML Design Token Validator"
+  },
+  {
+    "id": "uupm_reference:c14c98dbe218",
+    "path": ".claude/skills/design-system/scripts/search-slides.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 218,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "search",
+      "slides",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:435252ad4f02",
+    "path": ".claude/skills/design-system/scripts/slide-token-validator.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 35,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "slide",
+      "token",
+      "validator",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n\"\"\"\nSlide Token Validator (Legacy Wrapper)"
+  },
+  {
+    "id": "uupm_reference:7341d4b153f0",
+    "path": ".claude/skills/design-system/scripts/slide_search_core.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 453,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "slide",
+      "search",
+      "core",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:b1d2e905f2b3",
+    "path": ".claude/skills/design-system/scripts/validate-tokens.cjs",
+    "category": "misc",
+    "title": "!/usr/bin/env node",
+    "summary": "/**",
+    "line_count": 251,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "scripts",
+      "validate",
+      "tokens",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n/**\n * Validate token usage in codebase"
+  },
+  {
+    "id": "uupm_reference:3f66cca3654b",
+    "path": ".claude/skills/design-system/templates/design-tokens-starter.json",
+    "category": "template",
+    "title": "design-tokens-starter.json",
+    "summary": "{",
+    "line_count": 143,
+    "keywords": [
+      "skills",
+      "design",
+      "system",
+      "tokens",
+      "starter",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"$schema\": \"https://design-tokens.org/schema.json\",\n  \"primitive\": {"
+  },
+  {
+    "id": "uupm_reference:1412b38b29ed",
+    "path": ".claude/skills/slides/SKILL.md",
+    "category": "skill",
+    "title": "Slides",
+    "summary": "---",
+    "line_count": 42,
+    "keywords": [
+      "skills",
+      "slides",
+      "SKILL",
+      "skill"
+    ],
+    "citation_excerpt": "---\nname: ckm:slides\ndescription: Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies."
+  },
+  {
+    "id": "uupm_reference:e5e0ef9bc8fe",
+    "path": ".claude/skills/slides/references/copywriting-formulas.md",
+    "category": "reference_doc",
+    "title": "Copywriting Formulas",
+    "summary": "25 formulas for persuasive slide copy.",
+    "line_count": 84,
+    "keywords": [
+      "skills",
+      "slides",
+      "copywriting",
+      "formulas",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Copywriting Formulas\n\n25 formulas for persuasive slide copy."
+  },
+  {
+    "id": "uupm_reference:48295c38afc8",
+    "path": ".claude/skills/slides/references/create.md",
+    "category": "reference_doc",
+    "title": "Task",
+    "summary": "Invoke `slides` skill to create persuasive HTML slides using design tokens, Chart.js, and the slide knowledge database.",
+    "line_count": 4,
+    "keywords": [
+      "skills",
+      "slides",
+      "create",
+      "reference_doc"
+    ],
+    "citation_excerpt": "Invoke `slides` skill to create persuasive HTML slides using design tokens, Chart.js, and the slide knowledge database.\n\n## Task"
+  },
+  {
+    "id": "uupm_reference:60b5f7bdbb23",
+    "path": ".claude/skills/slides/references/html-template.md",
+    "category": "reference_doc",
+    "title": "HTML Slide Template",
+    "summary": "Complete HTML structure with navigation, tokens, and Chart.js integration.",
+    "line_count": 295,
+    "keywords": [
+      "skills",
+      "slides",
+      "html",
+      "template",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# HTML Slide Template\n\nComplete HTML structure with navigation, tokens, and Chart.js integration."
+  },
+  {
+    "id": "uupm_reference:5fb258c9d629",
+    "path": ".claude/skills/slides/references/layout-patterns.md",
+    "category": "reference_doc",
+    "title": "Layout Patterns",
+    "summary": "25 slide layouts with CSS structures and animation classes.",
+    "line_count": 137,
+    "keywords": [
+      "skills",
+      "slides",
+      "layout",
+      "patterns",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Layout Patterns\n\n25 slide layouts with CSS structures and animation classes."
+  },
+  {
+    "id": "uupm_reference:7f9f644a8805",
+    "path": ".claude/skills/slides/references/slide-strategies.md",
+    "category": "reference_doc",
+    "title": "Slide Strategies",
+    "summary": "15 proven deck structures with emotion arcs.",
+    "line_count": 94,
+    "keywords": [
+      "skills",
+      "slides",
+      "slide",
+      "strategies",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Slide Strategies\n\n15 proven deck structures with emotion arcs."
+  },
+  {
+    "id": "uupm_reference:86f35bbf4256",
+    "path": ".claude/skills/ui-styling/LICENSE.txt",
+    "category": "misc",
+    "title": "LICENSE.txt",
+    "summary": "Apache License",
+    "line_count": 202,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "LICENSE",
+      "misc"
+    ],
+    "citation_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004"
+  },
+  {
+    "id": "uupm_reference:b3bcfe1c802d",
+    "path": ".claude/skills/ui-styling/SKILL.md",
+    "category": "skill",
+    "title": "UI Styling Skill",
+    "summary": "---",
+    "line_count": 324,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "SKILL",
+      "skill"
+    ],
+    "citation_excerpt": "---\nname: ckm:ui-styling\ndescription: Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layout"
+  },
+  {
+    "id": "uupm_reference:0ac142f75f33",
+    "path": ".claude/skills/ui-styling/canvas-fonts/ArsenalSC-OFL.txt",
+    "category": "misc",
+    "title": "ArsenalSC-OFL.txt",
+    "summary": "Copyright 2012 The Arsenal Project Authors (andrij.design@gmail.com)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "ArsenalSC",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2012 The Arsenal Project Authors (andrij.design@gmail.com)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:1e3b5f40bd19",
+    "path": ".claude/skills/ui-styling/canvas-fonts/BigShoulders-OFL.txt",
+    "category": "misc",
+    "title": "BigShoulders-OFL.txt",
+    "summary": "Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "BigShoulders",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:0f0274c0c58d",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Boldonse-OFL.txt",
+    "category": "misc",
+    "title": "Boldonse-OFL.txt",
+    "summary": "Copyright 2024 The Boldonse Project Authors (https://github.com/googlefonts/boldonse)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Boldonse",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2024 The Boldonse Project Authors (https://github.com/googlefonts/boldonse)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:fcbb481b4e7f",
+    "path": ".claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-OFL.txt",
+    "category": "misc",
+    "title": "BricolageGrotesque-OFL.txt",
+    "summary": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "BricolageGrotesque",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:cb6c4730b426",
+    "path": ".claude/skills/ui-styling/canvas-fonts/CrimsonPro-OFL.txt",
+    "category": "misc",
+    "title": "CrimsonPro-OFL.txt",
+    "summary": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "CrimsonPro",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:e7cf5bff45f4",
+    "path": ".claude/skills/ui-styling/canvas-fonts/DMMono-OFL.txt",
+    "category": "misc",
+    "title": "DMMono-OFL.txt",
+    "summary": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "DMMono",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:1349eb1f02f1",
+    "path": ".claude/skills/ui-styling/canvas-fonts/EricaOne-OFL.txt",
+    "category": "misc",
+    "title": "EricaOne-OFL.txt",
+    "summary": "Copyright (c) 2011 by LatinoType Limitada (luciano@latinotype.com),",
+    "line_count": 94,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "EricaOne",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright (c) 2011 by LatinoType Limitada (luciano@latinotype.com), \nwith Reserved Font Names \"Erica One\"\n"
+  },
+  {
+    "id": "uupm_reference:75d99738e40e",
+    "path": ".claude/skills/ui-styling/canvas-fonts/GeistMono-OFL.txt",
+    "category": "misc",
+    "title": "GeistMono-OFL.txt",
+    "summary": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "GeistMono",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:20845744376f",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Gloock-OFL.txt",
+    "category": "misc",
+    "title": "Gloock-OFL.txt",
+    "summary": "Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Gloock",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:3b6a4112495f",
+    "path": ".claude/skills/ui-styling/canvas-fonts/IBMPlexMono-OFL.txt",
+    "category": "misc",
+    "title": "IBMPlexMono-OFL.txt",
+    "summary": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\"",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "IBMPlexMono",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\"\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:7e311c56b1c6",
+    "path": ".claude/skills/ui-styling/canvas-fonts/InstrumentSans-OFL.txt",
+    "category": "misc",
+    "title": "InstrumentSans-OFL.txt",
+    "summary": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "InstrumentSans",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:2d6a1a76f2a9",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Italiana-OFL.txt",
+    "category": "misc",
+    "title": "Italiana-OFL.txt",
+    "summary": "Copyright (c) 2011, Santiago Orozco (hi@typemade.mx), with Reserved Font Name \"Italiana\".",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Italiana",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright (c) 2011, Santiago Orozco (hi@typemade.mx), with Reserved Font Name \"Italiana\".\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:f8516b7d9e95",
+    "path": ".claude/skills/ui-styling/canvas-fonts/JetBrainsMono-OFL.txt",
+    "category": "misc",
+    "title": "JetBrainsMono-OFL.txt",
+    "summary": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "JetBrainsMono",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:199bed03b1cc",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Jura-OFL.txt",
+    "category": "misc",
+    "title": "Jura-OFL.txt",
+    "summary": "Copyright 2019 The Jura Project Authors (https://github.com/ossobuffo/jura)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Jura",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2019 The Jura Project Authors (https://github.com/ossobuffo/jura)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:46c2ec789e06",
+    "path": ".claude/skills/ui-styling/canvas-fonts/LibreBaskerville-OFL.txt",
+    "category": "misc",
+    "title": "LibreBaskerville-OFL.txt",
+    "summary": "Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) with Reserved Font Name Libre Baskerville.",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "LibreBaskerville",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) with Reserved Font Name Libre Baskerville.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:dd32338c6769",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Lora-OFL.txt",
+    "category": "misc",
+    "title": "Lora-OFL.txt",
+    "summary": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Lora",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:9ac1ae4e9475",
+    "path": ".claude/skills/ui-styling/canvas-fonts/NationalPark-OFL.txt",
+    "category": "misc",
+    "title": "NationalPark-OFL.txt",
+    "summary": "Copyright 2025 The National Park Project Authors (https://github.com/benhoepner/National-Park)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "NationalPark",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2025 The National Park Project Authors (https://github.com/benhoepner/National-Park)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:db6a3b2343b1",
+    "path": ".claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-OFL.txt",
+    "category": "misc",
+    "title": "NothingYouCouldDo-OFL.txt",
+    "summary": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "NothingYouCouldDo",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:8b487caffa08",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Outfit-OFL.txt",
+    "category": "misc",
+    "title": "Outfit-OFL.txt",
+    "summary": "Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Outfit",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:b56d95caa497",
+    "path": ".claude/skills/ui-styling/canvas-fonts/PixelifySans-OFL.txt",
+    "category": "misc",
+    "title": "PixelifySans-OFL.txt",
+    "summary": "Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "PixelifySans",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:327922acf657",
+    "path": ".claude/skills/ui-styling/canvas-fonts/PoiretOne-OFL.txt",
+    "category": "misc",
+    "title": "PoiretOne-OFL.txt",
+    "summary": "Copyright (c) 2011, Denis Masharov (denis.masharov@gmail.com)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "PoiretOne",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright (c) 2011, Denis Masharov (denis.masharov@gmail.com)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:bfda52ba6ed4",
+    "path": ".claude/skills/ui-styling/canvas-fonts/RedHatMono-OFL.txt",
+    "category": "misc",
+    "title": "RedHatMono-OFL.txt",
+    "summary": "Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "RedHatMono",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:92fd71311737",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Silkscreen-OFL.txt",
+    "category": "misc",
+    "title": "Silkscreen-OFL.txt",
+    "summary": "Copyright 2001 The Silkscreen Project Authors (https://github.com/googlefonts/silkscreen)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Silkscreen",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2001 The Silkscreen Project Authors (https://github.com/googlefonts/silkscreen)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:3eed0d153f69",
+    "path": ".claude/skills/ui-styling/canvas-fonts/SmoochSans-OFL.txt",
+    "category": "misc",
+    "title": "SmoochSans-OFL.txt",
+    "summary": "Copyright 2016 The Smooch Sans Project Authors (https://github.com/googlefonts/smooch-sans)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "SmoochSans",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2016 The Smooch Sans Project Authors (https://github.com/googlefonts/smooch-sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:881343afb006",
+    "path": ".claude/skills/ui-styling/canvas-fonts/Tektur-OFL.txt",
+    "category": "misc",
+    "title": "Tektur-OFL.txt",
+    "summary": "Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "Tektur",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:2bef7b7e35e9",
+    "path": ".claude/skills/ui-styling/canvas-fonts/WorkSans-OFL.txt",
+    "category": "misc",
+    "title": "WorkSans-OFL.txt",
+    "summary": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "WorkSans",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:d12e1ec1f0a7",
+    "path": ".claude/skills/ui-styling/canvas-fonts/YoungSerif-OFL.txt",
+    "category": "misc",
+    "title": "YoungSerif-OFL.txt",
+    "summary": "Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)",
+    "line_count": 93,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "fonts",
+      "YoungSerif",
+      "OFL",
+      "misc"
+    ],
+    "citation_excerpt": "Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1."
+  },
+  {
+    "id": "uupm_reference:9479e37a34cb",
+    "path": ".claude/skills/ui-styling/references/canvas-design-system.md",
+    "category": "reference_doc",
+    "title": "Canvas Design System",
+    "summary": "Visual design philosophy, systematic composition, and sophisticated visual communication.",
+    "line_count": 320,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "canvas",
+      "design",
+      "system",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Canvas Design System\n\nVisual design philosophy, systematic composition, and sophisticated visual communication."
+  },
+  {
+    "id": "uupm_reference:374a41824a72",
+    "path": ".claude/skills/ui-styling/references/shadcn-accessibility.md",
+    "category": "reference_doc",
+    "title": "shadcn/ui Accessibility Patterns",
+    "summary": "ARIA patterns, keyboard navigation, screen reader support, and accessible component usage.",
+    "line_count": 471,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "shadcn",
+      "accessibility",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# shadcn/ui Accessibility Patterns\n\nARIA patterns, keyboard navigation, screen reader support, and accessible component usage."
+  },
+  {
+    "id": "uupm_reference:57b3fc6e78e5",
+    "path": ".claude/skills/ui-styling/references/shadcn-components.md",
+    "category": "reference_doc",
+    "title": "shadcn/ui Component Reference",
+    "summary": "Complete catalog of shadcn/ui components with usage patterns and installation.",
+    "line_count": 424,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "shadcn",
+      "components",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# shadcn/ui Component Reference\n\nComplete catalog of shadcn/ui components with usage patterns and installation."
+  },
+  {
+    "id": "uupm_reference:f306a8a88303",
+    "path": ".claude/skills/ui-styling/references/shadcn-theming.md",
+    "category": "reference_doc",
+    "title": "shadcn/ui Theming & Customization",
+    "summary": "Theme configuration, CSS variables, dark mode, and component customization.",
+    "line_count": 373,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "shadcn",
+      "theming",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# shadcn/ui Theming & Customization\n\nTheme configuration, CSS variables, dark mode, and component customization."
+  },
+  {
+    "id": "uupm_reference:908ec85e59ec",
+    "path": ".claude/skills/ui-styling/references/tailwind-customization.md",
+    "category": "reference_doc",
+    "title": "Tailwind CSS Customization",
+    "summary": "Config file structure, custom utilities, plugins, and theme extensions.",
+    "line_count": 483,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "tailwind",
+      "customization",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Tailwind CSS Customization\n\nConfig file structure, custom utilities, plugins, and theme extensions."
+  },
+  {
+    "id": "uupm_reference:defef91fedb3",
+    "path": ".claude/skills/ui-styling/references/tailwind-responsive.md",
+    "category": "reference_doc",
+    "title": "Tailwind CSS Responsive Design",
+    "summary": "Mobile-first breakpoints, responsive utilities, and adaptive layouts.",
+    "line_count": 382,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "tailwind",
+      "responsive",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Tailwind CSS Responsive Design\n\nMobile-first breakpoints, responsive utilities, and adaptive layouts."
+  },
+  {
+    "id": "uupm_reference:80b177399736",
+    "path": ".claude/skills/ui-styling/references/tailwind-utilities.md",
+    "category": "reference_doc",
+    "title": "Tailwind CSS Utility Reference",
+    "summary": "Core utility classes for layout, spacing, typography, colors, borders, and shadows.",
+    "line_count": 455,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "tailwind",
+      "utilities",
+      "reference_doc"
+    ],
+    "citation_excerpt": "# Tailwind CSS Utility Reference\n\nCore utility classes for layout, spacing, typography, colors, borders, and shadows."
+  },
+  {
+    "id": "uupm_reference:457d88255956",
+    "path": ".claude/skills/ui-styling/scripts/requirements.txt",
+    "category": "misc",
+    "title": "UI Styling Skill Dependencies",
+    "summary": "pytest>=8.0.0",
+    "line_count": 17,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "scripts",
+      "requirements",
+      "misc"
+    ],
+    "citation_excerpt": "# UI Styling Skill Dependencies\n# Python 3.10+ required\n"
+  },
+  {
+    "id": "uupm_reference:78cd44483745",
+    "path": ".claude/skills/ui-styling/scripts/shadcn_add.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 292,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "scripts",
+      "shadcn",
+      "add",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n\"\"\"\nshadcn/ui Component Installer"
+  },
+  {
+    "id": "uupm_reference:21537761965f",
+    "path": ".claude/skills/ui-styling/scripts/tailwind_config_gen.py",
+    "category": "misc",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 456,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "scripts",
+      "tailwind",
+      "config",
+      "gen",
+      "misc"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n\"\"\"\nTailwind CSS Configuration Generator"
+  },
+  {
+    "id": "uupm_reference:931c67d37343",
+    "path": ".claude/skills/ui-styling/scripts/tests/coverage-ui.json",
+    "category": "misc",
+    "title": "coverage-ui.json",
+    "summary": "{\"meta\": {\"format\": 3, \"version\": \"7.11.0\", \"timestamp\": \"2025-11-05T00:57:08.005243\", \"branch_coverage\": false, \"show_contexts\": false}, \"files\": {\"shadcn_add.py\": {\"executed_lines\": [2, 9, 10, 11, 12, 13, 14, 17, 18, 2",
+    "line_count": 1,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "scripts",
+      "tests",
+      "coverage",
+      "misc"
+    ],
+    "citation_excerpt": "{\"meta\": {\"format\": 3, \"version\": \"7.11.0\", \"timestamp\": \"2025-11-05T00:57:08.005243\", \"branch_coverage\": false, \"show_contexts\": false}, \"files\": {\"shadcn_add.py\": {\"executed_lines\": [2, 9, 10, 11, 12, 13, 14, 17, 18, 20, 28, 29, 30, 32, 39, 41, 48, 49, 51, 52, 53, 55, 58, 60, 63, 67, 80, 81, 83, 8"
+  },
+  {
+    "id": "uupm_reference:bffd6b06b722",
+    "path": ".claude/skills/ui-styling/scripts/tests/requirements.txt",
+    "category": "misc",
+    "title": "requirements.txt",
+    "summary": "pytest>=7.4.0",
+    "line_count": 3,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "scripts",
+      "tests",
+      "requirements",
+      "misc"
+    ],
+    "citation_excerpt": "pytest>=7.4.0\npytest-cov>=4.1.0\npytest-mock>=3.11.1"
+  },
+  {
+    "id": "uupm_reference:f2de0cfce3c3",
+    "path": ".claude/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+    "category": "misc",
+    "title": "Add parent directory to path for imports",
+    "summary": "\"\"\"Tests for shadcn_add.py\"\"\"",
+    "line_count": 266,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "scripts",
+      "tests",
+      "test",
+      "shadcn",
+      "add",
+      "misc"
+    ],
+    "citation_excerpt": "\"\"\"Tests for shadcn_add.py\"\"\"\n\nimport json"
+  },
+  {
+    "id": "uupm_reference:0ea615de220e",
+    "path": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+    "category": "misc",
+    "title": "Add parent directory to path for imports",
+    "summary": "\"\"\"Tests for tailwind_config_gen.py\"\"\"",
+    "line_count": 336,
+    "keywords": [
+      "skills",
+      "ui",
+      "styling",
+      "scripts",
+      "tests",
+      "test",
+      "tailwind",
+      "config",
+      "gen",
+      "misc"
+    ],
+    "citation_excerpt": "\"\"\"Tests for tailwind_config_gen.py\"\"\"\n\nfrom pathlib import Path"
+  },
+  {
+    "id": "uupm_reference:52076acf84e5",
+    "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+    "category": "skill",
+    "title": "UI/UX Pro Max - Design Intelligence",
+    "summary": "---",
+    "line_count": 659,
+    "keywords": [
+      "skills",
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "SKILL",
+      "skill"
+    ],
+    "citation_excerpt": "---\nname: ui-ux-pro-max\ndescription: \"UI/UX design intelligence for web and mobile. Includes 50+ styles, 161 color palettes, 57 font pairings, 161 product types, 99 UX guidelines, and 25 chart types across 10 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, a"
+  },
+  {
+    "id": "uupm_reference:de815ff8e011",
+    "path": ".claude-plugin/marketplace.json",
+    "category": "misc",
+    "title": "marketplace.json",
+    "summary": "{",
+    "line_count": 35,
+    "keywords": [
+      "marketplace",
+      "misc"
+    ],
+    "citation_excerpt": "{\n  \"name\": \"ui-ux-pro-max-skill\",\n  \"id\": \"ui-ux-pro-max-skill\","
+  },
+  {
+    "id": "uupm_reference:07d6cb905464",
+    "path": ".claude-plugin/plugin.json",
+    "category": "misc",
+    "title": "plugin.json",
+    "summary": "{",
+    "line_count": 11,
+    "keywords": [
+      "plugin",
+      "misc"
+    ],
+    "citation_excerpt": "{\n  \"name\": \"ui-ux-pro-max\",\n  \"description\": \"UI/UX design intelligence. 67 styles, 96 palettes, 57 font pairings, 25 charts, 13 stacks (React, Next.js, Vue, Svelte, Astro, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Nuxt, Jetpack Compose). Actions: plan, build, create, design, implement, "
+  },
+  {
+    "id": "uupm_reference:2d5d10cfc503",
+    "path": "CLAUDE.md",
+    "category": "root_doc",
+    "title": "CLAUDE.md",
+    "summary": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+    "line_count": 98,
+    "keywords": [
+      "CLAUDE",
+      "root_doc"
+    ],
+    "citation_excerpt": "# CLAUDE.md\n\nThis file provides guidance to Claude Code (claude.ai/code) when working with code in this repository."
+  },
+  {
+    "id": "uupm_reference:8ec9a00bfd09",
+    "path": "README.md",
+    "category": "root_doc",
+    "title": "[UI UX Pro Max](https://uupm.cc)",
+    "summary": "<p align=\"center\">",
+    "line_count": 498,
+    "keywords": [
+      "README",
+      "root_doc"
+    ],
+    "citation_excerpt": "# [UI UX Pro Max](https://uupm.cc)\n \n<p align=\"center\">"
+  },
+  {
+    "id": "uupm_reference:ea1491fd7b7d",
+    "path": "cli/README.md",
+    "category": "root_doc",
+    "title": "uipro-cli",
+    "summary": "CLI to install UI/UX Pro Max skill for AI coding assistants.",
+    "line_count": 63,
+    "keywords": [
+      "README",
+      "root_doc"
+    ],
+    "citation_excerpt": "# uipro-cli\n\nCLI to install UI/UX Pro Max skill for AI coding assistants."
+  },
+  {
+    "id": "uupm_reference:64c0fbc8375f",
+    "path": "cli/assets/data/_sync_all.py",
+    "category": "data_catalog",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 414,
+    "keywords": [
+      "sync",
+      "all",
+      "data_catalog"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n\"\"\"\nSync colors.csv and ui-reasoning.csv with the updated products.csv (161 entries)."
+  },
+  {
+    "id": "uupm_reference:aae160b2e04e",
+    "path": "cli/assets/data/app-interface.csv",
+    "category": "data_catalog",
+    "title": "app-interface.csv",
+    "summary": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity",
+    "line_count": 31,
+    "keywords": [
+      "app",
+      "interface",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity\n1,Accessibility,Icon Button Labels,icon button aria-label,Web,Icon-only buttons must have accessible names,Add aria-label to icon buttons,Icon button without label,\"<button aria-label='Close'><XIcon ",
+    "row_count": 30,
+    "column_count": 11
+  },
+  {
+    "id": "uupm_reference:cae2283c5fd2",
+    "path": "cli/assets/data/charts.csv",
+    "category": "data_catalog",
+    "title": "charts.csv",
+    "summary": "No,Data Type,Keywords,Best Chart Type,Secondary Options,When to Use,When NOT to Use,Data Volume Threshold,Color Guidance,Accessibility Grade,Accessibility Notes,A11y Fallback,Library Recommendation,Interactive Level",
+    "line_count": 26,
+    "keywords": [
+      "charts",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Data Type,Keywords,Best Chart Type,Secondary Options,When to Use,When NOT to Use,Data Volume Threshold,Color Guidance,Accessibility Grade,Accessibility Notes,A11y Fallback,Library Recommendation,Interactive Level\n1,Trend Over Time,\"trend, time-series, line, growth, timeline, progress\",Line Chart,",
+    "row_count": 25,
+    "column_count": 14
+  },
+  {
+    "id": "uupm_reference:4e673db7be07",
+    "path": "cli/assets/data/colors.csv",
+    "category": "data_catalog",
+    "title": "colors.csv",
+    "summary": "No,Product Type,Primary,On Primary,Secondary,On Secondary,Accent,On Accent,Background,Foreground,Card,Card Foreground,Muted,Muted Foreground,Border,Destructive,On Destructive,Ring,Notes",
+    "line_count": 162,
+    "keywords": [
+      "colors",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Product Type,Primary,On Primary,Secondary,On Secondary,Accent,On Accent,Background,Foreground,Card,Card Foreground,Muted,Muted Foreground,Border,Destructive,On Destructive,Ring,Notes\n1,SaaS (General),#2563EB,#FFFFFF,#3B82F6,#FFFFFF,#EA580C,#FFFFFF,#F8FAFC,#1E293B,#FFFFFF,#1E293B,#E9EFF8,#64748B,#",
+    "row_count": 161,
+    "column_count": 19
+  },
+  {
+    "id": "uupm_reference:242d0963e424",
+    "path": "cli/assets/data/design.csv",
+    "category": "data_catalog",
+    "title": "020203",
+    "summary": "Bauhaus（包豪斯）",
+    "line_count": 1776,
+    "keywords": [
+      "design",
+      "data_catalog"
+    ],
+    "citation_excerpt": "Bauhaus（包豪斯）\n大胆的几何现代主义，包含圆形、方形和三角形。主色调（红/蓝/黄），边缘鲜明，阴影强烈。功能性与艺术性兼备，带有建构主义的不对称。\n1. 极简主义品牌官网与电商",
+    "row_count": 1757,
+    "column_count": 1
+  },
+  {
+    "id": "uupm_reference:b542d3b97b67",
+    "path": "cli/assets/data/icons.csv",
+    "category": "data_catalog",
+    "title": "icons.csv",
+    "summary": "No,Category,Icon Name,Keywords,Library,Import Code,Usage,Best For,Style",
+    "line_count": 105,
+    "keywords": [
+      "icons",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Icon Name,Keywords,Library,Import Code,Usage,Best For,Style\n1,Navigation,menu,hamburger menu navigation toggle bars,Lucide,import { Menu } from 'lucide-react',<Menu />,Mobile navigation drawer toggle sidebar,Outline\n2,Navigation,arrow-left,back previous return navigate,Lucide,import { Ar",
+    "row_count": 104,
+    "column_count": 9
+  },
+  {
+    "id": "uupm_reference:57b6999b8679",
+    "path": "cli/assets/data/landing.csv",
+    "category": "data_catalog",
+    "title": "landing.csv",
+    "summary": "No,Pattern Name,Keywords,Section Order,Primary CTA Placement,Color Strategy,Recommended Effects,Conversion Optimization",
+    "line_count": 31,
+    "keywords": [
+      "landing",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Pattern Name,Keywords,Section Order,Primary CTA Placement,Color Strategy,Recommended Effects,Conversion Optimization\n1,Hero + Features + CTA,\"hero, hero-centric, features, feature-rich, cta, call-to-action\",\"1. Hero with headline/image, 2. Value prop, 3. Key features (3-5), 4. CTA section, 5. Foo",
+    "row_count": 27,
+    "column_count": 8
+  },
+  {
+    "id": "uupm_reference:58db0e2a2d84",
+    "path": "cli/assets/data/products.csv",
+    "category": "data_catalog",
+    "title": "products.csv",
+    "summary": "No,Product Type,Keywords,Primary Style Recommendation,Secondary Styles,Landing Page Pattern,Dashboard Style (if applicable),Color Palette Focus,Key Considerations",
+    "line_count": 162,
+    "keywords": [
+      "products",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Product Type,Keywords,Primary Style Recommendation,Secondary Styles,Landing Page Pattern,Dashboard Style (if applicable),Color Palette Focus,Key Considerations\n1,SaaS (General),\"app, b2b, cloud, general, saas, software, subscription\",Glassmorphism + Flat Design,\"Soft UI Evolution, Minimalism\",Her",
+    "row_count": 161,
+    "column_count": 9
+  },
+  {
+    "id": "uupm_reference:86bb1f3ee583",
+    "path": "cli/assets/data/react-performance.csv",
+    "category": "data_catalog",
+    "title": "react-performance.csv",
+    "summary": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity",
+    "line_count": 45,
+    "keywords": [
+      "react",
+      "performance",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity\n1,Async Waterfall,Defer Await,async await defer branch,React/Next.js,Move await into branches where actually used to avoid blocking unused code paths,Move await operations into branches where they're",
+    "row_count": 44,
+    "column_count": 11
+  },
+  {
+    "id": "uupm_reference:da23093422c6",
+    "path": "cli/assets/data/stacks/astro.csv",
+    "category": "data_catalog",
+    "title": "astro.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 54,
+    "keywords": [
+      "stacks",
+      "astro",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Architecture,Use Islands Architecture,Astro's partial hydration only loads JS for interactive components,Interactive components with client directives,Hydrate entire page like traditional SPA,<Counter client:load />,Ev",
+    "row_count": 53,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:044e61bf8472",
+    "path": "cli/assets/data/stacks/flutter.csv",
+    "category": "data_catalog",
+    "title": "flutter.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 53,
+    "keywords": [
+      "stacks",
+      "flutter",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Widgets,Use StatelessWidget when possible,Immutable widgets are simpler,StatelessWidget for static UI,StatefulWidget for everything,class MyWidget extends StatelessWidget,class MyWidget extends StatefulWidget (static),",
+    "row_count": 52,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:ba8a1423d87f",
+    "path": "cli/assets/data/stacks/html-tailwind.csv",
+    "category": "data_catalog",
+    "title": "html-tailwind.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 56,
+    "keywords": [
+      "stacks",
+      "html",
+      "tailwind",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Animation,Use Tailwind animate utilities,Built-in animations are optimized and respect reduced-motion,Use animate-pulse animate-spin animate-ping,Custom @keyframes for simple effects,animate-pulse,@keyframes pulse {...",
+    "row_count": 55,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:e7e4c2e2d103",
+    "path": "cli/assets/data/stacks/jetpack-compose.csv",
+    "category": "data_catalog",
+    "title": "jetpack-compose.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 53,
+    "keywords": [
+      "stacks",
+      "jetpack",
+      "compose",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Composable,Pure UI composables,Composable functions should only render UI,Accept state and callbacks,Calling usecase/repo,Pure UI composable,Business logic in UI,High,https://developer.android.com/jetpack/compose/menta",
+    "row_count": 52,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:4cf511d607ac",
+    "path": "cli/assets/data/stacks/nextjs.csv",
+    "category": "data_catalog",
+    "title": "nextjs.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 53,
+    "keywords": [
+      "stacks",
+      "nextjs",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Routing,Use App Router for new projects,App Router is the recommended approach in Next.js 14+,app/ directory with page.tsx,pages/ for new projects,app/dashboard/page.tsx,pages/dashboard.tsx,Medium,https://nextjs.org/do",
+    "row_count": 52,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:babba95e1d5e",
+    "path": "cli/assets/data/stacks/nuxt-ui.csv",
+    "category": "data_catalog",
+    "title": "nuxt-ui.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 51,
+    "keywords": [
+      "stacks",
+      "nuxt",
+      "ui",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Installation,Add Nuxt UI module,Install and configure Nuxt UI in your Nuxt project,pnpm add @nuxt/ui and add to modules,Manual component imports,\"modules: ['@nuxt/ui']\",\"import { UButton } from '@nuxt/ui'\",High,https:/",
+    "row_count": 50,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:25a1881869ce",
+    "path": "cli/assets/data/stacks/nuxtjs.csv",
+    "category": "data_catalog",
+    "title": "nuxtjs.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 59,
+    "keywords": [
+      "stacks",
+      "nuxtjs",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Routing,Use file-based routing,Create routes by adding files in pages directory,pages/ directory with index.vue,Manual route configuration,pages/dashboard/index.vue,Custom router setup,Medium,https://nuxt.com/docs/gett",
+    "row_count": 58,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:a974c76bac2c",
+    "path": "cli/assets/data/stacks/react-native.csv",
+    "category": "data_catalog",
+    "title": "react-native.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 52,
+    "keywords": [
+      "stacks",
+      "react",
+      "native",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Components,Use functional components,Hooks-based components are standard,Functional components with hooks,Class components,const App = () => { },class App extends Component,Medium,https://reactnative.dev/docs/intro-rea",
+    "row_count": 51,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:da9f7dd27a8c",
+    "path": "cli/assets/data/stacks/react.csv",
+    "category": "data_catalog",
+    "title": "react.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 54,
+    "keywords": [
+      "stacks",
+      "react",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,State,Use useState for local state,Simple component state should use useState hook,useState for form inputs toggles counters,Class components this.state,\"const [count, setCount] = useState(0)\",this.state = { count: 0 }",
+    "row_count": 53,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:ec746ef61f87",
+    "path": "cli/assets/data/stacks/shadcn.csv",
+    "category": "data_catalog",
+    "title": "shadcn.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 61,
+    "keywords": [
+      "stacks",
+      "shadcn",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Setup,Use CLI for installation,Install components via shadcn CLI for proper setup,npx shadcn@latest add component-name,Manual copy-paste from docs,npx shadcn@latest add button,Copy component code manually,High,https://",
+    "row_count": 60,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:16064b34835c",
+    "path": "cli/assets/data/stacks/svelte.csv",
+    "category": "data_catalog",
+    "title": "svelte.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 54,
+    "keywords": [
+      "stacks",
+      "svelte",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Reactivity,Use $: for reactive statements,Automatic dependency tracking,$: for derived values,Manual recalculation,$: doubled = count * 2,let doubled; count && (doubled = count * 2),Medium,https://svelte.dev/docs/svelt",
+    "row_count": 53,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:d1c7e1212892",
+    "path": "cli/assets/data/stacks/swiftui.csv",
+    "category": "data_catalog",
+    "title": "swiftui.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 51,
+    "keywords": [
+      "stacks",
+      "swiftui",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Views,Use struct for views,SwiftUI views are value types,struct MyView: View,class MyView: View,struct ContentView: View { var body: some View },class ContentView: View,High,https://developer.apple.com/documentation/sw",
+    "row_count": 50,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:cb4a8d400ce5",
+    "path": "cli/assets/data/stacks/vue.csv",
+    "category": "data_catalog",
+    "title": "vue.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 50,
+    "keywords": [
+      "stacks",
+      "vue",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Composition,Use Composition API for new projects,Composition API offers better TypeScript support and logic reuse,<script setup> for components,Options API for new projects,<script setup>,export default { data() },Medi",
+    "row_count": 49,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:7757a87f1d1a",
+    "path": "cli/assets/data/styles.csv",
+    "category": "data_catalog",
+    "title": "styles.csv",
+    "summary": "No,Style Category,Type,Keywords,Primary Colors,Secondary Colors,Effects & Animation,Best For,Do Not Use For,Light Mode ✓,Dark Mode ✓,Performance,Accessibility,Mobile-Friendly,Conversion-Focused,Framework Compatibility,Er",
+    "line_count": 85,
+    "keywords": [
+      "styles",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Style Category,Type,Keywords,Primary Colors,Secondary Colors,Effects & Animation,Best For,Do Not Use For,Light Mode ✓,Dark Mode ✓,Performance,Accessibility,Mobile-Friendly,Conversion-Focused,Framework Compatibility,Era/Origin,Complexity,AI Prompt Keywords,CSS/Technical Keywords,Implementation Che",
+    "row_count": 84,
+    "column_count": 22
+  },
+  {
+    "id": "uupm_reference:13110c842b09",
+    "path": "cli/assets/data/typography.csv",
+    "category": "data_catalog",
+    "title": "typography.csv",
+    "summary": "No,Font Pairing Name,Category,Heading Font,Body Font,Mood/Style Keywords,Best For,Google Fonts URL,CSS Import,Tailwind Config,Notes",
+    "line_count": 74,
+    "keywords": [
+      "typography",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Font Pairing Name,Category,Heading Font,Body Font,Mood/Style Keywords,Best For,Google Fonts URL,CSS Import,Tailwind Config,Notes\n1,Classic Elegant,\"Serif + Sans\",Playfair Display,Inter,\"elegant, luxury, sophisticated, timeless, premium, editorial\",\"Luxury brands, fashion, spa, beauty, editorial, ",
+    "row_count": 73,
+    "column_count": 11
+  },
+  {
+    "id": "uupm_reference:c95248f81aef",
+    "path": "cli/assets/data/ui-reasoning.csv",
+    "category": "data_catalog",
+    "title": "ui-reasoning.csv",
+    "summary": "No,UI_Category,Recommended_Pattern,Style_Priority,Color_Mood,Typography_Mood,Key_Effects,Decision_Rules,Anti_Patterns,Severity",
+    "line_count": 162,
+    "keywords": [
+      "ui",
+      "reasoning",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,UI_Category,Recommended_Pattern,Style_Priority,Color_Mood,Typography_Mood,Key_Effects,Decision_Rules,Anti_Patterns,Severity\n1,SaaS (General),Hero + Features + CTA,Glassmorphism + Flat Design,Trust blue + Accent contrast,Professional + Hierarchy,Subtle hover (200-250ms) + Smooth transitions,\"{\"\"if",
+    "row_count": 161,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:9b1bec875ce9",
+    "path": "cli/assets/data/ux-guidelines.csv",
+    "category": "data_catalog",
+    "title": "ux-guidelines.csv",
+    "summary": "No,Category,Issue,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity",
+    "line_count": 100,
+    "keywords": [
+      "ux",
+      "guidelines",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Issue,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity\n1,Navigation,Smooth Scroll,Web,Anchor links should scroll smoothly to target section,Use scroll-behavior: smooth on html element,Jump directly without transition,html { scroll-behavior: smooth; },<a href='#se",
+    "row_count": 99,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:efaeb94f478d",
+    "path": "cli/assets/scripts/core.py",
+    "category": "script_or_cli",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 241,
+    "keywords": [
+      "scripts",
+      "core",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:a05c151daf51",
+    "path": "cli/assets/scripts/design_system.py",
+    "category": "script_or_cli",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 1067,
+    "keywords": [
+      "scripts",
+      "design",
+      "system",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:6f170b96bdfe",
+    "path": "cli/assets/scripts/search.py",
+    "category": "script_or_cli",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 114,
+    "keywords": [
+      "scripts",
+      "search",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:13d935302ba6",
+    "path": "cli/assets/templates/base/quick-reference.md",
+    "category": "template",
+    "title": "When to Apply",
+    "summary": "当任务涉及 **UI 结构、视觉设计决策、交互模式或用户体验质量控制** 时，应使用此 Skill。",
+    "line_count": 297,
+    "keywords": [
+      "base",
+      "quick",
+      "reference",
+      "template"
+    ],
+    "citation_excerpt": "## When to Apply\n\n当任务涉及 **UI 结构、视觉设计决策、交互模式或用户体验质量控制** 时，应使用此 Skill。"
+  },
+  {
+    "id": "uupm_reference:d568ab7962c8",
+    "path": "cli/assets/templates/base/skill-content.md",
+    "category": "template",
+    "title": "{{TITLE}}",
+    "summary": "{{DESCRIPTION}}",
+    "line_count": 353,
+    "keywords": [
+      "base",
+      "skill",
+      "content",
+      "template"
+    ],
+    "citation_excerpt": "# {{TITLE}}\n\n{{DESCRIPTION}}"
+  },
+  {
+    "id": "uupm_reference:4d3b7e002bda",
+    "path": "cli/assets/templates/platforms/agent.json",
+    "category": "template",
+    "title": "agent.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "agent",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"antigravity\",\n  \"displayName\": \"Antigravity / Generic Agent\","
+  },
+  {
+    "id": "uupm_reference:260eddb8b573",
+    "path": "cli/assets/templates/platforms/claude.json",
+    "category": "template",
+    "title": "claude.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "claude",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"claude\",\n  \"displayName\": \"Claude Code\","
+  },
+  {
+    "id": "uupm_reference:8b477e8a13e3",
+    "path": "cli/assets/templates/platforms/codebuddy.json",
+    "category": "template",
+    "title": "codebuddy.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "codebuddy",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"codebuddy\",\n  \"displayName\": \"CodeBuddy\","
+  },
+  {
+    "id": "uupm_reference:b9b316f7c3da",
+    "path": "cli/assets/templates/platforms/codex.json",
+    "category": "template",
+    "title": "codex.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "codex",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"codex\",\n  \"displayName\": \"Codex\","
+  },
+  {
+    "id": "uupm_reference:eb65e9b3c44c",
+    "path": "cli/assets/templates/platforms/continue.json",
+    "category": "template",
+    "title": "continue.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "continue",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"continue\",\n  \"displayName\": \"Continue\","
+  },
+  {
+    "id": "uupm_reference:aa6cb73d8081",
+    "path": "cli/assets/templates/platforms/copilot.json",
+    "category": "template",
+    "title": "copilot.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "copilot",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"copilot\",\n  \"displayName\": \"GitHub Copilot\","
+  },
+  {
+    "id": "uupm_reference:d97008a93288",
+    "path": "cli/assets/templates/platforms/cursor.json",
+    "category": "template",
+    "title": "cursor.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "cursor",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"cursor\",\n  \"displayName\": \"Cursor\","
+  },
+  {
+    "id": "uupm_reference:0c7bb5787a4f",
+    "path": "cli/assets/templates/platforms/droid.json",
+    "category": "template",
+    "title": "droid.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "droid",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"droid\",\n  \"displayName\": \"Droid (Factory)\","
+  },
+  {
+    "id": "uupm_reference:3ab7bf2faaf3",
+    "path": "cli/assets/templates/platforms/gemini.json",
+    "category": "template",
+    "title": "gemini.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "gemini",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"gemini\",\n  \"displayName\": \"Gemini CLI\","
+  },
+  {
+    "id": "uupm_reference:be65ed26a859",
+    "path": "cli/assets/templates/platforms/kiro.json",
+    "category": "template",
+    "title": "kiro.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "kiro",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"kiro\",\n  \"displayName\": \"Kiro\","
+  },
+  {
+    "id": "uupm_reference:2e9bb9e6585a",
+    "path": "cli/assets/templates/platforms/opencode.json",
+    "category": "template",
+    "title": "opencode.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "opencode",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"opencode\",\n  \"displayName\": \"OpenCode\","
+  },
+  {
+    "id": "uupm_reference:1404b578bcf6",
+    "path": "cli/assets/templates/platforms/qoder.json",
+    "category": "template",
+    "title": "qoder.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "qoder",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"qoder\",\n  \"displayName\": \"Qoder\","
+  },
+  {
+    "id": "uupm_reference:5b8f5baa873f",
+    "path": "cli/assets/templates/platforms/roocode.json",
+    "category": "template",
+    "title": "roocode.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "roocode",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"roocode\",\n  \"displayName\": \"Roo Code\","
+  },
+  {
+    "id": "uupm_reference:3cf3e948dedd",
+    "path": "cli/assets/templates/platforms/trae.json",
+    "category": "template",
+    "title": "trae.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "trae",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"trae\",\n  \"displayName\": \"Trae\","
+  },
+  {
+    "id": "uupm_reference:bfa4347b89b2",
+    "path": "cli/assets/templates/platforms/windsurf.json",
+    "category": "template",
+    "title": "windsurf.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "platforms",
+      "windsurf",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"windsurf\",\n  \"displayName\": \"Windsurf\","
+  },
+  {
+    "id": "uupm_reference:d2055e220e11",
+    "path": "cli/package-lock.json",
+    "category": "misc",
+    "title": "package-lock.json",
+    "summary": "{",
+    "line_count": 370,
+    "keywords": [
+      "package",
+      "lock",
+      "misc"
+    ],
+    "citation_excerpt": "{\n  \"name\": \"uipro-cli\",\n  \"version\": \"2.2.1\","
+  },
+  {
+    "id": "uupm_reference:1d9a0cbbdf30",
+    "path": "cli/package.json",
+    "category": "misc",
+    "title": "package.json",
+    "summary": "{",
+    "line_count": 48,
+    "keywords": [
+      "package",
+      "misc"
+    ],
+    "citation_excerpt": "{\n  \"name\": \"uipro-cli\",\n  \"version\": \"2.5.0\","
+  },
+  {
+    "id": "uupm_reference:f741590a5f93",
+    "path": "cli/src/commands/init.ts",
+    "category": "script_or_cli",
+    "title": "init.ts",
+    "summary": "import { join, dirname } from 'node:path';",
+    "line_count": 207,
+    "keywords": [
+      "commands",
+      "init",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import { join, dirname } from 'node:path';\nimport { fileURLToPath } from 'node:url';\nimport chalk from 'chalk';"
+  },
+  {
+    "id": "uupm_reference:72b0778b638d",
+    "path": "cli/src/commands/update.ts",
+    "category": "script_or_cli",
+    "title": "update.ts",
+    "summary": "import chalk from 'chalk';",
+    "line_count": 36,
+    "keywords": [
+      "commands",
+      "update",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import chalk from 'chalk';\nimport ora from 'ora';\nimport { getLatestRelease } from '../utils/github.js';"
+  },
+  {
+    "id": "uupm_reference:9aab99ffd05a",
+    "path": "cli/src/commands/versions.ts",
+    "category": "script_or_cli",
+    "title": "versions.ts",
+    "summary": "import chalk from 'chalk';",
+    "line_count": 42,
+    "keywords": [
+      "commands",
+      "versions",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import chalk from 'chalk';\nimport ora from 'ora';\nimport { fetchReleases } from '../utils/github.js';"
+  },
+  {
+    "id": "uupm_reference:04169f9a4c66",
+    "path": "cli/src/index.ts",
+    "category": "script_or_cli",
+    "title": "!/usr/bin/env node",
+    "summary": "import { Command } from 'commander';",
+    "line_count": 63,
+    "keywords": [
+      "index",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "#!/usr/bin/env node\n\nimport { Command } from 'commander';"
+  },
+  {
+    "id": "uupm_reference:261c780bff5f",
+    "path": "cli/src/types/index.ts",
+    "category": "script_or_cli",
+    "title": "index.ts",
+    "summary": "export type AIType = 'claude' | 'cursor' | 'windsurf' | 'antigravity' | 'copilot' | 'kiro' | 'roocode' | 'codex' | 'qoder' | 'gemini' | 'trae' | 'opencode' | 'continue' | 'codebuddy' | 'droid' | 'all';",
+    "line_count": 63,
+    "keywords": [
+      "types",
+      "index",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "export type AIType = 'claude' | 'cursor' | 'windsurf' | 'antigravity' | 'copilot' | 'kiro' | 'roocode' | 'codex' | 'qoder' | 'gemini' | 'trae' | 'opencode' | 'continue' | 'codebuddy' | 'droid' | 'all';\n\nexport type InstallType = 'full' | 'reference';"
+  },
+  {
+    "id": "uupm_reference:cb8c0857b151",
+    "path": "cli/src/utils/detect.ts",
+    "category": "script_or_cli",
+    "title": "detect.ts",
+    "summary": "import { existsSync } from 'node:fs';",
+    "line_count": 105,
+    "keywords": [
+      "utils",
+      "detect",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import { existsSync } from 'node:fs';\nimport { join } from 'node:path';\nimport type { AIType } from '../types/index.js';"
+  },
+  {
+    "id": "uupm_reference:1f892628465c",
+    "path": "cli/src/utils/extract.ts",
+    "category": "script_or_cli",
+    "title": "extract.ts",
+    "summary": "import { mkdir, rm, access, cp, mkdtemp, readdir } from 'node:fs/promises';",
+    "line_count": 149,
+    "keywords": [
+      "utils",
+      "extract",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import { mkdir, rm, access, cp, mkdtemp, readdir } from 'node:fs/promises';\nimport { join, basename } from 'node:path';\nimport { exec } from 'node:child_process';"
+  },
+  {
+    "id": "uupm_reference:77b1fe74fb33",
+    "path": "cli/src/utils/github.ts",
+    "category": "script_or_cli",
+    "title": "github.ts",
+    "summary": "import { writeFile } from 'node:fs/promises';",
+    "line_count": 104,
+    "keywords": [
+      "utils",
+      "github",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import { writeFile } from 'node:fs/promises';\nimport type { Release } from '../types/index.js';\n"
+  },
+  {
+    "id": "uupm_reference:20f20f555d45",
+    "path": "cli/src/utils/logger.ts",
+    "category": "script_or_cli",
+    "title": "logger.ts",
+    "summary": "import chalk from 'chalk';",
+    "line_count": 11,
+    "keywords": [
+      "utils",
+      "logger",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import chalk from 'chalk';\n\nexport const logger = {"
+  },
+  {
+    "id": "uupm_reference:b285e4c9e50c",
+    "path": "cli/src/utils/template.ts",
+    "category": "script_or_cli",
+    "title": "template.ts",
+    "summary": "import { readFile, mkdir, writeFile, cp, access, readdir } from 'node:fs/promises';",
+    "line_count": 224,
+    "keywords": [
+      "utils",
+      "template",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "import { readFile, mkdir, writeFile, cp, access, readdir } from 'node:fs/promises';\nimport { join, dirname } from 'node:path';\nimport { fileURLToPath } from 'node:url';"
+  },
+  {
+    "id": "uupm_reference:761578849f4f",
+    "path": "cli/tsconfig.json",
+    "category": "misc",
+    "title": "tsconfig.json",
+    "summary": "{",
+    "line_count": 17,
+    "keywords": [
+      "tsconfig",
+      "misc"
+    ],
+    "citation_excerpt": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\","
+  },
+  {
+    "id": "uupm_reference:d4509b490320",
+    "path": "docs/三个 data-scripts-templates 的区别.md",
+    "category": "misc",
+    "title": "三处 data / scripts / templates 的区别",
+    "summary": "| 位置 | 作用 | 能删吗 |",
+    "line_count": 30,
+    "keywords": [
+      "docs",
+      "三个 data",
+      "scripts",
+      "templates 的区别",
+      "misc"
+    ],
+    "citation_excerpt": "# 三处 data / scripts / templates 的区别\n\n## 三处分别是什么"
+  },
+  {
+    "id": "uupm_reference:033d861d97a9",
+    "path": "src/ui-ux-pro-max/data/_sync_all.py",
+    "category": "data_catalog",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 414,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "sync",
+      "all",
+      "data_catalog"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n\"\"\"\nSync colors.csv and ui-reasoning.csv with the updated products.csv (161 entries)."
+  },
+  {
+    "id": "uupm_reference:07d188ba8f00",
+    "path": "src/ui-ux-pro-max/data/app-interface.csv",
+    "category": "data_catalog",
+    "title": "app-interface.csv",
+    "summary": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity",
+    "line_count": 31,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "app",
+      "interface",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity\n1,Accessibility,Icon Button Labels,icon button accessibilityLabel,iOS/Android/React Native,Icon-only buttons must expose an accessible label,Set accessibilityLabel or label prop on icon buttons,Icon ",
+    "row_count": 30,
+    "column_count": 11
+  },
+  {
+    "id": "uupm_reference:0d2c1e7c25c4",
+    "path": "src/ui-ux-pro-max/data/charts.csv",
+    "category": "data_catalog",
+    "title": "charts.csv",
+    "summary": "No,Data Type,Keywords,Best Chart Type,Secondary Options,When to Use,When NOT to Use,Data Volume Threshold,Color Guidance,Accessibility Grade,Accessibility Notes,A11y Fallback,Library Recommendation,Interactive Level",
+    "line_count": 26,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "charts",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Data Type,Keywords,Best Chart Type,Secondary Options,When to Use,When NOT to Use,Data Volume Threshold,Color Guidance,Accessibility Grade,Accessibility Notes,A11y Fallback,Library Recommendation,Interactive Level\n1,Trend Over Time,\"trend, time-series, line, growth, timeline, progress\",Line Chart,",
+    "row_count": 25,
+    "column_count": 14
+  },
+  {
+    "id": "uupm_reference:d334452ee1b6",
+    "path": "src/ui-ux-pro-max/data/colors.csv",
+    "category": "data_catalog",
+    "title": "colors.csv",
+    "summary": "No,Product Type,Primary,On Primary,Secondary,On Secondary,Accent,On Accent,Background,Foreground,Card,Card Foreground,Muted,Muted Foreground,Border,Destructive,On Destructive,Ring,Notes",
+    "line_count": 162,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "colors",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Product Type,Primary,On Primary,Secondary,On Secondary,Accent,On Accent,Background,Foreground,Card,Card Foreground,Muted,Muted Foreground,Border,Destructive,On Destructive,Ring,Notes\n1,SaaS (General),#2563EB,#FFFFFF,#3B82F6,#FFFFFF,#EA580C,#FFFFFF,#F8FAFC,#1E293B,#FFFFFF,#1E293B,#E9EFF8,#64748B,#",
+    "row_count": 161,
+    "column_count": 19
+  },
+  {
+    "id": "uupm_reference:a0149c29cbc0",
+    "path": "src/ui-ux-pro-max/data/design.csv",
+    "category": "data_catalog",
+    "title": "020203",
+    "summary": "Bauhaus（包豪斯）",
+    "line_count": 1776,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "design",
+      "data_catalog"
+    ],
+    "citation_excerpt": "Bauhaus（包豪斯）\n大胆的几何现代主义，包含圆形、方形和三角形。主色调（红/蓝/黄），边缘鲜明，阴影强烈。功能性与艺术性兼备，带有建构主义的不对称。\n1. 极简主义品牌官网与电商",
+    "row_count": 1757,
+    "column_count": 1
+  },
+  {
+    "id": "uupm_reference:791c4ec9ca5c",
+    "path": "src/ui-ux-pro-max/data/draft.csv",
+    "category": "data_catalog",
+    "title": "NOTE: 此文件仅作为设计备份/参考文档，当前搜索引擎与 CLI 不会读取或执行本文件内容。",
+    "summary": "Bauhaus（包豪斯）",
+    "line_count": 1779,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "draft",
+      "data_catalog"
+    ],
+    "citation_excerpt": "# NOTE: 此文件仅作为设计备份/参考文档，当前搜索引擎与 CLI 不会读取或执行本文件内容。\n\n",
+    "row_count": 1760,
+    "column_count": 1
+  },
+  {
+    "id": "uupm_reference:2c6cc6603a36",
+    "path": "src/ui-ux-pro-max/data/google-fonts.csv",
+    "category": "data_catalog",
+    "title": "google-fonts.csv",
+    "summary": "Family,Category,Stroke,Classifications,Keywords,Styles,Variable Axes,Subsets,Designers,Popularity Rank,Trending Rank,Is Noto,Date Added,Last Modified,Google Fonts URL",
+    "line_count": 1924,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "google",
+      "fonts",
+      "data_catalog"
+    ],
+    "citation_excerpt": "Family,Category,Stroke,Classifications,Keywords,Styles,Variable Axes,Subsets,Designers,Popularity Rank,Trending Rank,Is Noto,Date Added,Last Modified,Google Fonts URL\nABeeZee,Sans Serif,Sans Serif,,clean modern minimal professional readable neutral geometric humanist grotesque italic english western",
+    "row_count": 1923,
+    "column_count": 15
+  },
+  {
+    "id": "uupm_reference:87abb04305a2",
+    "path": "src/ui-ux-pro-max/data/icons.csv",
+    "category": "data_catalog",
+    "title": "icons.csv",
+    "summary": "No,Category,Icon Name,Keywords,Library,Import Code,Usage,Best For,Style",
+    "line_count": 106,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "icons",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Icon Name,Keywords,Library,Import Code,Usage,Best For,Style\n1,Navigation,list,hamburger menu navigation toggle bars,Phosphor,import { List } from '@phosphor-icons/react',<List size={20} weight=\"regular\" />,Mobile navigation drawer toggle sidebar,Outline\n2,Navigation,arrow-left,back previ",
+    "row_count": 105,
+    "column_count": 9
+  },
+  {
+    "id": "uupm_reference:015f4f540cb0",
+    "path": "src/ui-ux-pro-max/data/landing.csv",
+    "category": "data_catalog",
+    "title": "landing.csv",
+    "summary": "No,Pattern Name,Keywords,Section Order,Primary CTA Placement,Color Strategy,Recommended Effects,Conversion Optimization",
+    "line_count": 35,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "landing",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Pattern Name,Keywords,Section Order,Primary CTA Placement,Color Strategy,Recommended Effects,Conversion Optimization\n1,Hero + Features + CTA,\"hero, hero-centric, hero-centric design, features, feature-rich, feature-rich showcase, cta, call-to-action\",\"1. Hero with headline/image, 2. Value prop, 3",
+    "row_count": 34,
+    "column_count": 8
+  },
+  {
+    "id": "uupm_reference:9aea26a16543",
+    "path": "src/ui-ux-pro-max/data/products.csv",
+    "category": "data_catalog",
+    "title": "products.csv",
+    "summary": "No,Product Type,Keywords,Primary Style Recommendation,Secondary Styles,Landing Page Pattern,Dashboard Style (if applicable),Color Palette Focus,Key Considerations",
+    "line_count": 162,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "products",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Product Type,Keywords,Primary Style Recommendation,Secondary Styles,Landing Page Pattern,Dashboard Style (if applicable),Color Palette Focus,Key Considerations\n1,SaaS (General),\"app, b2b, cloud, general, saas, software, subscription\",Glassmorphism + Flat Design,\"Soft UI Evolution, Minimalism\",Her",
+    "row_count": 161,
+    "column_count": 9
+  },
+  {
+    "id": "uupm_reference:6b914f5f959d",
+    "path": "src/ui-ux-pro-max/data/react-performance.csv",
+    "category": "data_catalog",
+    "title": "react-performance.csv",
+    "summary": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity",
+    "line_count": 45,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "react",
+      "performance",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Issue,Keywords,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity\n1,Async Waterfall,Defer Await,async await defer branch,React/Next.js,Move await into branches where actually used to avoid blocking unused code paths,Move await operations into branches where they're",
+    "row_count": 44,
+    "column_count": 11
+  },
+  {
+    "id": "uupm_reference:74f480cebc98",
+    "path": "src/ui-ux-pro-max/data/stacks/react-native.csv",
+    "category": "data_catalog",
+    "title": "react-native.csv",
+    "summary": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL",
+    "line_count": 52,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "stacks",
+      "react",
+      "native",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL\n1,Components,Use functional components,Hooks-based components are standard,Functional components with hooks,Class components,const App = () => { },class App extends Component,Medium,https://reactnative.dev/docs/intro-rea",
+    "row_count": 51,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:1f79e6e6f231",
+    "path": "src/ui-ux-pro-max/data/styles.csv",
+    "category": "data_catalog",
+    "title": "styles.csv",
+    "summary": "No,Style Category,Type,Keywords,Primary Colors,Secondary Colors,Effects & Animation,Best For,Do Not Use For,Light Mode ✓,Dark Mode ✓,Performance,Accessibility,Mobile-Friendly,Conversion-Focused,Framework Compatibility,Er",
+    "line_count": 85,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "styles",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Style Category,Type,Keywords,Primary Colors,Secondary Colors,Effects & Animation,Best For,Do Not Use For,Light Mode ✓,Dark Mode ✓,Performance,Accessibility,Mobile-Friendly,Conversion-Focused,Framework Compatibility,Era/Origin,Complexity,AI Prompt Keywords,CSS/Technical Keywords,Implementation Che",
+    "row_count": 84,
+    "column_count": 22
+  },
+  {
+    "id": "uupm_reference:14b798d67d90",
+    "path": "src/ui-ux-pro-max/data/typography.csv",
+    "category": "data_catalog",
+    "title": "typography.csv",
+    "summary": "No,Font Pairing Name,Category,Heading Font,Body Font,Mood/Style Keywords,Best For,Google Fonts URL,CSS Import,Tailwind Config,Notes",
+    "line_count": 74,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "typography",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Font Pairing Name,Category,Heading Font,Body Font,Mood/Style Keywords,Best For,Google Fonts URL,CSS Import,Tailwind Config,Notes\n1,Classic Elegant,\"Serif + Sans\",Playfair Display,Inter,\"elegant, luxury, sophisticated, timeless, premium, editorial\",\"Luxury brands, fashion, spa, beauty, editorial, ",
+    "row_count": 73,
+    "column_count": 11
+  },
+  {
+    "id": "uupm_reference:32ebf3cc1164",
+    "path": "src/ui-ux-pro-max/data/ui-reasoning.csv",
+    "category": "data_catalog",
+    "title": "ui-reasoning.csv",
+    "summary": "No,UI_Category,Recommended_Pattern,Style_Priority,Color_Mood,Typography_Mood,Key_Effects,Decision_Rules,Anti_Patterns,Severity",
+    "line_count": 162,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "reasoning",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,UI_Category,Recommended_Pattern,Style_Priority,Color_Mood,Typography_Mood,Key_Effects,Decision_Rules,Anti_Patterns,Severity\n1,SaaS (General),Hero + Features + CTA,Glassmorphism + Flat Design,Trust blue + Accent contrast,Professional + Hierarchy,Subtle hover (200-250ms) + Smooth transitions,\"{\"\"if",
+    "row_count": 161,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:b72e7c7e97c3",
+    "path": "src/ui-ux-pro-max/data/ux-guidelines.csv",
+    "category": "data_catalog",
+    "title": "ux-guidelines.csv",
+    "summary": "No,Category,Issue,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity",
+    "line_count": 100,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "guidelines",
+      "data_catalog"
+    ],
+    "citation_excerpt": "No,Category,Issue,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity\n1,Navigation,Smooth Scroll,Web,Anchor links should scroll smoothly to target section,Use scroll-behavior: smooth on html element,Jump directly without transition,html { scroll-behavior: smooth; },<a href='#se",
+    "row_count": 99,
+    "column_count": 10
+  },
+  {
+    "id": "uupm_reference:8f10ded69feb",
+    "path": "src/ui-ux-pro-max/scripts/core.py",
+    "category": "script_or_cli",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 247,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "scripts",
+      "core",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:0945880978ec",
+    "path": "src/ui-ux-pro-max/scripts/design_system.py",
+    "category": "script_or_cli",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 1067,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "scripts",
+      "design",
+      "system",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:908085c38621",
+    "path": "src/ui-ux-pro-max/scripts/search.py",
+    "category": "script_or_cli",
+    "title": "!/usr/bin/env python3",
+    "summary": "\"\"\"",
+    "line_count": 114,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "scripts",
+      "search",
+      "script_or_cli"
+    ],
+    "citation_excerpt": "#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\""
+  },
+  {
+    "id": "uupm_reference:7442ba14fd56",
+    "path": "src/ui-ux-pro-max/templates/base/quick-reference.md",
+    "category": "template",
+    "title": "When to Apply",
+    "summary": "当任务涉及 **UI 结构、视觉设计决策、交互模式或用户体验质量控制** 时，应使用此 Skill。",
+    "line_count": 297,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "base",
+      "quick",
+      "reference",
+      "template"
+    ],
+    "citation_excerpt": "## When to Apply\n\n当任务涉及 **UI 结构、视觉设计决策、交互模式或用户体验质量控制** 时，应使用此 Skill。"
+  },
+  {
+    "id": "uupm_reference:cb5184e5e454",
+    "path": "src/ui-ux-pro-max/templates/base/skill-content.md",
+    "category": "template",
+    "title": "{{TITLE}}",
+    "summary": "{{DESCRIPTION}}",
+    "line_count": 358,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "base",
+      "skill",
+      "content",
+      "template"
+    ],
+    "citation_excerpt": "# {{TITLE}}\n\n{{DESCRIPTION}}"
+  },
+  {
+    "id": "uupm_reference:d8a006b80cd6",
+    "path": "src/ui-ux-pro-max/templates/platforms/agent.json",
+    "category": "template",
+    "title": "agent.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "agent",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"antigravity\",\n  \"displayName\": \"Antigravity / Generic Agent\","
+  },
+  {
+    "id": "uupm_reference:7dfebdeae987",
+    "path": "src/ui-ux-pro-max/templates/platforms/claude.json",
+    "category": "template",
+    "title": "claude.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "claude",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"claude\",\n  \"displayName\": \"Claude Code\","
+  },
+  {
+    "id": "uupm_reference:19ea980f6159",
+    "path": "src/ui-ux-pro-max/templates/platforms/codebuddy.json",
+    "category": "template",
+    "title": "codebuddy.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "codebuddy",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"codebuddy\",\n  \"displayName\": \"CodeBuddy\","
+  },
+  {
+    "id": "uupm_reference:451c2555e3bd",
+    "path": "src/ui-ux-pro-max/templates/platforms/codex.json",
+    "category": "template",
+    "title": "codex.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "codex",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"codex\",\n  \"displayName\": \"Codex\","
+  },
+  {
+    "id": "uupm_reference:0f6627aa29ad",
+    "path": "src/ui-ux-pro-max/templates/platforms/continue.json",
+    "category": "template",
+    "title": "continue.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "continue",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"continue\",\n  \"displayName\": \"Continue\","
+  },
+  {
+    "id": "uupm_reference:c6bed67132c5",
+    "path": "src/ui-ux-pro-max/templates/platforms/copilot.json",
+    "category": "template",
+    "title": "copilot.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "copilot",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"copilot\",\n  \"displayName\": \"GitHub Copilot\","
+  },
+  {
+    "id": "uupm_reference:a6dba65e3f1d",
+    "path": "src/ui-ux-pro-max/templates/platforms/cursor.json",
+    "category": "template",
+    "title": "cursor.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "cursor",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"cursor\",\n  \"displayName\": \"Cursor\","
+  },
+  {
+    "id": "uupm_reference:9cc06330f28f",
+    "path": "src/ui-ux-pro-max/templates/platforms/droid.json",
+    "category": "template",
+    "title": "droid.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "droid",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"droid\",\n  \"displayName\": \"Droid (Factory)\","
+  },
+  {
+    "id": "uupm_reference:f4f225f59bbf",
+    "path": "src/ui-ux-pro-max/templates/platforms/gemini.json",
+    "category": "template",
+    "title": "gemini.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "gemini",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"gemini\",\n  \"displayName\": \"Gemini CLI\","
+  },
+  {
+    "id": "uupm_reference:c25822df92e3",
+    "path": "src/ui-ux-pro-max/templates/platforms/kiro.json",
+    "category": "template",
+    "title": "kiro.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "kiro",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"kiro\",\n  \"displayName\": \"Kiro\","
+  },
+  {
+    "id": "uupm_reference:c88da6f26b01",
+    "path": "src/ui-ux-pro-max/templates/platforms/opencode.json",
+    "category": "template",
+    "title": "opencode.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "opencode",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"opencode\",\n  \"displayName\": \"OpenCode\","
+  },
+  {
+    "id": "uupm_reference:6b89af137ef3",
+    "path": "src/ui-ux-pro-max/templates/platforms/qoder.json",
+    "category": "template",
+    "title": "qoder.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "qoder",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"qoder\",\n  \"displayName\": \"Qoder\","
+  },
+  {
+    "id": "uupm_reference:ab45f79dce07",
+    "path": "src/ui-ux-pro-max/templates/platforms/roocode.json",
+    "category": "template",
+    "title": "roocode.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "roocode",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"roocode\",\n  \"displayName\": \"Roo Code\","
+  },
+  {
+    "id": "uupm_reference:ed7bb9623461",
+    "path": "src/ui-ux-pro-max/templates/platforms/trae.json",
+    "category": "template",
+    "title": "trae.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "trae",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"trae\",\n  \"displayName\": \"Trae\","
+  },
+  {
+    "id": "uupm_reference:61d316ac9ac9",
+    "path": "src/ui-ux-pro-max/templates/platforms/windsurf.json",
+    "category": "template",
+    "title": "windsurf.json",
+    "summary": "{",
+    "line_count": 21,
+    "keywords": [
+      "ui",
+      "ux",
+      "pro",
+      "max",
+      "platforms",
+      "windsurf",
+      "template"
+    ],
+    "citation_excerpt": "{\n  \"platform\": \"windsurf\",\n  \"displayName\": \"Windsurf\","
+  }
+]

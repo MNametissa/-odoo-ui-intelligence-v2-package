@@ -1,0 +1,8 @@
+.o_sample_navbar .o-menu-toggle:hover {
+  color: #FFFFFF !important;
+  margin: 8px;
+}
+
+.o_sample_navbar .o-menu-toggle.active::before {
+  border: 1px solid #875A7B;
+}

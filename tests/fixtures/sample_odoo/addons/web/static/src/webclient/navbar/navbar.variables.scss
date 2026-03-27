@@ -1,0 +1,8 @@
+$o-navbar-height: 46px !default;
+$o-navbar-padding-v: 0px !default;
+$o-navbar-entry-border-radius: 0 !default;
+
+%-main-navbar-entry-base {
+    height: calc(var(--o-navbar-height) - #{$o-navbar-padding-v * 2});
+    border-radius: $o-navbar-entry-border-radius;
+}

@@ -1,0 +1,1146 @@
+{
+  "anatomies": [
+    {
+      "id": "anatomy:a1b8d656d33d",
+      "name": "shell.navbar",
+      "markers": [
+        "navbar.desktop",
+        "o_main_navbar",
+        "navbar"
+      ],
+      "slots": [
+        "apps_menu",
+        "brand",
+        "sections_menu",
+        "systray",
+        "breadcrumbs_portal",
+        "mobile_sidebar"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "focus",
+        "active",
+        "selected",
+        "mobile"
+      ],
+      "evidence_paths": [
+        "addons/auth_totp/static/tests/totp_flow.js",
+        "addons/cloud_storage/static/src/chatter/web_portal/chatter_patch.xml",
+        "addons/hr_expense/static/src/js/tours/hr_expense.js",
+        "addons/html_editor/static/src/main/link/link_selection_plugin.js",
+        "addons/http_routing/views/http_routing_template.xml",
+        "addons/im_livechat/static/tests/mobile_messaging_menu_patch.test.js",
+        "addons/mail/static/src/chatter/web/chatter.xml",
+        "addons/mail/static/src/core/common/core.scss",
+        "addons/mail/static/src/core/public_web/discuss.dark.scss",
+        "addons/mail/static/src/core/public_web/messaging_menu.scss",
+        "addons/mail/static/src/core/public_web/messaging_menu.xml",
+        "addons/mail/static/src/core/web/messaging_menu_patch.scss",
+        "addons/mail/static/src/discuss/call/common/call_menu.scss",
+        "addons/mail/static/src/scss/composer.scss",
+        "addons/mail/static/tests/chatter/web/chatter.test.js",
+        "addons/mail/static/tests/chatter/web/chatter_search.test.js",
+        "addons/mail/static/tests/chatter/web/chatter_topbar.test.js",
+        "addons/mail/static/tests/discuss/core/channel_member_list.test.js",
+        "addons/mail/static/tests/discuss_app/discuss.test.js",
+        "addons/mail/static/tests/emoji/emoji.test.js",
+        "addons/mail/static/tests/messaging_menu/messaging_menu.test.js",
+        "addons/mail/static/tests/tours/discuss_configuration_tour.js",
+        "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.js",
+        "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.scss",
+        "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.xml",
+        "addons/point_of_sale/static/src/app/components/navbar/navbar.js",
+        "addons/point_of_sale/static/src/app/components/navbar/navbar.scss",
+        "addons/point_of_sale/static/src/app/components/navbar/navbar.xml",
+        "addons/point_of_sale/static/src/app/components/navbar/proxy_status/proxy_status.js",
+        "addons/point_of_sale/static/src/app/components/navbar/proxy_status/proxy_status.xml",
+        "addons/point_of_sale/static/src/app/components/navbar/sale_details_button/sale_details_button.js",
+        "addons/point_of_sale/static/src/app/components/navbar/sale_details_button/sale_details_button.xml",
+        "addons/point_of_sale/static/src/app/components/navbar/sale_details_button/sales_detail_report.xml",
+        "addons/pos_hr/static/src/app/components/navbar/cashier_name/cashier_name.js",
+        "addons/pos_hr/static/src/app/components/navbar/cashier_name/cashier_name.xml",
+        "addons/pos_hr/static/src/app/components/navbar/navbar.js",
+        "addons/pos_hr/static/src/app/components/navbar/navbar.xml",
+        "addons/pos_hr/static/tests/unit/components/navbar/cashier_name.test.js",
+        "addons/pos_hr/static/tests/unit/components/navbar/navbar.test.js",
+        "addons/pos_hr_restaurant/static/src/overrides/components/navbar/navbar.js"
+      ],
+      "notes": [
+        "Desktop shell is still top-nav centric; mobile sidebar already exists as an embedded sub-system."
+      ]
+    },
+    {
+      "id": "anatomy:a9882ad13890",
+      "name": "shell.control_panel",
+      "markers": [
+        "control_panel_pattern",
+        "o_control_panel",
+        "breadcrumbs"
+      ],
+      "slots": [
+        "main_buttons",
+        "breadcrumbs",
+        "actions",
+        "navigation",
+        "pager",
+        "view_switcher"
+      ],
+      "states": [
+        "default",
+        "sticky_mobile",
+        "selected",
+        "mobile"
+      ],
+      "evidence_paths": [
+        "addons/hr_attendance/static/src/components/manual_selection/manual_selection.xml",
+        "addons/html_editor/static/src/fields/x2many_field/x2many_media_viewer.xml",
+        "addons/html_editor/static/src/main/media/media_dialog/file_selector.xml",
+        "addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml",
+        "addons/project/static/src/project_sharing/search/control_panel/control_panel.xml",
+        "addons/web/static/src/core/tree_editor/tree_editor.xml",
+        "addons/web/static/src/search/breadcrumbs/breadcrumbs.xml",
+        "addons/web/static/src/search/control_panel/control_panel.xml",
+        "addons/web/static/src/views/fields/x2many/x2many_field.xml",
+        "addons/website/static/src/components/views/theme_preview.xml"
+      ],
+      "notes": [
+        "Breadcrumbs can be portaled into the navbar in small layouts, so shell and control-panel changes must be planned together."
+      ]
+    },
+    {
+      "id": "anatomy:d321080c6337",
+      "name": "form.sheet",
+      "markers": [
+        "form_sheet",
+        "sheet",
+        "o_form_sheet"
+      ],
+      "slots": [
+        "header",
+        "button_box",
+        "groups",
+        "notebook",
+        "footer"
+      ],
+      "states": [
+        "readonly",
+        "editable",
+        "dirty",
+        "saved"
+      ],
+      "evidence_paths": [
+        "addons/account/views/account_account_tag_views.xml",
+        "addons/account/views/account_account_views.xml",
+        "addons/account/views/account_cash_rounding_view.xml",
+        "addons/account/views/account_group_views.xml",
+        "addons/account/views/account_incoterms_view.xml",
+        "addons/account/views/account_journal_views.xml",
+        "addons/account/views/account_lock_exception_views.xml",
+        "addons/account/views/account_move_views.xml",
+        "addons/account/views/account_payment_term_views.xml",
+        "addons/account/views/account_payment_view.xml",
+        "addons/account/views/account_reconcile_model_views.xml",
+        "addons/account/views/account_tax_views.xml",
+        "addons/account/views/partner_view.xml",
+        "addons/account/views/res_company_views.xml",
+        "addons/account/wizard/account_secure_entries_wizard.xml",
+        "addons/account/wizard/setup_wizards_view.xml",
+        "addons/account_edi_proxy_client/views/account_edi_proxy_user_views.xml",
+        "addons/account_peppol/views/account_move_views.xml",
+        "addons/account_peppol/wizard/peppol_registration_views.xml",
+        "addons/account_test/views/accounting_assert_test_views.xml",
+        "addons/analytic/views/analytic_account_views.xml",
+        "addons/analytic/views/analytic_distribution_model_views.xml",
+        "addons/analytic/views/analytic_line_views.xml",
+        "addons/analytic/views/analytic_plan_views.xml",
+        "addons/auth_ldap/views/ldap_installer_views.xml"
+      ],
+      "notes": [
+        "Form compiler injects sheet wrappers and relocates button_box, so XML-level changes alone are insufficient."
+      ]
+    },
+    {
+      "id": "anatomy:a95c502e0adf",
+      "name": "form.header",
+      "markers": [
+        "record_header_pattern",
+        "statusbar_header",
+        "header"
+      ],
+      "slots": [
+        "statusbar",
+        "header_buttons",
+        "embedded_status_fields"
+      ],
+      "states": [
+        "readonly",
+        "editable",
+        "active"
+      ],
+      "evidence_paths": [
+        "addons/account/static/src/components/product_catalog/search/search_panel.xml",
+        "addons/account/views/account_lock_exception_views.xml",
+        "addons/account/views/account_move_views.xml",
+        "addons/account/views/account_payment_view.xml",
+        "addons/account/views/account_reconcile_model_views.xml",
+        "addons/account_peppol/views/account_move_views.xml",
+        "addons/api_doc/static/src/doc_client.xml",
+        "addons/auth_ldap/views/ldap_installer_views.xml",
+        "addons/auth_signup/views/res_users_views.xml",
+        "addons/calendar/views/calendar_views.xml",
+        "addons/crm/views/crm_lead_views.xml",
+        "addons/crm/views/crm_team_views.xml",
+        "addons/crm_iap_mine/views/crm_iap_lead_mining_request_views.xml",
+        "addons/crm_iap_mine/views/crm_lead_views.xml",
+        "addons/data_recycle/views/data_recycle_model_views.xml",
+        "addons/delivery/views/sale_order_views.xml",
+        "addons/digest/views/digest_views.xml",
+        "addons/event/views/event_event_views.xml",
+        "addons/event/views/event_registration_views.xml",
+        "addons/event_booth/views/event_booth_views.xml",
+        "addons/event_crm/views/event_lead_rule_views.xml",
+        "addons/fleet/views/fleet_vehicle_cost_views.xml",
+        "addons/fleet/views/fleet_vehicle_views.xml",
+        "addons/gamification/views/gamification_badge_views.xml",
+        "addons/gamification/views/gamification_challenge_views.xml",
+        "addons/account/static/src/components/account_statusbar_secured/account_move_statusbar_secured.js",
+        "addons/account/views/account_account_views.xml",
+        "addons/account/views/account_analytic_account_views.xml",
+        "addons/account/views/account_journal_views.xml",
+        "addons/account/views/partner_view.xml",
+        "addons/account_debit_note/views/account_move_view.xml",
+        "addons/account_fleet/views/fleet_vehicle_log_services_views.xml",
+        "addons/account_fleet/views/fleet_vehicle_views.xml",
+        "addons/account_payment/views/account_move_views.xml",
+        "addons/account_payment/views/account_payment_views.xml",
+        "addons/account_payment/views/payment_transaction_views.xml",
+        "addons/analytic/views/analytic_account_views.xml",
+        "addons/analytic/views/analytic_plan_views.xml",
+        "addons/base_address_extended/views/res_country_view.xml",
+        "addons/base_automation/views/base_automation_views.xml"
+      ],
+      "notes": []
+    },
+    {
+      "id": "anatomy:f76e518e137e",
+      "name": "dialog.modal",
+      "markers": [
+        "dialog_action_layout_pattern",
+        "o_dialog",
+        "modal"
+      ],
+      "slots": [
+        "header",
+        "body",
+        "footer",
+        "close",
+        "expand"
+      ],
+      "states": [
+        "default",
+        "fullscreen",
+        "inactive",
+        "mobile",
+        "focus"
+      ],
+      "evidence_paths": [
+        "addons/account/static/src/components/account_move_form/account_move_form.js",
+        "addons/account/static/src/components/currency_form/form_controller.js",
+        "addons/account/static/src/js/tours/account.js",
+        "addons/account/static/src/services/account_move_service.js",
+        "addons/account/static/src/views/account_move_list/account_move_list_controller.js",
+        "addons/account/static/tests/account_move_form.test.js",
+        "addons/account/views/base_document_layout_views.xml",
+        "addons/account_payment/static/tests/interactions/portal_invoice_page_payment.test.js",
+        "addons/account_payment/views/account_portal_templates.xml",
+        "addons/account_peppol/static/src/components/peppol_info/peppol_info.xml",
+        "addons/analytic/static/src/components/analytic_distribution/analytic_distribution.js",
+        "addons/analytic/static/src/components/analytic_distribution/analytic_distribution.scss",
+        "addons/analytic/static/tests/analytic_distribution.test.js",
+        "addons/analytic/static/tests/analytic_widget.test.js",
+        "addons/api_doc/static/src/components/doc_modal_api_key.js",
+        "addons/api_doc/static/src/components/doc_modal_api_key.xml",
+        "addons/api_doc/static/src/components/doc_modal_search.js",
+        "addons/api_doc/static/src/components/doc_modal_search.xml",
+        "addons/api_doc/static/src/components/doc_model.js",
+        "addons/api_doc/static/src/doc_client.css",
+        "addons/api_doc/static/src/doc_client.js",
+        "addons/auth_oauth/data/auth_oauth_data.xml",
+        "addons/auth_passkey/static/tests/passkeys_delete.js",
+        "addons/auth_passkey/static/tests/passkeys_registration.js",
+        "addons/auth_passkey/static/tests/passkeys_verify.js"
+      ],
+      "notes": [
+        "Dialogs carry fullscreen mobile behavior and focus trapping; verify states and mobile behavior after restyling."
+      ]
+    },
+    {
+      "id": "anatomy:22d2dc7a0325",
+      "name": "list.view",
+      "markers": [
+        "list_toolbar_pattern",
+        "o_list_view",
+        "list"
+      ],
+      "slots": [
+        "toolbar",
+        "rows",
+        "pager",
+        "selection_actions"
+      ],
+      "states": [
+        "selected",
+        "readonly",
+        "loading",
+        "empty",
+        "compact"
+      ],
+      "evidence_paths": [
+        "addons/account/report/account_invoice_report_view.xml",
+        "addons/account/static/src/components/section_and_note_fields_backend/section_and_note_backend.scss",
+        "addons/account/static/tests/account_move_form.test.js",
+        "addons/account/static/tests/account_widgets.test.js",
+        "addons/account/static/tests/char_with_placeholder_field.test.js",
+        "addons/account/static/tests/section_and_note.test.js",
+        "addons/account/static/tests/tours/tax_group_tests.js",
+        "addons/account/views/account_account_tag_views.xml",
+        "addons/account/views/account_account_views.xml",
+        "addons/account/views/account_bank_statement_views.xml",
+        "addons/account/views/account_cash_rounding_view.xml",
+        "addons/account/views/account_group_views.xml",
+        "addons/account/views/account_incoterms_view.xml",
+        "addons/account/views/account_journal_views.xml",
+        "addons/account/views/account_move_views.xml",
+        "addons/account/views/account_payment_method.xml",
+        "addons/account/views/account_payment_term_views.xml",
+        "addons/account/views/account_payment_view.xml",
+        "addons/account/views/account_reconcile_model_views.xml",
+        "addons/account/views/account_tax_views.xml",
+        "addons/account/views/mail_message_views.xml",
+        "addons/account/views/partner_view.xml",
+        "addons/account/wizard/account_merge_wizard_views.xml",
+        "addons/account/wizard/setup_wizards_view.xml",
+        "addons/account_edi/views/account_edi_document_views.xml"
+      ],
+      "notes": []
+    },
+    {
+      "id": "anatomy:7bd6c6238732",
+      "name": "kanban.card",
+      "markers": [
+        "kanban_card_layout_pattern",
+        "o_kanban_record",
+        "kanban"
+      ],
+      "slots": [
+        "header",
+        "body",
+        "footer",
+        "actions",
+        "badges"
+      ],
+      "states": [
+        "selected",
+        "hover",
+        "loading",
+        "empty"
+      ],
+      "evidence_paths": [
+        "addons/account/static/src/components/account_file_uploader/account_file_uploader.scss",
+        "addons/account/static/src/components/onboarding/onboarding.js",
+        "addons/account/static/src/components/product_catalog/kanban_controller.js",
+        "addons/account/static/src/components/product_catalog/kanban_model.js",
+        "addons/account/static/src/components/product_catalog/kanban_record.js",
+        "addons/account/static/src/components/product_catalog/kanban_view.js",
+        "addons/account/static/src/js/tours/tour_utils.js",
+        "addons/account/static/src/scss/account_journal_dashboard.scss",
+        "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban.scss",
+        "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_record.js",
+        "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_record.xml",
+        "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_renderer.js",
+        "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_renderer.xml",
+        "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_view.js",
+        "addons/account/static/src/views/account_move_kanban/account_move_kanban_controller.js",
+        "addons/account/static/src/views/account_move_kanban/account_move_kanban_controller.xml",
+        "addons/account/static/src/views/account_move_kanban/account_move_kanban_view.js",
+        "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_controller.js",
+        "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_controller.xml",
+        "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_renderer.js",
+        "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_renderer.xml",
+        "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_view.js",
+        "addons/account/static/tests/account_widgets.test.js",
+        "addons/account/static/tests/tours/account_product_catalog_tests.js",
+        "addons/account/views/account_account_views.xml",
+        "addons/account/views/account_journal_dashboard_view.xml",
+        "addons/account/views/account_journal_views.xml",
+        "addons/account/views/account_menuitem.xml",
+        "addons/account/views/account_move_views.xml",
+        "addons/analytic/static/src/views/kanban/kanban_view.js",
+        "addons/base_automation/static/tests/kanban_header_patch.test.js",
+        "addons/crm/static/src/views/crm_kanban/crm_column_progress.js",
+        "addons/crm/static/src/views/crm_kanban/crm_column_progress.xml",
+        "addons/crm/static/src/views/crm_kanban/crm_kanban_arch_parser.js",
+        "addons/crm/static/src/views/crm_kanban/crm_kanban_model.js",
+        "addons/crm/static/src/views/crm_kanban/crm_kanban_renderer.js",
+        "addons/crm/static/src/views/crm_kanban/crm_kanban_view.js",
+        "addons/crm/static/src/views/forecast_kanban/forecast_kanban_column_quick_create.js",
+        "addons/crm/static/src/views/forecast_kanban/forecast_kanban_controller.js",
+        "addons/crm/static/src/views/forecast_kanban/forecast_kanban_model.js"
+      ],
+      "notes": []
+    },
+    {
+      "id": "anatomy:6d6eb5a340c7",
+      "name": "report.layout",
+      "markers": [
+        "report_print_restyling",
+        "report.layout",
+        "external_layout"
+      ],
+      "slots": [
+        "header",
+        "body",
+        "footer",
+        "brand"
+      ],
+      "states": [
+        "print",
+        "pdf"
+      ],
+      "evidence_paths": [
+        "addons/account/__manifest__.py",
+        "addons/account/data/account_reports_data.xml",
+        "addons/account/models/account_report.py",
+        "addons/account/models/ir_actions_report.py",
+        "addons/account/report/__init__.py",
+        "addons/account/report/account_hash_integrity_templates.py",
+        "addons/account/report/account_hash_integrity_templates.xml",
+        "addons/account/report/account_invoice_report.py",
+        "addons/account/report/account_invoice_report_view.xml",
+        "addons/account/static/src/css/report_invoice.css",
+        "addons/account/tests/test_account_invoice_report.py",
+        "addons/account/tests/test_account_report.py",
+        "addons/account/tests/test_ir_actions_report.py",
+        "addons/account/tests/test_tax_report.py",
+        "addons/account/views/account_report.xml",
+        "addons/account/views/report_invoice.xml",
+        "addons/account/views/report_payment_receipt_templates.xml",
+        "addons/account/views/report_statement.xml",
+        "addons/account/views/report_templates.xml",
+        "addons/account_edi/models/ir_actions_report.py",
+        "addons/account_edi_ubl_cii/models/ir_actions_report.py",
+        "addons/account_edi_ubl_cii/report/account_edi_ubl_cii_report_templates.xml",
+        "addons/account_test/report/__init__.py",
+        "addons/account_test/report/accounting_assert_test_reports.xml",
+        "addons/account_test/report/report_account_test.py",
+        "addons/account_test/report/report_account_test_templates.xml",
+        "addons/cloud_storage_migration/models/cloud_storage_migration_report.py",
+        "addons/cloud_storage_migration/views/cloud_storage_migration_report_views.xml",
+        "addons/crm/report/__init__.py",
+        "addons/crm/report/crm_activity_report.py",
+        "addons/crm/report/crm_activity_report_views.xml",
+        "addons/crm/report/crm_opportunity_report_views.xml",
+        "addons/crm_livechat/report/__init__.py",
+        "addons/crm_livechat/report/im_livechat_report_channel.py",
+        "addons/delivery/report/ir_actions_report_templates.xml",
+        "addons/event/__manifest__.py",
+        "addons/event/report/__init__.py",
+        "addons/event/report/event_event_reports.xml",
+        "addons/event/report/event_event_templates.xml",
+        "addons/event/report/event_registration_report.xml"
+      ],
+      "notes": []
+    }
+  ],
+  "coverage": {
+    "count": 8,
+    "surface_names": [
+      "shell.navbar",
+      "shell.control_panel",
+      "form.sheet",
+      "form.header",
+      "dialog.modal",
+      "list.view",
+      "kanban.card",
+      "report.layout"
+    ]
+  },
+  "path_to_anatomy": {
+    "addons/auth_totp/static/tests/totp_flow.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/cloud_storage/static/src/chatter/web_portal/chatter_patch.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/hr_expense/static/src/js/tours/hr_expense.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/html_editor/static/src/main/link/link_selection_plugin.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/http_routing/views/http_routing_template.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/im_livechat/static/tests/mobile_messaging_menu_patch.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/chatter/web/chatter.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/core/common/core.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/core/public_web/discuss.dark.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/core/public_web/messaging_menu.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/core/public_web/messaging_menu.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/core/web/messaging_menu_patch.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/discuss/call/common/call_menu.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/src/scss/composer.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/chatter/web/chatter.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/chatter/web/chatter_search.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/chatter/web/chatter_topbar.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/discuss/core/channel_member_list.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/discuss_app/discuss.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/emoji/emoji.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/messaging_menu/messaging_menu.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/mail/static/tests/tours/discuss_configuration_tour.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/navbar.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/navbar.scss": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/navbar.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/proxy_status/proxy_status.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/proxy_status/proxy_status.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/sale_details_button/sale_details_button.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/sale_details_button/sale_details_button.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/point_of_sale/static/src/app/components/navbar/sale_details_button/sales_detail_report.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/pos_hr/static/src/app/components/navbar/cashier_name/cashier_name.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/pos_hr/static/src/app/components/navbar/cashier_name/cashier_name.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/pos_hr/static/src/app/components/navbar/navbar.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/pos_hr/static/src/app/components/navbar/navbar.xml": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/pos_hr/static/tests/unit/components/navbar/cashier_name.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/pos_hr/static/tests/unit/components/navbar/navbar.test.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/pos_hr_restaurant/static/src/overrides/components/navbar/navbar.js": [
+      "anatomy:a1b8d656d33d"
+    ],
+    "addons/hr_attendance/static/src/components/manual_selection/manual_selection.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/html_editor/static/src/fields/x2many_field/x2many_media_viewer.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/html_editor/static/src/main/media/media_dialog/file_selector.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/project/static/src/project_sharing/search/control_panel/control_panel.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/web/static/src/core/tree_editor/tree_editor.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/web/static/src/search/breadcrumbs/breadcrumbs.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/web/static/src/search/control_panel/control_panel.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/web/static/src/views/fields/x2many/x2many_field.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/website/static/src/components/views/theme_preview.xml": [
+      "anatomy:a9882ad13890"
+    ],
+    "addons/account/views/account_account_tag_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_account_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf",
+      "anatomy:22d2dc7a0325",
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/views/account_cash_rounding_view.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_group_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_incoterms_view.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_journal_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf",
+      "anatomy:22d2dc7a0325",
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/views/account_lock_exception_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account/views/account_move_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf",
+      "anatomy:22d2dc7a0325",
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/views/account_payment_term_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_payment_view.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_reconcile_model_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_tax_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/partner_view.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/res_company_views.xml": [
+      "anatomy:d321080c6337"
+    ],
+    "addons/account/wizard/account_secure_entries_wizard.xml": [
+      "anatomy:d321080c6337"
+    ],
+    "addons/account/wizard/setup_wizards_view.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account_edi_proxy_client/views/account_edi_proxy_user_views.xml": [
+      "anatomy:d321080c6337"
+    ],
+    "addons/account_peppol/views/account_move_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account_peppol/wizard/peppol_registration_views.xml": [
+      "anatomy:d321080c6337"
+    ],
+    "addons/account_test/views/accounting_assert_test_views.xml": [
+      "anatomy:d321080c6337"
+    ],
+    "addons/analytic/views/analytic_account_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/analytic/views/analytic_distribution_model_views.xml": [
+      "anatomy:d321080c6337"
+    ],
+    "addons/analytic/views/analytic_line_views.xml": [
+      "anatomy:d321080c6337"
+    ],
+    "addons/analytic/views/analytic_plan_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/auth_ldap/views/ldap_installer_views.xml": [
+      "anatomy:d321080c6337",
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account/static/src/components/product_catalog/search/search_panel.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/api_doc/static/src/doc_client.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/auth_signup/views/res_users_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/calendar/views/calendar_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/crm/views/crm_lead_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/crm/views/crm_team_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/crm_iap_mine/views/crm_iap_lead_mining_request_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/crm_iap_mine/views/crm_lead_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/data_recycle/views/data_recycle_model_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/delivery/views/sale_order_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/digest/views/digest_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/event/views/event_event_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/event/views/event_registration_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/event_booth/views/event_booth_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/event_crm/views/event_lead_rule_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/fleet/views/fleet_vehicle_cost_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/fleet/views/fleet_vehicle_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/gamification/views/gamification_badge_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/gamification/views/gamification_challenge_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account/static/src/components/account_statusbar_secured/account_move_statusbar_secured.js": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account/views/account_analytic_account_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account_debit_note/views/account_move_view.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account_fleet/views/fleet_vehicle_log_services_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account_fleet/views/fleet_vehicle_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account_payment/views/account_move_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account_payment/views/account_payment_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account_payment/views/payment_transaction_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/base_address_extended/views/res_country_view.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/base_automation/views/base_automation_views.xml": [
+      "anatomy:a95c502e0adf"
+    ],
+    "addons/account/static/src/components/account_move_form/account_move_form.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account/static/src/components/currency_form/form_controller.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account/static/src/js/tours/account.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account/static/src/services/account_move_service.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account/static/src/views/account_move_list/account_move_list_controller.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account/static/tests/account_move_form.test.js": [
+      "anatomy:f76e518e137e",
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/base_document_layout_views.xml": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account_payment/static/tests/interactions/portal_invoice_page_payment.test.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account_payment/views/account_portal_templates.xml": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account_peppol/static/src/components/peppol_info/peppol_info.xml": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/analytic/static/src/components/analytic_distribution/analytic_distribution.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/analytic/static/src/components/analytic_distribution/analytic_distribution.scss": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/analytic/static/tests/analytic_distribution.test.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/analytic/static/tests/analytic_widget.test.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/api_doc/static/src/components/doc_modal_api_key.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/api_doc/static/src/components/doc_modal_api_key.xml": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/api_doc/static/src/components/doc_modal_search.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/api_doc/static/src/components/doc_modal_search.xml": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/api_doc/static/src/components/doc_model.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/api_doc/static/src/doc_client.css": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/api_doc/static/src/doc_client.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/auth_oauth/data/auth_oauth_data.xml": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/auth_passkey/static/tests/passkeys_delete.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/auth_passkey/static/tests/passkeys_registration.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/auth_passkey/static/tests/passkeys_verify.js": [
+      "anatomy:f76e518e137e"
+    ],
+    "addons/account/report/account_invoice_report_view.xml": [
+      "anatomy:22d2dc7a0325",
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/static/src/components/section_and_note_fields_backend/section_and_note_backend.scss": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/static/tests/account_widgets.test.js": [
+      "anatomy:22d2dc7a0325",
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/tests/char_with_placeholder_field.test.js": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/static/tests/section_and_note.test.js": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/static/tests/tours/tax_group_tests.js": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_bank_statement_views.xml": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/account_payment_method.xml": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/views/mail_message_views.xml": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/wizard/account_merge_wizard_views.xml": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account_edi/views/account_edi_document_views.xml": [
+      "anatomy:22d2dc7a0325"
+    ],
+    "addons/account/static/src/components/account_file_uploader/account_file_uploader.scss": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/components/onboarding/onboarding.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/components/product_catalog/kanban_controller.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/components/product_catalog/kanban_model.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/components/product_catalog/kanban_record.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/components/product_catalog/kanban_view.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/js/tours/tour_utils.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/scss/account_journal_dashboard.scss": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban.scss": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_record.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_record.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_renderer.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_renderer.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_dashboard_kanban/account_dashboard_kanban_view.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_move_kanban/account_move_kanban_controller.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_move_kanban/account_move_kanban_controller.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/account_move_kanban/account_move_kanban_view.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_controller.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_controller.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_renderer.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_renderer.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/src/views/file_upload_kanban/file_upload_kanban_view.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/static/tests/tours/account_product_catalog_tests.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/views/account_journal_dashboard_view.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/views/account_menuitem.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/analytic/static/src/views/kanban/kanban_view.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/base_automation/static/tests/kanban_header_patch.test.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/crm_kanban/crm_column_progress.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/crm_kanban/crm_column_progress.xml": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/crm_kanban/crm_kanban_arch_parser.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/crm_kanban/crm_kanban_model.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/crm_kanban/crm_kanban_renderer.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/crm_kanban/crm_kanban_view.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/forecast_kanban/forecast_kanban_column_quick_create.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/forecast_kanban/forecast_kanban_controller.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/crm/static/src/views/forecast_kanban/forecast_kanban_model.js": [
+      "anatomy:7bd6c6238732"
+    ],
+    "addons/account/__manifest__.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/data/account_reports_data.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/models/account_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/models/ir_actions_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/report/__init__.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/report/account_hash_integrity_templates.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/report/account_hash_integrity_templates.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/report/account_invoice_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/static/src/css/report_invoice.css": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/tests/test_account_invoice_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/tests/test_account_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/tests/test_ir_actions_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/tests/test_tax_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/views/account_report.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/views/report_invoice.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/views/report_payment_receipt_templates.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/views/report_statement.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account/views/report_templates.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account_edi/models/ir_actions_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account_edi_ubl_cii/models/ir_actions_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account_edi_ubl_cii/report/account_edi_ubl_cii_report_templates.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account_test/report/__init__.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account_test/report/accounting_assert_test_reports.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account_test/report/report_account_test.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/account_test/report/report_account_test_templates.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/cloud_storage_migration/models/cloud_storage_migration_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/cloud_storage_migration/views/cloud_storage_migration_report_views.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/crm/report/__init__.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/crm/report/crm_activity_report.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/crm/report/crm_activity_report_views.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/crm/report/crm_opportunity_report_views.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/crm_livechat/report/__init__.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/crm_livechat/report/im_livechat_report_channel.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/delivery/report/ir_actions_report_templates.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/event/__manifest__.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/event/report/__init__.py": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/event/report/event_event_reports.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/event/report/event_event_templates.xml": [
+      "anatomy:6d6eb5a340c7"
+    ],
+    "addons/event/report/event_registration_report.xml": [
+      "anatomy:6d6eb5a340c7"
+    ]
+  }
+}

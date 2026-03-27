@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odoo-ui-intelligence"
+version = "0.2.0"
+description = "Cross-layer Odoo 19 Community UI transformation intelligence package."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Codex"}
+]
+dependencies = ["tinycss2>=1.2.1"]
+
+[project.optional-dependencies]
+runtime = ["playwright>=1.49"]
+selector = ["cssselect2>=0.7.0"]
+
+[project.scripts]
+odoo-ui-intel = "odoo_ui_intelligence.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["odoo_ui_intelligence*"]

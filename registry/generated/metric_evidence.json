@@ -1,0 +1,5679 @@
+[
+  {
+    "id": "metric_evidence:dac8ba55d871",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      3
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:b6ba026b547f",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      12,
+      40
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:a24699284aa3",
+    "metric_id": "resolved_metric:0c0ecd4e8fdf",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      4,
+      39,
+      58
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:13c70712e4bc",
+    "metric_id": "resolved_metric:36a1de5a6a75",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      11,
+      56,
+      57
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:7e7eefac5581",
+    "metric_id": "resolved_metric:a78db60bc5af",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      15,
+      43
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:8709e6865ccc",
+    "metric_id": "resolved_metric:14ba2c0439f9",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      13,
+      14,
+      18,
+      22,
+      46,
+      47
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:53691b60dfaf",
+    "metric_id": "resolved_metric:3e0a4077bbd9",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      14,
+      18,
+      47
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:745960cf4679",
+    "metric_id": "resolved_metric:69ab9471caa5",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      16,
+      19
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:e8f84d2fdc1b",
+    "metric_id": "resolved_metric:c795de4491cf",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      7
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:ea9641376c70",
+    "metric_id": "resolved_metric:cf7bf0178d7a",
+    "path": "addons/web/static/src/webclient/navbar/navbar.variables.scss",
+    "line_hits": [
+      8
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:9699a696acd1",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      11,
+      224
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:16ab69d18394",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      12
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:31ea4b44eae6",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      14,
+      155,
+      159,
+      163
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:aa3a765819c4",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "addons/web/static/src/webclient/navbar/navbar.scss",
+    "line_hits": [
+      15,
+      200,
+      207,
+      238
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:65a3f443617d",
+    "metric_id": "resolved_metric:3e8d0940e9d9",
+    "path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      218,
+      219,
+      220
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:5d7e6b6c6389",
+    "metric_id": "resolved_metric:caf4b63511f8",
+    "path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      219
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:369b28e2a970",
+    "metric_id": "resolved_metric:5f636b54adbc",
+    "path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      220
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:9080c4679977",
+    "metric_id": "resolved_metric:c61933ceab82",
+    "path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      166
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:686d9a6f0a8d",
+    "metric_id": "resolved_metric:32cb1b163684",
+    "path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      167
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:ed10b145127f",
+    "metric_id": "resolved_metric:43e03c88e9d0",
+    "path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      169,
+      170
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:f5aed4698b89",
+    "metric_id": "resolved_metric:5d7a3e56dbcd",
+    "path": "addons/web/static/src/scss/primary_variables.scss",
+    "line_hits": [
+      171
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:30480a710920",
+    "metric_id": "resolved_metric:b7c8587a5d27",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      265
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:f6690eedc607",
+    "metric_id": "resolved_metric:cc5a4940d785",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      243
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:5ad7edb8bb5e",
+    "metric_id": "resolved_metric:b478a8d64f2d",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      161,
+      164,
+      167
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:bbb8dec21a0a",
+    "metric_id": "resolved_metric:3de0e8424399",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      162,
+      165,
+      168
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:fbe53d4b7ef7",
+    "metric_id": "resolved_metric:048d93b64a71",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      164
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:7bab22ac7d6b",
+    "metric_id": "resolved_metric:0ff7d14acf65",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      165
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:f868a4383b79",
+    "metric_id": "resolved_metric:852dea411bb6",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      167
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:19c5bf58bf23",
+    "metric_id": "resolved_metric:4a7355acb8ba",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      168
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:d160306f4297",
+    "metric_id": "resolved_metric:f138caca8e2c",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      174
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:c220aec9acde",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "addons/web/static/src/scss/bootstrap_overridden.scss",
+    "line_hits": [
+      176
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:508c45dad246",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "path": "addons/web/static/src/views/form/form_controller.scss",
+    "line_hits": [
+      1030
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:1bc51fae87d5",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "path": "addons/web/static/src/views/form/form_controller.scss",
+    "line_hits": [
+      264
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:5c04143e8c11",
+    "metric_id": "resolved_metric:bc5ebac0a340",
+    "path": "addons/web/static/src/views/kanban/kanban_record.scss",
+    "line_hits": [
+      142
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:62d515ca85d5",
+    "metric_id": "resolved_metric:400685e94d78",
+    "path": "addons/web/static/src/views/kanban/kanban_record.scss",
+    "line_hits": [
+      159
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:5ac493cdb571",
+    "metric_id": "resolved_metric:e74e31d3e840",
+    "path": "addons/point_of_sale/static/src/app/components/product_card/product_card.scss",
+    "line_hits": [
+      23,
+      24
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:e348d29b9ab2",
+    "metric_id": "resolved_metric:a008e6bf1b95",
+    "path": "addons/point_of_sale/static/src/app/components/product_card/product_card.scss",
+    "line_hits": [
+      24
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:781958d200f6",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "addons/web/static/src/search/control_panel/control_panel.scss",
+    "line_hits": [
+      2
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:cbec94b79f1b",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "addons/web/static/src/search/control_panel/control_panel.scss",
+    "line_hits": [
+      3,
+      139,
+      186,
+      192
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:454bc5a1b346",
+    "metric_id": "resolved_metric:c899c0c8c7f5",
+    "path": "addons/web/static/src/search/search_panel/search_view.scss",
+    "line_hits": [
+      2,
+      4,
+      55,
+      70
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:0bce129b3caf",
+    "metric_id": "resolved_metric:7ebbbc2cd744",
+    "path": "addons/web/static/src/search/search_panel/search_view.scss",
+    "line_hits": [
+      5,
+      8,
+      12,
+      13
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:4829c84c5f92",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "addons/web/static/src/core/dropdown/dropdown.scss",
+    "line_hits": [
+      71
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:9d3a08773eb0",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "path": "addons/web/static/src/core/dropdown/dropdown.scss",
+    "line_hits": [
+      72,
+      94
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:c41a3890493d",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "path": "addons/web/static/src/core/dropdown/dropdown.scss",
+    "line_hits": [
+      73,
+      95
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:50c1df248953",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "addons/web/static/src/webclient/webclient.scss",
+    "line_hits": [
+      46,
+      262,
+      264
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:274b56786d9d",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "addons/web/static/src/views/fields/fields.scss",
+    "line_hits": [
+      51,
+      52,
+      111
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:7b6f774d1533",
+    "metric_id": "resolved_metric:f2c517ceba5f",
+    "path": "addons/web/static/src/views/fields/fields.scss",
+    "line_hits": [
+      53,
+      63,
+      107,
+      111
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:2a056267de34",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "addons/web/static/src/views/fields/fields.scss",
+    "line_hits": [
+      54,
+      74,
+      242,
+      249
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:8efa7a1cdd3a",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      1,
+      16
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:f225a4f9a6fb",
+    "metric_id": "resolved_metric:f4f2d357eef1",
+    "path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      4,
+      25,
+      28,
+      32
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:af110bf41aee",
+    "metric_id": "resolved_metric:63132288161b",
+    "path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      2
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:a8632cac1635",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      12,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:5fedc34ba527",
+    "metric_id": "resolved_metric:79cc16ee6cd4",
+    "path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      33
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:54d98fb5ab9c",
+    "metric_id": "resolved_metric:29312db88f58",
+    "path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      36,
+      38
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:7a949b98ee8b",
+    "metric_id": "resolved_metric:ff5e60b47450",
+    "path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+    "line_hits": [
+      37,
+      39
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:a95d1937c2b8",
+    "metric_id": "resolved_metric:98009bf3585a",
+    "path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      4,
+      5,
+      21,
+      22
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:d02b5fe3cd2c",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      17,
+      249
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:61b8ac572ddf",
+    "metric_id": "resolved_metric:39a4d3fe33b9",
+    "path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      223,
+      255
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:6a00a719db73",
+    "metric_id": "resolved_metric:dd0db6860f74",
+    "path": "addons/web/static/src/webclient/actions/reports/report.scss",
+    "line_hits": [
+      177,
+      181,
+      185,
+      189
+    ],
+    "evidence_type": "source"
+  },
+  {
+    "id": "metric_evidence:06d9d2c4ace3",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:7911744d6584",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ee95bc633b04",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b792d0cd480e",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:51e84689683f",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ae78027f70b6",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:8c14a6db8b7b",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:dc15da0f99b4",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:53a17c1cd1cd",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:c952c792b169",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:3082c24a7703",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b558e669b23f",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:8a025a3631fc",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:d4450b89d83c",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:34c39f8733f3",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:31a68ff39ae7",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:51e33e7ee68e",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:2cd9fa7f3f34",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:565e60e82c1f",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ef7ccb31b573",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a6e84ae900e4",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:2458f1469534",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:07a878337aa7",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:d8f27e2c8f7a",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:6ed026413e75",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:034a152b3352",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:6b6dc147aa74",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:034437f5be16",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:51d5ef19879d",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ed2ea05d94bb",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:5db186b63887",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:66d43f631729",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:15749a376c68",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:242a946e8e9c",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:84119f604e2b",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:252c18fef058",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:58950f059d83",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:da21156ea23a",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:c42970256daa",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:f8df95d8833a",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:aa9f99d826b4",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:02c97319f9e2",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:1e31cdabd05c",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:3bb4c7378e11",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:30b99cf6d67e",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:68860f39c887",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:e6afab7b36f4",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:bc5dcba8781c",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:8f4e45bc3b90",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:965b9b439f11",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:6ae4d1c2e07b",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:67de58a4d5e7",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:c9ea8f4caf53",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:c6e1cf40cd9b",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:e6da375dcff6",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ba65f76d73e0",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:5f70a16db330",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a133f8326afc",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:63ed72cc730b",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:99a86788fa37",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b495405845cd",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:f42a0112cb4d",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:d5a200084e80",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:79e536f15d32",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b4d0c3fda375",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:5bc6de0e2447",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:102a5f0d85b1",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:51fd447f3760",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:717cae349ebe",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:9338a261f5a5",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4aea4b0f9f81",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:1e3711f2533f",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b9493382373b",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:3973e1afd8d3",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:cc78071abf65",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4aae5878f341",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:8cd467fb4839",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:006793b05607",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:2381042d9b28",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:552d28d225e6",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:53d5b28b39cc",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4037beb31a74",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:8338d398135a",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:55c194c644ff",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:93f005ba4cd9",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:f2fbdca29fee",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:01a9060ac8fa",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a839189df9e5",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:c0e80d92087d",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:173653099894",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:55253e7c115e",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:49d5ccd07959",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b8856f30ced3",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:6a26d9976859",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:3cc7088cd45c",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:21c459b666b1",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:dc14f1ae4c42",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4db9551ba139",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:670e1a6600b0",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ed050b13f9c1",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b6e8c76ba251",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b2afdab315dd",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:201298050238",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b89e0f10524d",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:31380f3a257d",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:f57a4513f3b4",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4c132cf33d13",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a114fdb85c4c",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:430895a26d0a",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:36a6a1725ce6",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:f79886796584",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:833d20e5f99d",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:9f88e01d2d20",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4950c97fb89f",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:48ebe87629b4",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:28cbffb8c93c",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:d06b9e32a181",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:dd212d7b63ee",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:037d62325e6d",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:1ee553e54683",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:e119f2daf5e2",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:28d10b747870",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:19cc6fa3a033",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:69da94ae8b5a",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4ce8fe436915",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:01ea2ec57521",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:3e0099e52172",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:092ae72bf9c0",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a574f7dfab23",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:7392b9d9f160",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:420d0bc9d415",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:d14b86bd1d88",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:36151bc305b2",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:65ad850a3d7f",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:7069d387024c",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:5d19e6954b66",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:08cc1f31b166",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:149513b3e80f",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:8be4f84893a6",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a5aa5603f02b",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:341d6cf14d42",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:63e5432b83ad",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:2e49fd86b542",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ae7873d53435",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:77b48cdd58cd",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b68a4a975276",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:f58c52654ee8",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:e2365684973e",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:edc9959f0b32",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:2a066c8c2a58",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:41b4b0f1450d",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:f610e66190b3",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:c13b7c0f3832",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ee14de41d5bf",
+    "metric_id": "resolved_metric:aa96c05ce4b5",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "1px",
+    "style_property": "border-bottom-width",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:f9652b5756bc",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "custom_320x568",
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a8163311d91c",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:0fa194e14486",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:9d313b8490bf",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:1a6cbb126047",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:f3046158b122",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b66256343008",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:14cbdc14ce56",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:0f81251e0631",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:3e547095b71c",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:c290e7fe8ae6",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:afa14f409287",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:1f2d3bdc3040",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:db1313cdb924",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:64d6277e11d1",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:99eff70f8833",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:22ee56ebe017",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:b75e47b386d7",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:e224d6503e53",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:e9950cd2b20d",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:23f76c30de8f",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ea2402300f0d",
+    "metric_id": "resolved_metric:81e25e2c60a3",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_control_panel",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:e2657338b798",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "custom_2560x1440",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:7988cd5990ca",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:4169e6e3e87b",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:ca273f6dfaea",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:99b51844d447",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:2a2b803bcbd9",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:c0d1a2e5d756",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_responsive_cli_proof/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8175/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:dcd78e9de61b",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_cli_proof/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8173/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a44550d93d31",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:66d2c3c70707",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:fba5140546b2",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:3a0e11d76182",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:a0f4417bfa70",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports_v2/desktop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:544179aec66a",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports_v2/laptop/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:bcc47de6a9c9",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports_v2/phone_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:67ad381e1530",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_landscape/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:410fab02d5e7",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_custom_viewports_v2/tablet_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8177/odoo/apps"
+  },
+  {
+    "id": "metric_evidence:505efa0c6996",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_odoo_uiintel_20260325_112311/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "single",
+    "viewport": {},
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": null
+  },
+  {
+    "id": "metric_evidence:986a0f3dee29",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:1f2a00e53d00",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:81313e3d9592",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:922630f11354",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:eeabba0e4ad4",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:18fa5a0aa838",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:1f2c698d7c1a",
+    "metric_id": "resolved_metric:c44ad851bb04",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "46px",
+    "style_property": "height",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:2985e6adafaf",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:8e75aefee64d",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:4b54a66bd3b9",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:db9a3b1844b6",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:8b29ec94e8f4",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:01ac010ff66c",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:909b4ed4602f",
+    "metric_id": "resolved_metric:d33fdd7b9e5c",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:a0728220e3b8",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:474f38b7319e",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:cb5e41bda5a0",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:1e5a65bf2197",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:52554e341baf",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:a62f7e4d0484",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:dfcd04703b8f",
+    "metric_id": "resolved_metric:0ff2d4839d18",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "style_property": "padding-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:813f4250d238",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:af7897af6af1",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:cc05f6ef209a",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:4a49d6f30844",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:4fd36fe65a08",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:b93bf09a56a0",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:3f19cedf76a6",
+    "metric_id": "resolved_metric:453670b7b994",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "style_property": "padding-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:9f2b8f749ac7",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:ae6979dee6c9",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:16324eb24ac3",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:c9e5709ab24b",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:bec565a5d16e",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:3a2c8faaf9b8",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:362808fc642a",
+    "metric_id": "resolved_metric:15a251e9c3e2",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(113, 99, 158)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:2eebc0d18a12",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:2e164c8d2a5c",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:1089d5105c74",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:ae21a2a1aae4",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:e6313a1f9276",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:2614f542b0ac",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:b4bc4e0d9244",
+    "metric_id": "resolved_metric:07e5fb4bb7aa",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_main_navbar",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:3ae94d6bb519",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:3a8c737832f9",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:7b9c6816358e",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:1d551a980a0b",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:f77cdf8509fe",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:426907b3d8d8",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:5ae9465a9322",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px 4px 4px 0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:d141ad15032f",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:0c123123fe75",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:3c1f26ff0230",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:75981496f5ae",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:e5bf8f9e9210",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:a3619e334cb9",
+    "metric_id": "resolved_metric:5710609b948b",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "14px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:623f9591a923",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "4px",
+    "style_property": "margin-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:657213e901a3",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "margin-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:73e8eb89c961",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "style_property": "margin-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:810574c98dda",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "style_property": "margin-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:a7029ba751ff",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "margin-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:754c7b5301fb",
+    "metric_id": "resolved_metric:9d63e1fed56d",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "4px",
+    "style_property": "margin-top",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:85910dc5a22f",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "4px",
+    "style_property": "margin-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:e087fd01c63f",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "margin-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:7dcbbda78db0",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "style_property": "margin-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:28bb5c17c30c",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "4px",
+    "style_property": "margin-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:9270440b4589",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "margin-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:48683b1f3416",
+    "metric_id": "resolved_metric:bbdeebfaf43a",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o-dropdown--menu",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "4px",
+    "style_property": "margin-bottom",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:b9ad8da6e46f",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:cd7f4f0df413",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:9a46f5bb05e6",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:8b1366aeabef",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:14336251ec7e",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:374c18768add",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:8b447f6668f7",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:4aae0f351df1",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:b2f962695d37",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:525f86ed869f",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:69d441ca8d96",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:bf60c7a46001",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:49d233566f63",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:7b6851c852af",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:9fd2c4870ff2",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:f0f6e2d5b7c2",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "phone_landscape",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:ac0334d37395",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:f1a54a6f56d4",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "tablet_landscape",
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:7f276c48c7c6",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "laptop",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:d5603246fa19",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:304f1f56a8ee",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_surface_matrix/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": "input.form-control",
+    "profile": "wide",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "observed_value": "rgb(255, 255, 255)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/discuss"
+  },
+  {
+    "id": "metric_evidence:79f3aeebe60f",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8069/odoo/users"
+  },
+  {
+    "id": "metric_evidence:94a5139e29a5",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8069/odoo/users"
+  },
+  {
+    "id": "metric_evidence:a6750c782764",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_input",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8069/odoo/users"
+  },
+  {
+    "id": "metric_evidence:8cf08a27e030",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_users_list_probe/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_input",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8069/odoo/users"
+  },
+  {
+    "id": "metric_evidence:46a2ccf89c7b",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "path": "artifacts/runtime/live_report_probe/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "Lato",
+    "style_property": "font-family",
+    "final_url": "http://127.0.0.1:8069/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:608ec9dd4b18",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "path": "artifacts/runtime/live_report_probe/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".page",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8069/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:1dacfeaca553",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "path": "artifacts/runtime/live_report_probe/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "24px",
+    "style_property": "line-height",
+    "final_url": "http://127.0.0.1:8069/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:a76e1ab92154",
+    "metric_id": "resolved_metric:b7c8587a5d27",
+    "path": "artifacts/runtime/live_dialog_probe_v2/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_dialog",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:46abc4d29d89",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts?view_type=kanban"
+  },
+  {
+    "id": "metric_evidence:a6a8b9ac78a1",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "path": "artifacts/runtime/live_form_sheet_probe_v2/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:d17c48f16ca7",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "path": "artifacts/runtime/live_form_sheet_probe_v2/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "single",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:d2f0411925d3",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_cards_responsive_v2/phone_portrait/runtime-proof.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "single",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts?view_type=kanban"
+  },
+  {
+    "id": "metric_evidence:dc32d5721248",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:06dbd188d8a9",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:f5bf72168d5a",
+    "metric_id": "resolved_metric:733edcc21da2",
+    "path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:eae4f9a62c4c",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "0px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:59ee5025bd18",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:9de6ebe4130a",
+    "metric_id": "resolved_metric:fd7da0addd1e",
+    "path": "artifacts/runtime/live_form_sheet_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/contacts/3"
+  },
+  {
+    "id": "metric_evidence:40413ec28278",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/users?view_type=kanban"
+  },
+  {
+    "id": "metric_evidence:92cba45f1839",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:e5f250579662",
+    "metric_id": "resolved_metric:538f58a2b2c9",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "4px",
+    "style_property": "border-radius",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:3af3962be2ed",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8173/odoo/users?view_type=kanban"
+  },
+  {
+    "id": "metric_evidence:b079a0348673",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:5594f02fb34e",
+    "metric_id": "resolved_metric:3beeb3fe9658",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".btn",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "none",
+    "style_property": "box-shadow",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:f7d6fc256f90",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_input",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:b34baea1d0e5",
+    "metric_id": "resolved_metric:5555333c36fe",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_input",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "0px",
+    "style_property": "border-bottom-width",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:61ee8d1031ae",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_input",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:5eb87bd16803",
+    "metric_id": "resolved_metric:3216abae2c13",
+    "path": "artifacts/runtime/live_users_list_responsive_v3/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_input",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "rgba(0, 0, 0, 0)",
+    "style_property": "background-color",
+    "final_url": "http://127.0.0.1:8173/odoo/users"
+  },
+  {
+    "id": "metric_evidence:80f320331c23",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "Lato",
+    "style_property": "font-family",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:ee825299e3e5",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "Lato",
+    "style_property": "font-family",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:da86ef568d52",
+    "metric_id": "resolved_metric:78101f32bdca",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "Lato",
+    "style_property": "font-family",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:cd9232a3ab2a",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".page",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "16px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:2c73dfed9513",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".page",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:675bbd14e451",
+    "metric_id": "resolved_metric:f931df17a8d4",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".page",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "16px",
+    "style_property": "font-size",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:181d1e78dff3",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "phone_portrait",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observed_value": "24px",
+    "style_property": "line-height",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:280eae168b5c",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "tablet_portrait",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "observed_value": "24px",
+    "style_property": "line-height",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  },
+  {
+    "id": "metric_evidence:5b227ed55a85",
+    "metric_id": "resolved_metric:cabb204dc74d",
+    "path": "artifacts/runtime/live_report_responsive_v2/responsive-matrix.json",
+    "line_hits": [],
+    "evidence_type": "runtime",
+    "selector": ".o_body_html",
+    "profile": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    },
+    "observed_value": "24px",
+    "style_property": "line-height",
+    "final_url": "http://127.0.0.1:8173/report/html/web.preview_externalreport/1"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "query_index": {
+    "path": "artifacts/query-index.sqlite",
+    "row_count": 1085
+  },
+  "python_features": {
+    "sqlite_fts5": true,
+    "tinycss2": true,
+    "playwright": false,
+    "cssselect2": false
+  }
+}

@@ -1,0 +1,13 @@
+.o_form_view .o_form_sheet_bg > .o_form_sheet {
+    border-radius: var(--formView-sheet-border-radius, 0);
+}
+
+@media (min-width: 768px) {
+    .o_form_view .o_form_sheet_bg > .o_form_sheet {
+        --formView-sheet-border-radius-md: #{$border-radius};
+    }
+}
+
+.o_form_nosheet {
+    --formView-sheet-border-radius: 0;
+}

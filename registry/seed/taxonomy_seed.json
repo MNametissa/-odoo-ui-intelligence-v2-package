@@ -1,0 +1,26 @@
+{
+  "change_surfaces": [
+    "global_recolor",
+    "theme_switcher",
+    "shell_navigation_sidebar",
+    "spacing_normalization",
+    "border_radius_cleanup",
+    "hover_focus_state_cleanup",
+    "cross_app_harmonization",
+    "report_print_restyling"
+  ],
+  "core_layers": [
+    "manifest",
+    "view_xml",
+    "template_xml",
+    "javascript",
+    "style",
+    "controller_py"
+  ],
+  "query_examples": [
+    "what is the desktop navbar height",
+    "what are the active card radii",
+    "where are the hardcoded Odoo colors",
+    "what breaks if I replace the navbar with a sidebar"
+  ]
+}

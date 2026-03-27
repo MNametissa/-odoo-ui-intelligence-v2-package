@@ -1,0 +1,8 @@
+<templates xml:space="preserve">
+  <t t-name="sample_ui.NavShell" owl="1">
+    <div class="o_main_navbar o_sample_navbar">
+      <button class="o-menu-toggle">Toggle</button>
+      <div class="o_control_panel">Panel</div>
+    </div>
+  </t>
+</templates>

@@ -1,0 +1,12 @@
+<odoo>
+  <record id="view_sample_form_inherit" model="ir.ui.view">
+    <field name="name">sample.ui.form.inherit</field>
+    <field name="model">sample.ui</field>
+    <field name="inherit_id" ref="sample_ui.view_sample_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//sheet" position="inside">
+        <div class="o_warning alert">Injected warning</div>
+      </xpath>
+    </field>
+  </record>
+</odoo>

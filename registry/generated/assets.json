@@ -1,0 +1,6186 @@
+[
+  {
+    "id": "asset:330af440547f",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/account/__manifest__.py"
+  },
+  {
+    "id": "asset:cc4dce2cc448",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "bundle": "web.assets_backend",
+    "item_count": 16,
+    "path": "addons/account/__manifest__.py"
+  },
+  {
+    "id": "asset:2d9878b93d8c",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/account/__manifest__.py"
+  },
+  {
+    "id": "asset:ab2b6550cea2",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/account/__manifest__.py"
+  },
+  {
+    "id": "asset:305d79f3582a",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/account/__manifest__.py"
+  },
+  {
+    "id": "asset:a6b36415ce07",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/account/__manifest__.py"
+  },
+  {
+    "id": "asset:e31fc448c600",
+    "module": "account",
+    "module_id": "module:a4508b34334d",
+    "bundle": "web.report_assets_pdf",
+    "item_count": 1,
+    "path": "addons/account/__manifest__.py"
+  },
+  {
+    "id": "asset:6cf885bd8b8a",
+    "module": "account_edi_ubl_cii",
+    "module_id": "module:5226a847fe81",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/account_edi_ubl_cii/__manifest__.py"
+  },
+  {
+    "id": "asset:bcf2cc037d48",
+    "module": "account_payment",
+    "module_id": "module:61af46489462",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/account_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:978af16ba348",
+    "module": "account_payment",
+    "module_id": "module:61af46489462",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/account_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:88e36f6f162b",
+    "module": "account_peppol",
+    "module_id": "module:80a3064d3a5b",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/account_peppol/__manifest__.py"
+  },
+  {
+    "id": "asset:d1f903624100",
+    "module": "account_peppol",
+    "module_id": "module:80a3064d3a5b",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/account_peppol/__manifest__.py"
+  },
+  {
+    "id": "asset:40e51af83ee3",
+    "module": "account_tax_python",
+    "module_id": "module:49606637d73f",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/account_tax_python/__manifest__.py"
+  },
+  {
+    "id": "asset:95660284b7e6",
+    "module": "account_tax_python",
+    "module_id": "module:49606637d73f",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/account_tax_python/__manifest__.py"
+  },
+  {
+    "id": "asset:c382b59d6de5",
+    "module": "analytic",
+    "module_id": "module:6144f9fbacaa",
+    "bundle": "web.assets_backend",
+    "item_count": 5,
+    "path": "addons/analytic/__manifest__.py"
+  },
+  {
+    "id": "asset:f414d9211b29",
+    "module": "analytic",
+    "module_id": "module:6144f9fbacaa",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 2,
+    "path": "addons/analytic/__manifest__.py"
+  },
+  {
+    "id": "asset:00f33139fa81",
+    "module": "analytic",
+    "module_id": "module:6144f9fbacaa",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/analytic/__manifest__.py"
+  },
+  {
+    "id": "asset:e841b0905b74",
+    "module": "api_doc",
+    "module_id": "module:1c886dec7cd4",
+    "bundle": "api_doc.assets",
+    "item_count": 25,
+    "path": "addons/api_doc/__manifest__.py"
+  },
+  {
+    "id": "asset:954626c83bd2",
+    "module": "api_doc",
+    "module_id": "module:1c886dec7cd4",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/api_doc/__manifest__.py"
+  },
+  {
+    "id": "asset:0283292ebb2a",
+    "module": "auth_oauth",
+    "module_id": "module:fd1ac86b500f",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/auth_oauth/__manifest__.py"
+  },
+  {
+    "id": "asset:c2d0a15d64ba",
+    "module": "auth_passkey",
+    "module_id": "module:d778f9f643a4",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/auth_passkey/__manifest__.py"
+  },
+  {
+    "id": "asset:52ceb395ca3e",
+    "module": "auth_passkey",
+    "module_id": "module:d778f9f643a4",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/auth_passkey/__manifest__.py"
+  },
+  {
+    "id": "asset:795ce9f98c0d",
+    "module": "auth_passkey",
+    "module_id": "module:d778f9f643a4",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/auth_passkey/__manifest__.py"
+  },
+  {
+    "id": "asset:fc887497f5fb",
+    "module": "auth_passkey_portal",
+    "module_id": "module:1af9c04f724e",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/auth_passkey_portal/__manifest__.py"
+  },
+  {
+    "id": "asset:0e3f3ce29346",
+    "module": "auth_passkey_portal",
+    "module_id": "module:1af9c04f724e",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/auth_passkey_portal/__manifest__.py"
+  },
+  {
+    "id": "asset:a4cb49c5c36b",
+    "module": "auth_password_policy",
+    "module_id": "module:84a2ef643b10",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/auth_password_policy/__manifest__.py"
+  },
+  {
+    "id": "asset:f6ebd98cfb84",
+    "module": "auth_password_policy",
+    "module_id": "module:84a2ef643b10",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/auth_password_policy/__manifest__.py"
+  },
+  {
+    "id": "asset:3d75673cdf23",
+    "module": "auth_password_policy_signup",
+    "module_id": "module:83c41bba2c22",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/auth_password_policy_signup/__manifest__.py"
+  },
+  {
+    "id": "asset:48c48e6cdbfb",
+    "module": "auth_signup",
+    "module_id": "module:3e56b9e7dc83",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/auth_signup/__manifest__.py"
+  },
+  {
+    "id": "asset:0c6023b8ca3d",
+    "module": "auth_timeout",
+    "module_id": "module:8235453a79ba",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/auth_timeout/__manifest__.py"
+  },
+  {
+    "id": "asset:222a18683394",
+    "module": "auth_timeout",
+    "module_id": "module:8235453a79ba",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/auth_timeout/__manifest__.py"
+  },
+  {
+    "id": "asset:b39cc70882ce",
+    "module": "auth_timeout",
+    "module_id": "module:8235453a79ba",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/auth_timeout/__manifest__.py"
+  },
+  {
+    "id": "asset:4a0986b407bf",
+    "module": "auth_totp",
+    "module_id": "module:38b98b5ab0e0",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/auth_totp/__manifest__.py"
+  },
+  {
+    "id": "asset:ddbe8dd02f8f",
+    "module": "auth_totp",
+    "module_id": "module:38b98b5ab0e0",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/auth_totp/__manifest__.py"
+  },
+  {
+    "id": "asset:fc7a6ca42605",
+    "module": "auth_totp_mail",
+    "module_id": "module:7a50cfd407f6",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/auth_totp_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:0d557a6a9123",
+    "module": "auth_totp_portal",
+    "module_id": "module:706bd4402126",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/auth_totp_portal/__manifest__.py"
+  },
+  {
+    "id": "asset:a926673ee8e3",
+    "module": "auth_totp_portal",
+    "module_id": "module:706bd4402126",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/auth_totp_portal/__manifest__.py"
+  },
+  {
+    "id": "asset:628154d46d6e",
+    "module": "barcodes",
+    "module_id": "module:3bb269c5ef8a",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/barcodes/__manifest__.py"
+  },
+  {
+    "id": "asset:3154f4322782",
+    "module": "barcodes",
+    "module_id": "module:3bb269c5ef8a",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/barcodes/__manifest__.py"
+  },
+  {
+    "id": "asset:fb1bd149fe97",
+    "module": "barcodes",
+    "module_id": "module:3bb269c5ef8a",
+    "bundle": "web.tests_assets",
+    "item_count": 1,
+    "path": "addons/barcodes/__manifest__.py"
+  },
+  {
+    "id": "asset:320bb88f434c",
+    "module": "barcodes_gs1_nomenclature",
+    "module_id": "module:f59f142e95ef",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/barcodes_gs1_nomenclature/__manifest__.py"
+  },
+  {
+    "id": "asset:d1d6328198d1",
+    "module": "barcodes_gs1_nomenclature",
+    "module_id": "module:f59f142e95ef",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/barcodes_gs1_nomenclature/__manifest__.py"
+  },
+  {
+    "id": "asset:1c6f873a3381",
+    "module": "base_automation",
+    "module_id": "module:cad67d81fbb6",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/base_automation/__manifest__.py"
+  },
+  {
+    "id": "asset:b69c0403abd8",
+    "module": "base_automation",
+    "module_id": "module:cad67d81fbb6",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/base_automation/__manifest__.py"
+  },
+  {
+    "id": "asset:56b0d1dc7df2",
+    "module": "base_iban",
+    "module_id": "module:8007c17f080c",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/base_iban/__manifest__.py"
+  },
+  {
+    "id": "asset:bed91b1aaa2b",
+    "module": "base_iban",
+    "module_id": "module:8007c17f080c",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/base_iban/__manifest__.py"
+  },
+  {
+    "id": "asset:ca3683d00a6e",
+    "module": "base_import",
+    "module_id": "module:4ca68682e94f",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/base_import/__manifest__.py"
+  },
+  {
+    "id": "asset:d34a66a490cf",
+    "module": "base_import",
+    "module_id": "module:4ca68682e94f",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/base_import/__manifest__.py"
+  },
+  {
+    "id": "asset:d16e1402cd37",
+    "module": "base_import_module",
+    "module_id": "module:65da6d6a2ef8",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/base_import_module/__manifest__.py"
+  },
+  {
+    "id": "asset:1d54af68b9cd",
+    "module": "base_setup",
+    "module_id": "module:59a75b87ef09",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/base_setup/__manifest__.py"
+  },
+  {
+    "id": "asset:0598b3ecbbc6",
+    "module": "board",
+    "module_id": "module:7d1fc8d462c7",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/board/__manifest__.py"
+  },
+  {
+    "id": "asset:567ff229c303",
+    "module": "board",
+    "module_id": "module:7d1fc8d462c7",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/board/__manifest__.py"
+  },
+  {
+    "id": "asset:3d3e11fc8e61",
+    "module": "bus",
+    "module_id": "module:8927d236cf04",
+    "bundle": "bus.websocket_worker_assets",
+    "item_count": 2,
+    "path": "addons/bus/__manifest__.py"
+  },
+  {
+    "id": "asset:2c246c131b83",
+    "module": "bus",
+    "module_id": "module:8927d236cf04",
+    "bundle": "web.assets_backend",
+    "item_count": 5,
+    "path": "addons/bus/__manifest__.py"
+  },
+  {
+    "id": "asset:bd2853895286",
+    "module": "bus",
+    "module_id": "module:8927d236cf04",
+    "bundle": "web.assets_frontend",
+    "item_count": 6,
+    "path": "addons/bus/__manifest__.py"
+  },
+  {
+    "id": "asset:57d6df0f8bac",
+    "module": "bus",
+    "module_id": "module:8927d236cf04",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/bus/__manifest__.py"
+  },
+  {
+    "id": "asset:5e3751837e59",
+    "module": "calendar",
+    "module_id": "module:a44eded8e276",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:4d0dbe016bcb",
+    "module": "calendar",
+    "module_id": "module:a44eded8e276",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:6b2ce317dc11",
+    "module": "calendar",
+    "module_id": "module:a44eded8e276",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:4bec8ebc2ad7",
+    "module": "calendar",
+    "module_id": "module:a44eded8e276",
+    "bundle": "web.qunit_suite_tests",
+    "item_count": 1,
+    "path": "addons/calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:01a780919401",
+    "module": "cloud_storage",
+    "module_id": "module:ebd9317e7565",
+    "bundle": "mail.assets_public",
+    "item_count": 1,
+    "path": "addons/cloud_storage/__manifest__.py"
+  },
+  {
+    "id": "asset:66c485033aed",
+    "module": "cloud_storage",
+    "module_id": "module:ebd9317e7565",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/cloud_storage/__manifest__.py"
+  },
+  {
+    "id": "asset:b3353b76dcf2",
+    "module": "cloud_storage_google",
+    "module_id": "module:367d6c06f0f6",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/cloud_storage_google/__manifest__.py"
+  },
+  {
+    "id": "asset:562095748c53",
+    "module": "contacts",
+    "module_id": "module:9e3ba1ad59ef",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/contacts/__manifest__.py"
+  },
+  {
+    "id": "asset:7999a7ab5224",
+    "module": "crm",
+    "module_id": "module:de17cf46a389",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/crm/__manifest__.py"
+  },
+  {
+    "id": "asset:7192ac6c8d64",
+    "module": "crm",
+    "module_id": "module:de17cf46a389",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 2,
+    "path": "addons/crm/__manifest__.py"
+  },
+  {
+    "id": "asset:f8e72a70b74d",
+    "module": "crm",
+    "module_id": "module:de17cf46a389",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/crm/__manifest__.py"
+  },
+  {
+    "id": "asset:aec0bef51d73",
+    "module": "crm",
+    "module_id": "module:de17cf46a389",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 4,
+    "path": "addons/crm/__manifest__.py"
+  },
+  {
+    "id": "asset:f0bb005e7f52",
+    "module": "crm_iap_mine",
+    "module_id": "module:7d8f6807c376",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/crm_iap_mine/__manifest__.py"
+  },
+  {
+    "id": "asset:f71957c40489",
+    "module": "crm_livechat",
+    "module_id": "module:059e2a7c42f6",
+    "bundle": "im_livechat.assets_livechat_support_tours",
+    "item_count": 1,
+    "path": "addons/crm_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:d44de3c79e7e",
+    "module": "crm_livechat",
+    "module_id": "module:059e2a7c42f6",
+    "bundle": "im_livechat.embed_assets_unit_tests_setup",
+    "item_count": 1,
+    "path": "addons/crm_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:d4279d7ab6ef",
+    "module": "crm_livechat",
+    "module_id": "module:059e2a7c42f6",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/crm_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:4bbc27835bab",
+    "module": "crm_livechat",
+    "module_id": "module:059e2a7c42f6",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/crm_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:f2afcbd0962c",
+    "module": "data_recycle",
+    "module_id": "module:c189cb02c2bb",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/data_recycle/__manifest__.py"
+  },
+  {
+    "id": "asset:d60ad0f41634",
+    "module": "delivery",
+    "module_id": "module:213c3a5d0fce",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/delivery/__manifest__.py"
+  },
+  {
+    "id": "asset:733530fb6d93",
+    "module": "delivery_mondialrelay",
+    "module_id": "module:846cda7c9f09",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/delivery_mondialrelay/__manifest__.py"
+  },
+  {
+    "id": "asset:c2a7d8a54a1a",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "bundle": "web.assets_backend",
+    "item_count": 8,
+    "path": "addons/event/__manifest__.py"
+  },
+  {
+    "id": "asset:e2cdfb341e5d",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/event/__manifest__.py"
+  },
+  {
+    "id": "asset:23afa5dfd6e2",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "bundle": "web.report_assets_common",
+    "item_count": 3,
+    "path": "addons/event/__manifest__.py"
+  },
+  {
+    "id": "asset:82588acac093",
+    "module": "event",
+    "module_id": "module:5a967d1ef0e5",
+    "bundle": "web.report_assets_pdf",
+    "item_count": 1,
+    "path": "addons/event/__manifest__.py"
+  },
+  {
+    "id": "asset:0304e63f2a3a",
+    "module": "event_booth_sale",
+    "module_id": "module:70b6f2ad63da",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/event_booth_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:f4dcea35f765",
+    "module": "event_crm",
+    "module_id": "module:e8cd5610320e",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/event_crm/__manifest__.py"
+  },
+  {
+    "id": "asset:2f55160773ac",
+    "module": "event_sale",
+    "module_id": "module:9db2ae01cd36",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/event_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:65e8a86929af",
+    "module": "event_sale",
+    "module_id": "module:9db2ae01cd36",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/event_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:03831eff6283",
+    "module": "event_sms",
+    "module_id": "module:2fab9d029d8b",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/event_sms/__manifest__.py"
+  },
+  {
+    "id": "asset:75c754331de3",
+    "module": "fleet",
+    "module_id": "module:33ee304bbcdf",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/fleet/__manifest__.py"
+  },
+  {
+    "id": "asset:d96a859e001f",
+    "module": "gamification",
+    "module_id": "module:0403e1a801ee",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/gamification/__manifest__.py"
+  },
+  {
+    "id": "asset:7f16a1b931d3",
+    "module": "google_address_autocomplete",
+    "module_id": "module:55e7f2addde5",
+    "bundle": "web._assets_core",
+    "item_count": 1,
+    "path": "addons/google_address_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:48791b557d0f",
+    "module": "google_address_autocomplete",
+    "module_id": "module:55e7f2addde5",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/google_address_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:83f4270c99a4",
+    "module": "google_address_autocomplete",
+    "module_id": "module:55e7f2addde5",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/google_address_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:4c7ab8b5d9b7",
+    "module": "google_address_autocomplete",
+    "module_id": "module:55e7f2addde5",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/google_address_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:d3da9309172a",
+    "module": "google_address_autocomplete",
+    "module_id": "module:55e7f2addde5",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/google_address_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:0ecd4eb3b7f5",
+    "module": "google_calendar",
+    "module_id": "module:233e39d44a36",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/google_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:e47ee0c89c2c",
+    "module": "google_calendar",
+    "module_id": "module:233e39d44a36",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/google_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:73bf7dfeee09",
+    "module": "google_recaptcha",
+    "module_id": "module:b55202ba14ee",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/google_recaptcha/__manifest__.py"
+  },
+  {
+    "id": "asset:28d1ed1db829",
+    "module": "google_recaptcha",
+    "module_id": "module:b55202ba14ee",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/google_recaptcha/__manifest__.py"
+  },
+  {
+    "id": "asset:ab0f19547df9",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "bundle": "im_livechat.assets_embed_core",
+    "item_count": 1,
+    "path": "addons/hr/__manifest__.py"
+  },
+  {
+    "id": "asset:72e9cc377350",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "bundle": "mail.assets_public",
+    "item_count": 1,
+    "path": "addons/hr/__manifest__.py"
+  },
+  {
+    "id": "asset:924db24d4c04",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr/__manifest__.py"
+  },
+  {
+    "id": "asset:16466c75f63e",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/hr/__manifest__.py"
+  },
+  {
+    "id": "asset:d52b895e0461",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 4,
+    "path": "addons/hr/__manifest__.py"
+  },
+  {
+    "id": "asset:2d02003f9996",
+    "module": "hr",
+    "module_id": "module:69386aa3ce31",
+    "bundle": "web.qunit_suite_tests",
+    "item_count": 1,
+    "path": "addons/hr/__manifest__.py"
+  },
+  {
+    "id": "asset:12469142b535",
+    "module": "hr_attendance",
+    "module_id": "module:a04ccac79e8b",
+    "bundle": "hr_attendance.assets_public_attendance",
+    "item_count": 30,
+    "path": "addons/hr_attendance/__manifest__.py"
+  },
+  {
+    "id": "asset:a72f2a902100",
+    "module": "hr_attendance",
+    "module_id": "module:a04ccac79e8b",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/hr_attendance/__manifest__.py"
+  },
+  {
+    "id": "asset:0cab51821d14",
+    "module": "hr_attendance",
+    "module_id": "module:a04ccac79e8b",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/hr_attendance/__manifest__.py"
+  },
+  {
+    "id": "asset:cc241fce78b6",
+    "module": "hr_attendance",
+    "module_id": "module:a04ccac79e8b",
+    "bundle": "web.qunit_suite_tests",
+    "item_count": 1,
+    "path": "addons/hr_attendance/__manifest__.py"
+  },
+  {
+    "id": "asset:c6979dec779f",
+    "module": "hr_calendar",
+    "module_id": "module:73cbdbb60dd5",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:c99630822cce",
+    "module": "hr_calendar",
+    "module_id": "module:73cbdbb60dd5",
+    "bundle": "web.qunit_suite_tests",
+    "item_count": 1,
+    "path": "addons/hr_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:566e8f115751",
+    "module": "hr_expense",
+    "module_id": "module:6798324a473d",
+    "bundle": "web.assets_backend",
+    "item_count": 8,
+    "path": "addons/hr_expense/__manifest__.py"
+  },
+  {
+    "id": "asset:9024aeb01d82",
+    "module": "hr_expense",
+    "module_id": "module:6798324a473d",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/hr_expense/__manifest__.py"
+  },
+  {
+    "id": "asset:62271b4dbb54",
+    "module": "hr_expense",
+    "module_id": "module:6798324a473d",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/hr_expense/__manifest__.py"
+  },
+  {
+    "id": "asset:ab7ef2630e30",
+    "module": "hr_fleet",
+    "module_id": "module:30dc66914a97",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_fleet/__manifest__.py"
+  },
+  {
+    "id": "asset:b75e8f2d3e63",
+    "module": "hr_gamification",
+    "module_id": "module:98f58c3a9f9e",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_gamification/__manifest__.py"
+  },
+  {
+    "id": "asset:ce673223370b",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "bundle": "im_livechat.assets_embed_core",
+    "item_count": 1,
+    "path": "addons/hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:87cddb491afd",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "bundle": "mail.assets_public",
+    "item_count": 1,
+    "path": "addons/hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:ba9c80ea5921",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:af885ef7f5c5",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 1,
+    "path": "addons/hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:e67d9fbbd99b",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:eb897d64f117",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:867df7942457",
+    "module": "hr_holidays",
+    "module_id": "module:b4426f9e5541",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:eca68ca06ef0",
+    "module": "hr_holidays_attendance",
+    "module_id": "module:575eee518780",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_holidays_attendance/__manifest__.py"
+  },
+  {
+    "id": "asset:1584e3e1017e",
+    "module": "hr_holidays_homeworking",
+    "module_id": "module:a20c7dd31953",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_holidays_homeworking/__manifest__.py"
+  },
+  {
+    "id": "asset:646f4d680349",
+    "module": "hr_holidays_homeworking",
+    "module_id": "module:a20c7dd31953",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/hr_holidays_homeworking/__manifest__.py"
+  },
+  {
+    "id": "asset:88e5a504406d",
+    "module": "hr_homeworking",
+    "module_id": "module:b8c28b34a8f5",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_homeworking/__manifest__.py"
+  },
+  {
+    "id": "asset:c9bdb2fa50d2",
+    "module": "hr_homeworking",
+    "module_id": "module:b8c28b34a8f5",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/hr_homeworking/__manifest__.py"
+  },
+  {
+    "id": "asset:6adf3e9c0cd6",
+    "module": "hr_homeworking_calendar",
+    "module_id": "module:f5bca0cac110",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_homeworking_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:720d50a610e3",
+    "module": "hr_homeworking_calendar",
+    "module_id": "module:f5bca0cac110",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/hr_homeworking_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:fa451671a67e",
+    "module": "hr_org_chart",
+    "module_id": "module:b7e16f507129",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/hr_org_chart/__manifest__.py"
+  },
+  {
+    "id": "asset:c01e1268ed90",
+    "module": "hr_org_chart",
+    "module_id": "module:b7e16f507129",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_org_chart/__manifest__.py"
+  },
+  {
+    "id": "asset:152af8f5f364",
+    "module": "hr_org_chart",
+    "module_id": "module:b7e16f507129",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 1,
+    "path": "addons/hr_org_chart/__manifest__.py"
+  },
+  {
+    "id": "asset:0bbca42b7229",
+    "module": "hr_org_chart",
+    "module_id": "module:b7e16f507129",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/hr_org_chart/__manifest__.py"
+  },
+  {
+    "id": "asset:64eb726528b2",
+    "module": "hr_org_chart",
+    "module_id": "module:b7e16f507129",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/hr_org_chart/__manifest__.py"
+  },
+  {
+    "id": "asset:e01c75bf430e",
+    "module": "hr_presence",
+    "module_id": "module:2c78eaa726c9",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_presence/__manifest__.py"
+  },
+  {
+    "id": "asset:17ae7d7534cf",
+    "module": "hr_recruitment",
+    "module_id": "module:fbeaeb4579dc",
+    "bundle": "web.assets_backend",
+    "item_count": 4,
+    "path": "addons/hr_recruitment/__manifest__.py"
+  },
+  {
+    "id": "asset:bbecdbfa117d",
+    "module": "hr_recruitment",
+    "module_id": "module:fbeaeb4579dc",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/hr_recruitment/__manifest__.py"
+  },
+  {
+    "id": "asset:96c30af51662",
+    "module": "hr_recruitment_skills",
+    "module_id": "module:4d39005aaf9c",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_recruitment_skills/__manifest__.py"
+  },
+  {
+    "id": "asset:a38ba1ff8b92",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "bundle": "web.assets_backend",
+    "item_count": 5,
+    "path": "addons/hr_skills/__manifest__.py"
+  },
+  {
+    "id": "asset:5896378d9c04",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 1,
+    "path": "addons/hr_skills/__manifest__.py"
+  },
+  {
+    "id": "asset:65e169617412",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/hr_skills/__manifest__.py"
+  },
+  {
+    "id": "asset:f0f2c7d16517",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/hr_skills/__manifest__.py"
+  },
+  {
+    "id": "asset:3037df4794b8",
+    "module": "hr_skills",
+    "module_id": "module:6928b562e7dd",
+    "bundle": "web.report_assets_pdf",
+    "item_count": 1,
+    "path": "addons/hr_skills/__manifest__.py"
+  },
+  {
+    "id": "asset:bb09a673bb04",
+    "module": "hr_skills_slides",
+    "module_id": "module:d600c8e4534d",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/hr_skills_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:8506b4428c31",
+    "module": "hr_timesheet",
+    "module_id": "module:69e86c4a3516",
+    "bundle": "project.webclient",
+    "item_count": 3,
+    "path": "addons/hr_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:f35b3926cf43",
+    "module": "hr_timesheet",
+    "module_id": "module:69e86c4a3516",
+    "bundle": "web.assets_backend",
+    "item_count": 4,
+    "path": "addons/hr_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:b2ad113ff701",
+    "module": "hr_timesheet",
+    "module_id": "module:69e86c4a3516",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 3,
+    "path": "addons/hr_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:c2849ed2e22b",
+    "module": "hr_timesheet",
+    "module_id": "module:69e86c4a3516",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/hr_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:c15b9824d052",
+    "module": "hr_work_entry",
+    "module_id": "module:1c683fdca610",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/hr_work_entry/__manifest__.py"
+  },
+  {
+    "id": "asset:d390305e33ed",
+    "module": "hr_work_entry",
+    "module_id": "module:1c683fdca610",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/hr_work_entry/__manifest__.py"
+  },
+  {
+    "id": "asset:f143e853f612",
+    "module": "html_builder",
+    "module_id": "module:0746a8522c07",
+    "bundle": "html_builder.assets",
+    "item_count": 10,
+    "path": "addons/html_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:094d7756319c",
+    "module": "html_builder",
+    "module_id": "module:0746a8522c07",
+    "bundle": "html_builder.assets_inside_builder_iframe",
+    "item_count": 5,
+    "path": "addons/html_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:4c4f5a6b0b88",
+    "module": "html_builder",
+    "module_id": "module:0746a8522c07",
+    "bundle": "html_builder.iframe_add_dialog",
+    "item_count": 7,
+    "path": "addons/html_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:994796a869d5",
+    "module": "html_builder",
+    "module_id": "module:0746a8522c07",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/html_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:a3f4ea9a26c3",
+    "module": "html_builder",
+    "module_id": "module:0746a8522c07",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/html_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:e1ba804d9511",
+    "module": "html_builder",
+    "module_id": "module:0746a8522c07",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/html_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:d02753a198ad",
+    "module": "html_builder",
+    "module_id": "module:0746a8522c07",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/html_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:f264785c1312",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "html_editor.assets_editor",
+    "item_count": 14,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:6c1777d2bd2f",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "html_editor.assets_history_diff",
+    "item_count": 2,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:6d220b9a5338",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "html_editor.assets_image_cropper",
+    "item_count": 3,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:03fb1bc02ccf",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "html_editor.assets_media_dialog",
+    "item_count": 2,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:d9a24b72d45f",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "html_editor.assets_prism",
+    "item_count": 2,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:c20b2cd09304",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "html_editor.assets_prism_dark",
+    "item_count": 2,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:7fbc87848aa1",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "html_editor.assets_readonly",
+    "item_count": 11,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:f12fb8cc4c76",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web._assets_backend_helpers",
+    "item_count": 2,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:07a4e39a6e0f",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web._assets_frontend_helpers",
+    "item_count": 1,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:2e570fe0c6c4",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:8fa8c26b1f1f",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web._assets_secondary_variables",
+    "item_count": 1,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:bfa4d755b237",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web.assets_backend",
+    "item_count": 8,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:12d18c4b0018",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web.assets_frontend",
+    "item_count": 7,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:ee9d1c384b75",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:b309d61f6f5e",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:2aa1aee63278",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 1,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:9f20e7f666bc",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:ea287a623527",
+    "module": "html_editor",
+    "module_id": "module:7afb634dea03",
+    "bundle": "web.report_assets_common",
+    "item_count": 3,
+    "path": "addons/html_editor/__manifest__.py"
+  },
+  {
+    "id": "asset:5ed29ba62cf4",
+    "module": "iap",
+    "module_id": "module:6c0d5cc9849b",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/iap/__manifest__.py"
+  },
+  {
+    "id": "asset:5d722858fff7",
+    "module": "iap_mail",
+    "module_id": "module:4d3e610886a9",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/iap_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:1271039da3a5",
+    "module": "iap_mail",
+    "module_id": "module:4d3e610886a9",
+    "bundle": "web.dark_mode_assets_backend",
+    "item_count": 1,
+    "path": "addons/iap_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:08f3ddcc633b",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "im_livechat.assets_embed_core",
+    "item_count": 12,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:23df1ea262e2",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "im_livechat.assets_embed_cors",
+    "item_count": 2,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:ed17c8fa0d2d",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "im_livechat.assets_embed_external",
+    "item_count": 26,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:c24a75e1c01d",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "im_livechat.assets_livechat_support_tours",
+    "item_count": 7,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:92fe9f807449",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "im_livechat.embed_assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:870cd3db6659",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "im_livechat.embed_assets_unit_tests_setup",
+    "item_count": 16,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:bd50abde9da8",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "im_livechat.qunit_embed_suite",
+    "item_count": 1,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:d258bcd67a44",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "mail.assets_public",
+    "item_count": 2,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:211771190319",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "web.assets_backend",
+    "item_count": 11,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:2b88b3c90e80",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 1,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:a95d420e77c2",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "web.assets_frontend",
+    "item_count": 4,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:88e5cce68dcc",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:d914be0a8fb1",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:a2998e648ba1",
+    "module": "im_livechat",
+    "module_id": "module:40aa16ac1d75",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/im_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:a5b680ab8bed",
+    "module": "iot_base",
+    "module_id": "module:1a7a594df795",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/iot_base/__manifest__.py"
+  },
+  {
+    "id": "asset:6712b6d36719",
+    "module": "iot_drivers",
+    "module_id": "module:e217d157c1fa",
+    "bundle": "iot_drivers.assets",
+    "item_count": 1,
+    "path": "addons/iot_drivers/__manifest__.py"
+  },
+  {
+    "id": "asset:6ff10b5e1a04",
+    "module": "l10n_account_withholding_tax",
+    "module_id": "module:4a19913403ba",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_account_withholding_tax/__manifest__.py"
+  },
+  {
+    "id": "asset:4d6b93862067",
+    "module": "l10n_account_withholding_tax",
+    "module_id": "module:4a19913403ba",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_account_withholding_tax/__manifest__.py"
+  },
+  {
+    "id": "asset:268c4c7821ad",
+    "module": "l10n_account_withholding_tax_pos",
+    "module_id": "module:09a5750ac6ab",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_account_withholding_tax_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:0512841724c1",
+    "module": "l10n_ae_pos",
+    "module_id": "module:c42bd13399fd",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_ae_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:d8aac3eb9c4d",
+    "module": "l10n_ar_pos",
+    "module_id": "module:ad052c0161f9",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_ar_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:872c660e84c4",
+    "module": "l10n_ar_pos",
+    "module_id": "module:ad052c0161f9",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_ar_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:1b89c0805228",
+    "module": "l10n_ar_website_sale",
+    "module_id": "module:de9f5a56a433",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/l10n_ar_website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:34baf3bd9461",
+    "module": "l10n_be_pos_sale",
+    "module_id": "module:a276eb225ae7",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_be_pos_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:4cbf323b25ce",
+    "module": "l10n_be_pos_sale",
+    "module_id": "module:a276eb225ae7",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_be_pos_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:ac74b23e9467",
+    "module": "l10n_br",
+    "module_id": "module:4c3607d7d28c",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_br/__manifest__.py"
+  },
+  {
+    "id": "asset:d22803203344",
+    "module": "l10n_ch",
+    "module_id": "module:711b65694636",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/l10n_ch/__manifest__.py"
+  },
+  {
+    "id": "asset:1f2889911243",
+    "module": "l10n_co_pos",
+    "module_id": "module:30e3dedd817b",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_co_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:35373b1eb6d1",
+    "module": "l10n_din5008",
+    "module_id": "module:5c2224ec5bab",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/l10n_din5008/__manifest__.py"
+  },
+  {
+    "id": "asset:3cd76af84755",
+    "module": "l10n_dk_nemhandel",
+    "module_id": "module:eeb134f40b5e",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/l10n_dk_nemhandel/__manifest__.py"
+  },
+  {
+    "id": "asset:4e5c18f4c321",
+    "module": "l10n_eg_edi_eta",
+    "module_id": "module:ca83fcc2932b",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_eg_edi_eta/__manifest__.py"
+  },
+  {
+    "id": "asset:b242d8979762",
+    "module": "l10n_es_edi_tbai_pos",
+    "module_id": "module:d93bcb8e28a8",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_es_edi_tbai_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:0dc61357f9f9",
+    "module": "l10n_es_edi_verifactu",
+    "module_id": "module:13e2018c2c0d",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_es_edi_verifactu/__manifest__.py"
+  },
+  {
+    "id": "asset:bd6a5b095fd5",
+    "module": "l10n_es_edi_verifactu_pos",
+    "module_id": "module:8dbd2e37c1af",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_es_edi_verifactu_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:35574cd7b417",
+    "module": "l10n_es_pos",
+    "module_id": "module:04ff0a89535b",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_es_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:a9ef4bb0c1a3",
+    "module": "l10n_es_pos",
+    "module_id": "module:04ff0a89535b",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_es_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:1e61cdf12503",
+    "module": "l10n_fr_pos_cert",
+    "module_id": "module:22138bebaf21",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_fr_pos_cert/__manifest__.py"
+  },
+  {
+    "id": "asset:7251dbcf12c1",
+    "module": "l10n_fr_pos_cert",
+    "module_id": "module:22138bebaf21",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_fr_pos_cert/__manifest__.py"
+  },
+  {
+    "id": "asset:315534124961",
+    "module": "l10n_fr_pos_cert",
+    "module_id": "module:22138bebaf21",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/l10n_fr_pos_cert/__manifest__.py"
+  },
+  {
+    "id": "asset:bca4337c77c7",
+    "module": "l10n_gcc_invoice",
+    "module_id": "module:8b13334b70b0",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/l10n_gcc_invoice/__manifest__.py"
+  },
+  {
+    "id": "asset:e671506cc65f",
+    "module": "l10n_gcc_pos",
+    "module_id": "module:14e13366b3d2",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_gcc_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:495fc3560e78",
+    "module": "l10n_id_pos",
+    "module_id": "module:4f5b0769259f",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_id_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:f9588b3d6193",
+    "module": "l10n_id_pos",
+    "module_id": "module:4f5b0769259f",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_id_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:d0a3c53151b0",
+    "module": "l10n_in",
+    "module_id": "module:f06d91f39709",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/l10n_in/__manifest__.py"
+  },
+  {
+    "id": "asset:2e0cac251e8f",
+    "module": "l10n_in",
+    "module_id": "module:f06d91f39709",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/l10n_in/__manifest__.py"
+  },
+  {
+    "id": "asset:80a77503a773",
+    "module": "l10n_in_hr_holidays",
+    "module_id": "module:acef756bc328",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_in_hr_holidays/__manifest__.py"
+  },
+  {
+    "id": "asset:35e04ec9e696",
+    "module": "l10n_in_pos",
+    "module_id": "module:99c2682fa579",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 2,
+    "path": "addons/l10n_in_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:42d8dbf38bc6",
+    "module": "l10n_in_pos",
+    "module_id": "module:99c2682fa579",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_in_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:2ef751a215bc",
+    "module": "l10n_it_edi",
+    "module_id": "module:6dab168839bb",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_it_edi/__manifest__.py"
+  },
+  {
+    "id": "asset:aaa1d0af071a",
+    "module": "l10n_it_edi",
+    "module_id": "module:6dab168839bb",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_it_edi/__manifest__.py"
+  },
+  {
+    "id": "asset:a35124e4adba",
+    "module": "l10n_jo_edi_pos",
+    "module_id": "module:ba347c031764",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_jo_edi_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:7d11b7512248",
+    "module": "l10n_jo_edi_pos",
+    "module_id": "module:ba347c031764",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_jo_edi_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:96d356149023",
+    "module": "l10n_ke_edi_tremol",
+    "module_id": "module:067e2227d817",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_ke_edi_tremol/__manifest__.py"
+  },
+  {
+    "id": "asset:0f76a2bdcee3",
+    "module": "l10n_latam_base",
+    "module_id": "module:7c3dac03c0e8",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_latam_base/__manifest__.py"
+  },
+  {
+    "id": "asset:485d9f146339",
+    "module": "l10n_mx",
+    "module_id": "module:508412686f45",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_mx/__manifest__.py"
+  },
+  {
+    "id": "asset:7c1370f567b3",
+    "module": "l10n_mx",
+    "module_id": "module:508412686f45",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_mx/__manifest__.py"
+  },
+  {
+    "id": "asset:aabe57046e49",
+    "module": "l10n_pe",
+    "module_id": "module:645dee7e9a52",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_pe/__manifest__.py"
+  },
+  {
+    "id": "asset:19fd1fdf40bb",
+    "module": "l10n_pe_pos",
+    "module_id": "module:1803f1fa9338",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_pe_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:bc37e8a0fb58",
+    "module": "l10n_pt",
+    "module_id": "module:10036b4c7df0",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_pt/__manifest__.py"
+  },
+  {
+    "id": "asset:fe1f2a514a96",
+    "module": "l10n_pt",
+    "module_id": "module:10036b4c7df0",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_pt/__manifest__.py"
+  },
+  {
+    "id": "asset:06d2ea204571",
+    "module": "l10n_ro_edi",
+    "module_id": "module:c7dba5b4b423",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_ro_edi/__manifest__.py"
+  },
+  {
+    "id": "asset:a4b171a6c74d",
+    "module": "l10n_ro_edi",
+    "module_id": "module:c7dba5b4b423",
+    "bundle": "web.tests_assets",
+    "item_count": 1,
+    "path": "addons/l10n_ro_edi/__manifest__.py"
+  },
+  {
+    "id": "asset:ac26206bd6c2",
+    "module": "l10n_ro_edi_stock",
+    "module_id": "module:0504379b0275",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_ro_edi_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:58c5ee33cb85",
+    "module": "l10n_sa",
+    "module_id": "module:7c30011ed8bb",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/l10n_sa/__manifest__.py"
+  },
+  {
+    "id": "asset:11b678805fe3",
+    "module": "l10n_sa_edi",
+    "module_id": "module:68dc4bb01d42",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_sa_edi/__manifest__.py"
+  },
+  {
+    "id": "asset:64229a85b76b",
+    "module": "l10n_sa_edi_pos",
+    "module_id": "module:85407d97f73e",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_sa_edi_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:a7620bc7e073",
+    "module": "l10n_sa_edi_pos",
+    "module_id": "module:85407d97f73e",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_sa_edi_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:692ff23e5fbb",
+    "module": "l10n_sa_pos",
+    "module_id": "module:2a4ee4ba959c",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 2,
+    "path": "addons/l10n_sa_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:09e594b37e21",
+    "module": "l10n_sa_pos",
+    "module_id": "module:2a4ee4ba959c",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_sa_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:20daadbfd5e2",
+    "module": "l10n_sa_pos",
+    "module_id": "module:2a4ee4ba959c",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/l10n_sa_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:7d11e7c4f030",
+    "module": "l10n_test_pos_qr_payment",
+    "module_id": "module:2b0b6b037647",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_test_pos_qr_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:1cc8882be682",
+    "module": "l10n_tr_nilvera_edispatch",
+    "module_id": "module:17bdc71e4b72",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/l10n_tr_nilvera_edispatch/__manifest__.py"
+  },
+  {
+    "id": "asset:10093589e353",
+    "module": "l10n_tw_edi_ecpay_website_sale",
+    "module_id": "module:e551ffc7857f",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/l10n_tw_edi_ecpay_website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:c575c1d79368",
+    "module": "l10n_tw_edi_ecpay_website_sale",
+    "module_id": "module:e551ffc7857f",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/l10n_tw_edi_ecpay_website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:c41acc755577",
+    "module": "l10n_uy_pos",
+    "module_id": "module:13c332b655f8",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/l10n_uy_pos/__manifest__.py"
+  },
+  {
+    "id": "asset:5f643980bbcb",
+    "module": "loyalty",
+    "module_id": "module:247e333cff8d",
+    "bundle": "web.assets_backend",
+    "item_count": 5,
+    "path": "addons/loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:ff135b75ee82",
+    "module": "loyalty",
+    "module_id": "module:247e333cff8d",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:760cedc9eb4b",
+    "module": "loyalty",
+    "module_id": "module:247e333cff8d",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:30149e8814f0",
+    "module": "lunch",
+    "module_id": "module:bb6390296f82",
+    "bundle": "web.assets_backend",
+    "item_count": 4,
+    "path": "addons/lunch/__manifest__.py"
+  },
+  {
+    "id": "asset:d9a302759791",
+    "module": "lunch",
+    "module_id": "module:bb6390296f82",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/lunch/__manifest__.py"
+  },
+  {
+    "id": "asset:d816eb467f9c",
+    "module": "lunch",
+    "module_id": "module:bb6390296f82",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/lunch/__manifest__.py"
+  },
+  {
+    "id": "asset:8e7a5b9d0e7b",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "mail.assets_discuss_public_test_tours",
+    "item_count": 12,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:564ae4505afd",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "mail.assets_lamejs",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:ae61b9c80cf8",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "mail.assets_message_email",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:a4ccac2f3eb0",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "mail.assets_odoo_sfu",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:fde612d75e2e",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "mail.assets_public",
+    "item_count": 40,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:367ee6083b0d",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:712124b490a7",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web.assets_backend",
+    "item_count": 26,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:a28a4c52b323",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:0d01236df7a0",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:5ec9e8aa4486",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:013296f0ce81",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:f95dc7547709",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:edefab736a5b",
+    "module": "mail",
+    "module_id": "module:c9b324768a74",
+    "bundle": "web.tests_assets",
+    "item_count": 1,
+    "path": "addons/mail/__manifest__.py"
+  },
+  {
+    "id": "asset:73e6be5c09f8",
+    "module": "mail_bot",
+    "module_id": "module:feb08868dedd",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/mail_bot/__manifest__.py"
+  },
+  {
+    "id": "asset:e628a41e670b",
+    "module": "mail_group",
+    "module_id": "module:1a362da7f79d",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/mail_group/__manifest__.py"
+  },
+  {
+    "id": "asset:eeabc702fe6b",
+    "module": "mail_group",
+    "module_id": "module:1a362da7f79d",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/mail_group/__manifest__.py"
+  },
+  {
+    "id": "asset:b18ba23bc744",
+    "module": "maintenance",
+    "module_id": "module:ce3fa71d8890",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/maintenance/__manifest__.py"
+  },
+  {
+    "id": "asset:911a5c761f76",
+    "module": "maintenance",
+    "module_id": "module:ce3fa71d8890",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/maintenance/__manifest__.py"
+  },
+  {
+    "id": "asset:d461154e7a55",
+    "module": "marketing_card",
+    "module_id": "module:1930d02b0a45",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/marketing_card/__manifest__.py"
+  },
+  {
+    "id": "asset:b1ae6c0a9664",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "mass_mailing.assets_builder",
+    "item_count": 3,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:269c8f93f17e",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "mass_mailing.assets_iframe_style",
+    "item_count": 26,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:e7e5204b1cd6",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "mass_mailing.assets_inside_basic_editor_iframe",
+    "item_count": 2,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:e8aa7c852589",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "mass_mailing.assets_inside_builder_iframe",
+    "item_count": 4,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:8157eeb6d6cf",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "mass_mailing.assets_mail_themes",
+    "item_count": 1,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:533d829f30b9",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "mass_mailing.iframe_add_dialog",
+    "item_count": 1,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:8d1835ae3b73",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "mass_mailing.mailing_assets",
+    "item_count": 5,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:9471d97dd512",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "web.assets_backend",
+    "item_count": 11,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:84162661b1fc",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 1,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:71fd06b1b29f",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:42d108b66e96",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:243e02db7952",
+    "module": "mass_mailing",
+    "module_id": "module:f2617576891e",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:477958668218",
+    "module": "mass_mailing_sms",
+    "module_id": "module:d773e0800ddc",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/mass_mailing_sms/__manifest__.py"
+  },
+  {
+    "id": "asset:518e1dcffb3b",
+    "module": "mass_mailing_sms",
+    "module_id": "module:d773e0800ddc",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/mass_mailing_sms/__manifest__.py"
+  },
+  {
+    "id": "asset:5f44432db81c",
+    "module": "microsoft_calendar",
+    "module_id": "module:bba25d21a193",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/microsoft_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:4b84a275e556",
+    "module": "microsoft_calendar",
+    "module_id": "module:bba25d21a193",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/microsoft_calendar/__manifest__.py"
+  },
+  {
+    "id": "asset:c993d2ec8f2d",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/mrp/__manifest__.py"
+  },
+  {
+    "id": "asset:3bd590cb778c",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/mrp/__manifest__.py"
+  },
+  {
+    "id": "asset:470fdef0fd4b",
+    "module": "mrp",
+    "module_id": "module:3ad0e8aa8bcc",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/mrp/__manifest__.py"
+  },
+  {
+    "id": "asset:06eee618dd84",
+    "module": "mrp_account",
+    "module_id": "module:37e5404aaf52",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/mrp_account/__manifest__.py"
+  },
+  {
+    "id": "asset:978c70f4729d",
+    "module": "mrp_subcontracting",
+    "module_id": "module:1b36a6192f19",
+    "bundle": "mrp_subcontracting.webclient",
+    "item_count": 84,
+    "path": "addons/mrp_subcontracting/__manifest__.py"
+  },
+  {
+    "id": "asset:8742dbc6e98c",
+    "module": "mrp_subcontracting",
+    "module_id": "module:1b36a6192f19",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/mrp_subcontracting/__manifest__.py"
+  },
+  {
+    "id": "asset:2029d4d482f7",
+    "module": "mrp_subcontracting",
+    "module_id": "module:1b36a6192f19",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/mrp_subcontracting/__manifest__.py"
+  },
+  {
+    "id": "asset:36fd054663d2",
+    "module": "mrp_subcontracting",
+    "module_id": "module:1b36a6192f19",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/mrp_subcontracting/__manifest__.py"
+  },
+  {
+    "id": "asset:d79a6d3a0ef6",
+    "module": "onboarding",
+    "module_id": "module:a454e3ba484d",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/onboarding/__manifest__.py"
+  },
+  {
+    "id": "asset:eebf3a27cafb",
+    "module": "onboarding",
+    "module_id": "module:a454e3ba484d",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/onboarding/__manifest__.py"
+  },
+  {
+    "id": "asset:0fa35908545f",
+    "module": "onboarding",
+    "module_id": "module:a454e3ba484d",
+    "bundle": "web.dark_mode_variables",
+    "item_count": 1,
+    "path": "addons/onboarding/__manifest__.py"
+  },
+  {
+    "id": "asset:02f964640764",
+    "module": "partner_autocomplete",
+    "module_id": "module:bf7cf50a70da",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/partner_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:fde857417b35",
+    "module": "partner_autocomplete",
+    "module_id": "module:bf7cf50a70da",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/partner_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:4234f4820fe8",
+    "module": "partner_autocomplete",
+    "module_id": "module:bf7cf50a70da",
+    "bundle": "web.jsvat_lib",
+    "item_count": 1,
+    "path": "addons/partner_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:0993e1fb3b09",
+    "module": "payment",
+    "module_id": "module:c7403fad3424",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/payment/__manifest__.py"
+  },
+  {
+    "id": "asset:82c656297fef",
+    "module": "payment",
+    "module_id": "module:c7403fad3424",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/payment/__manifest__.py"
+  },
+  {
+    "id": "asset:eb8482c1d463",
+    "module": "payment",
+    "module_id": "module:c7403fad3424",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/payment/__manifest__.py"
+  },
+  {
+    "id": "asset:fa79f0b8c362",
+    "module": "payment",
+    "module_id": "module:c7403fad3424",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 2,
+    "path": "addons/payment/__manifest__.py"
+  },
+  {
+    "id": "asset:ca48af9e1c03",
+    "module": "payment_adyen",
+    "module_id": "module:9daf6c799576",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_adyen/__manifest__.py"
+  },
+  {
+    "id": "asset:2f7fc3c78219",
+    "module": "payment_authorize",
+    "module_id": "module:40089cef5efa",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/payment_authorize/__manifest__.py"
+  },
+  {
+    "id": "asset:13d71dc3fb1b",
+    "module": "payment_custom",
+    "module_id": "module:401b36b067e1",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_custom/__manifest__.py"
+  },
+  {
+    "id": "asset:91ad000c0b1a",
+    "module": "payment_demo",
+    "module_id": "module:c87813f84eca",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_demo/__manifest__.py"
+  },
+  {
+    "id": "asset:9b3faafdc63c",
+    "module": "payment_flutterwave",
+    "module_id": "module:b266a73fa6f0",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_flutterwave/__manifest__.py"
+  },
+  {
+    "id": "asset:1e7aa211ed8d",
+    "module": "payment_mercado_pago",
+    "module_id": "module:f1c2abe0b8fd",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_mercado_pago/__manifest__.py"
+  },
+  {
+    "id": "asset:6a9eb326c161",
+    "module": "payment_paypal",
+    "module_id": "module:07591f212a54",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_paypal/__manifest__.py"
+  },
+  {
+    "id": "asset:e34064678417",
+    "module": "payment_razorpay",
+    "module_id": "module:6ba83ca619cf",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_razorpay/__manifest__.py"
+  },
+  {
+    "id": "asset:0eaae5d7f2ff",
+    "module": "payment_stripe",
+    "module_id": "module:5be9ca1cdfd5",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/payment_stripe/__manifest__.py"
+  },
+  {
+    "id": "asset:5dd99995a935",
+    "module": "payment_toss_payments",
+    "module_id": "module:935dfdf444ca",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_toss_payments/__manifest__.py"
+  },
+  {
+    "id": "asset:6de8f4ffb914",
+    "module": "payment_worldline",
+    "module_id": "module:23d51450f71f",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_worldline/__manifest__.py"
+  },
+  {
+    "id": "asset:df562725fb3c",
+    "module": "payment_xendit",
+    "module_id": "module:406205cb8b1d",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/payment_xendit/__manifest__.py"
+  },
+  {
+    "id": "asset:a4ce243e07e7",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 43,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:692ea412a206",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale.assets_debug",
+    "item_count": 4,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:eab49c78a10c",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale.assets_prod",
+    "item_count": 2,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:800c0695ad96",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale.assets_prod_dark",
+    "item_count": 1,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:5e8ef0b56c9c",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale.base_app",
+    "item_count": 24,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:350b6f6f813e",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale.base_tests",
+    "item_count": 8,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:c6634e52be37",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale.customer_display_assets",
+    "item_count": 7,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:5efee66e37d3",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "point_of_sale.customer_display_assets_test",
+    "item_count": 6,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:503bbcc77f7d",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "web.assets_backend",
+    "item_count": 9,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:1f02ba9125a7",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "web.assets_tests",
+    "item_count": 5,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:fc93c9f02f01",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:276714466da1",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 5,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:3517ca31050c",
+    "module": "point_of_sale",
+    "module_id": "module:c42c3db4ae5d",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/point_of_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:812fe1f5855f",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "portal.assets_chatter",
+    "item_count": 10,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:b89bef76d1bc",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "portal.assets_chatter_helpers",
+    "item_count": 21,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:a141d69f5188",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "portal.assets_chatter_style",
+    "item_count": 21,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:a504be69035a",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "web._assets_frontend_helpers",
+    "item_count": 1,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:ee6c199065d6",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:e1ad7bf215cd",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:43f835907c46",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "web.assets_frontend",
+    "item_count": 6,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:9df6574f33d6",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:dfcda7042754",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 3,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:0f950127847f",
+    "module": "portal",
+    "module_id": "module:dc5b9026d75f",
+    "bundle": "website.assets_inside_builder_iframe",
+    "item_count": 1,
+    "path": "addons/portal/__manifest__.py"
+  },
+  {
+    "id": "asset:aff408455045",
+    "module": "portal_rating",
+    "module_id": "module:37c4b390c304",
+    "bundle": "portal.assets_chatter",
+    "item_count": 1,
+    "path": "addons/portal_rating/__manifest__.py"
+  },
+  {
+    "id": "asset:b8b47367e2b7",
+    "module": "portal_rating",
+    "module_id": "module:37c4b390c304",
+    "bundle": "portal.assets_chatter_style",
+    "item_count": 1,
+    "path": "addons/portal_rating/__manifest__.py"
+  },
+  {
+    "id": "asset:4ed54eb02da2",
+    "module": "portal_rating",
+    "module_id": "module:37c4b390c304",
+    "bundle": "web.assets_frontend",
+    "item_count": 5,
+    "path": "addons/portal_rating/__manifest__.py"
+  },
+  {
+    "id": "asset:ba69e6a36446",
+    "module": "portal_rating",
+    "module_id": "module:37c4b390c304",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 2,
+    "path": "addons/portal_rating/__manifest__.py"
+  },
+  {
+    "id": "asset:e9130f950ab1",
+    "module": "pos_account_tax_python",
+    "module_id": "module:75e0724974b6",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_account_tax_python/__manifest__.py"
+  },
+  {
+    "id": "asset:6f5dc97657b9",
+    "module": "pos_account_tax_python",
+    "module_id": "module:75e0724974b6",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_account_tax_python/__manifest__.py"
+  },
+  {
+    "id": "asset:333d2cb17c33",
+    "module": "pos_account_tax_python",
+    "module_id": "module:75e0724974b6",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_account_tax_python/__manifest__.py"
+  },
+  {
+    "id": "asset:c44f7c4c9dcd",
+    "module": "pos_adyen",
+    "module_id": "module:85a8d94f6808",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_adyen/__manifest__.py"
+  },
+  {
+    "id": "asset:56aad9913800",
+    "module": "pos_adyen",
+    "module_id": "module:85a8d94f6808",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_adyen/__manifest__.py"
+  },
+  {
+    "id": "asset:eefd6c5bba8a",
+    "module": "pos_adyen",
+    "module_id": "module:85a8d94f6808",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_adyen/__manifest__.py"
+  },
+  {
+    "id": "asset:1b2a58e7c5a3",
+    "module": "pos_discount",
+    "module_id": "module:b87b90b20776",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_discount/__manifest__.py"
+  },
+  {
+    "id": "asset:1e4381872b91",
+    "module": "pos_discount",
+    "module_id": "module:b87b90b20776",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_discount/__manifest__.py"
+  },
+  {
+    "id": "asset:4469c1465cd6",
+    "module": "pos_discount",
+    "module_id": "module:b87b90b20776",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_discount/__manifest__.py"
+  },
+  {
+    "id": "asset:b61268f455cc",
+    "module": "pos_dpopay",
+    "module_id": "module:e61e4f41bf56",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_dpopay/__manifest__.py"
+  },
+  {
+    "id": "asset:df7f38a9513c",
+    "module": "pos_event",
+    "module_id": "module:4292e89f16ee",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_event/__manifest__.py"
+  },
+  {
+    "id": "asset:4d187b20303b",
+    "module": "pos_event",
+    "module_id": "module:4292e89f16ee",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_event/__manifest__.py"
+  },
+  {
+    "id": "asset:e25b07102fa4",
+    "module": "pos_event",
+    "module_id": "module:4292e89f16ee",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_event/__manifest__.py"
+  },
+  {
+    "id": "asset:759686bdf983",
+    "module": "pos_glory_cash",
+    "module_id": "module:11abc81ac659",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 2,
+    "path": "addons/pos_glory_cash/__manifest__.py"
+  },
+  {
+    "id": "asset:bb9a41c0ba55",
+    "module": "pos_glory_cash",
+    "module_id": "module:11abc81ac659",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/pos_glory_cash/__manifest__.py"
+  },
+  {
+    "id": "asset:cb7e19791d7f",
+    "module": "pos_glory_cash",
+    "module_id": "module:11abc81ac659",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/pos_glory_cash/__manifest__.py"
+  },
+  {
+    "id": "asset:4265f2316a92",
+    "module": "pos_hr",
+    "module_id": "module:0e6a872dad73",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_hr/__manifest__.py"
+  },
+  {
+    "id": "asset:7dfb8de5ee82",
+    "module": "pos_hr",
+    "module_id": "module:0e6a872dad73",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_hr/__manifest__.py"
+  },
+  {
+    "id": "asset:710415f0b80a",
+    "module": "pos_hr",
+    "module_id": "module:0e6a872dad73",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_hr/__manifest__.py"
+  },
+  {
+    "id": "asset:a2b3cb28ad55",
+    "module": "pos_hr_restaurant",
+    "module_id": "module:04a47f315bfe",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_hr_restaurant/__manifest__.py"
+  },
+  {
+    "id": "asset:bda8cbc92bc1",
+    "module": "pos_hr_restaurant",
+    "module_id": "module:04a47f315bfe",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_hr_restaurant/__manifest__.py"
+  },
+  {
+    "id": "asset:d36d00847f59",
+    "module": "pos_imin",
+    "module_id": "module:0c3c10fb6650",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 2,
+    "path": "addons/pos_imin/__manifest__.py"
+  },
+  {
+    "id": "asset:2c96c684dca2",
+    "module": "pos_loyalty",
+    "module_id": "module:cfbbe9d756f5",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 2,
+    "path": "addons/pos_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:e3b52a3af2b0",
+    "module": "pos_loyalty",
+    "module_id": "module:cfbbe9d756f5",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/pos_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:1d0587b6c40a",
+    "module": "pos_loyalty",
+    "module_id": "module:cfbbe9d756f5",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:ba509c2d5a0a",
+    "module": "pos_loyalty",
+    "module_id": "module:cfbbe9d756f5",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:3a360da69bb7",
+    "module": "pos_mercado_pago",
+    "module_id": "module:f6bd580b77c6",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_mercado_pago/__manifest__.py"
+  },
+  {
+    "id": "asset:bb1678e0ae79",
+    "module": "pos_mollie",
+    "module_id": "module:3ee24bd226b3",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_mollie/__manifest__.py"
+  },
+  {
+    "id": "asset:83ca5754e973",
+    "module": "pos_mrp",
+    "module_id": "module:c9550b2c3a9f",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_mrp/__manifest__.py"
+  },
+  {
+    "id": "asset:2822cabac01d",
+    "module": "pos_online_payment",
+    "module_id": "module:9ae7d6b5b5f0",
+    "bundle": "point_of_sale.assets_prod",
+    "item_count": 3,
+    "path": "addons/pos_online_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:a7f51b91c031",
+    "module": "pos_online_payment",
+    "module_id": "module:9ae7d6b5b5f0",
+    "bundle": "point_of_sale.customer_display_assets",
+    "item_count": 2,
+    "path": "addons/pos_online_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:d737b71fc456",
+    "module": "pos_online_payment",
+    "module_id": "module:9ae7d6b5b5f0",
+    "bundle": "point_of_sale.customer_display_assets_test",
+    "item_count": 2,
+    "path": "addons/pos_online_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:fa063b0a3571",
+    "module": "pos_online_payment",
+    "module_id": "module:9ae7d6b5b5f0",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/pos_online_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:8ca69626fde9",
+    "module": "pos_online_payment_self_order",
+    "module_id": "module:3b7c05e6d251",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_online_payment_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:402680c3f30f",
+    "module": "pos_online_payment_self_order",
+    "module_id": "module:3b7c05e6d251",
+    "bundle": "pos_self_order.assets",
+    "item_count": 2,
+    "path": "addons/pos_online_payment_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:d7195ad009a4",
+    "module": "pos_online_payment_self_order",
+    "module_id": "module:3b7c05e6d251",
+    "bundle": "pos_self_order.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_online_payment_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:efdb419c60a1",
+    "module": "pos_online_payment_self_order",
+    "module_id": "module:3b7c05e6d251",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_online_payment_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:f3fa7ecab923",
+    "module": "pos_online_payment_self_order",
+    "module_id": "module:3b7c05e6d251",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_online_payment_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:97200f5efc7e",
+    "module": "pos_pine_labs",
+    "module_id": "module:f084657b1e37",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_pine_labs/__manifest__.py"
+  },
+  {
+    "id": "asset:da3e73c91e40",
+    "module": "pos_pine_labs",
+    "module_id": "module:f084657b1e37",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_pine_labs/__manifest__.py"
+  },
+  {
+    "id": "asset:aa2fffb2ed0a",
+    "module": "pos_qfpay",
+    "module_id": "module:c7502a1b5b90",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_qfpay/__manifest__.py"
+  },
+  {
+    "id": "asset:adb907d2eb4a",
+    "module": "pos_qfpay",
+    "module_id": "module:c7502a1b5b90",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/pos_qfpay/__manifest__.py"
+  },
+  {
+    "id": "asset:7eeca6dd51c4",
+    "module": "pos_razorpay",
+    "module_id": "module:f3bdc8ceea86",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_razorpay/__manifest__.py"
+  },
+  {
+    "id": "asset:ffad77e741de",
+    "module": "pos_razorpay",
+    "module_id": "module:f3bdc8ceea86",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_razorpay/__manifest__.py"
+  },
+  {
+    "id": "asset:9a98fca559f0",
+    "module": "pos_razorpay",
+    "module_id": "module:f3bdc8ceea86",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_razorpay/__manifest__.py"
+  },
+  {
+    "id": "asset:db08be97d25b",
+    "module": "pos_repair",
+    "module_id": "module:bf3c71a62d9f",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_repair/__manifest__.py"
+  },
+  {
+    "id": "asset:0c87035fc2c5",
+    "module": "pos_repair",
+    "module_id": "module:bf3c71a62d9f",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_repair/__manifest__.py"
+  },
+  {
+    "id": "asset:54db5b81bae8",
+    "module": "pos_restaurant",
+    "module_id": "module:1232e193b217",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 2,
+    "path": "addons/pos_restaurant/__manifest__.py"
+  },
+  {
+    "id": "asset:46bacea09619",
+    "module": "pos_restaurant",
+    "module_id": "module:1232e193b217",
+    "bundle": "point_of_sale.assets_debug",
+    "item_count": 1,
+    "path": "addons/pos_restaurant/__manifest__.py"
+  },
+  {
+    "id": "asset:d27fe6a33d94",
+    "module": "pos_restaurant",
+    "module_id": "module:1232e193b217",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/pos_restaurant/__manifest__.py"
+  },
+  {
+    "id": "asset:938474fc7e4a",
+    "module": "pos_restaurant",
+    "module_id": "module:1232e193b217",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_restaurant/__manifest__.py"
+  },
+  {
+    "id": "asset:458ecbf22e3e",
+    "module": "pos_restaurant",
+    "module_id": "module:1232e193b217",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_restaurant/__manifest__.py"
+  },
+  {
+    "id": "asset:f721fffe3ec1",
+    "module": "pos_restaurant_adyen",
+    "module_id": "module:ff3369150a9b",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_restaurant_adyen/__manifest__.py"
+  },
+  {
+    "id": "asset:d38721d328ee",
+    "module": "pos_restaurant_adyen",
+    "module_id": "module:ff3369150a9b",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_restaurant_adyen/__manifest__.py"
+  },
+  {
+    "id": "asset:4f2a418aaac6",
+    "module": "pos_restaurant_loyalty",
+    "module_id": "module:92736de545a6",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_restaurant_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:119c2f0a3b45",
+    "module": "pos_restaurant_loyalty",
+    "module_id": "module:92736de545a6",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_restaurant_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:33af9156f76b",
+    "module": "pos_restaurant_stripe",
+    "module_id": "module:53f0e58b7beb",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_restaurant_stripe/__manifest__.py"
+  },
+  {
+    "id": "asset:049c74773944",
+    "module": "pos_safaricom",
+    "module_id": "module:63de45037d0e",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_safaricom/__manifest__.py"
+  },
+  {
+    "id": "asset:94de93f6a9c8",
+    "module": "pos_safaricom",
+    "module_id": "module:63de45037d0e",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_safaricom/__manifest__.py"
+  },
+  {
+    "id": "asset:69c4cea1e352",
+    "module": "pos_sale",
+    "module_id": "module:8bd72f93e670",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:bf0a4ca6eb4e",
+    "module": "pos_sale",
+    "module_id": "module:8bd72f93e670",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:22110dd3fd4d",
+    "module": "pos_sale",
+    "module_id": "module:8bd72f93e670",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:463f6ff2ab10",
+    "module": "pos_sale_loyalty",
+    "module_id": "module:79768d359512",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_sale_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:0b10896f7574",
+    "module": "pos_sale_loyalty",
+    "module_id": "module:79768d359512",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_sale_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:038b52d29a8b",
+    "module": "pos_self_order",
+    "module_id": "module:39cc74e476c1",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 2,
+    "path": "addons/pos_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:d92caa9865d5",
+    "module": "pos_self_order",
+    "module_id": "module:39cc74e476c1",
+    "bundle": "pos_self_order.assets",
+    "item_count": 54,
+    "path": "addons/pos_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:eaa3887040ed",
+    "module": "pos_self_order",
+    "module_id": "module:39cc74e476c1",
+    "bundle": "pos_self_order.assets_tests",
+    "item_count": 5,
+    "path": "addons/pos_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:d7e455dddc87",
+    "module": "pos_self_order",
+    "module_id": "module:39cc74e476c1",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/pos_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:6fd34ecbaac4",
+    "module": "pos_self_order",
+    "module_id": "module:39cc74e476c1",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:d0c4cbd603d1",
+    "module": "pos_self_order",
+    "module_id": "module:39cc74e476c1",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:55e81102d9c0",
+    "module": "pos_self_order",
+    "module_id": "module:39cc74e476c1",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 7,
+    "path": "addons/pos_self_order/__manifest__.py"
+  },
+  {
+    "id": "asset:8d6ee2f7499b",
+    "module": "pos_self_order_pine_labs",
+    "module_id": "module:1af742aaa15f",
+    "bundle": "pos_self_order.assets",
+    "item_count": 1,
+    "path": "addons/pos_self_order_pine_labs/__manifest__.py"
+  },
+  {
+    "id": "asset:b6f4048b24d7",
+    "module": "pos_self_order_qfpay",
+    "module_id": "module:d1b22f99db2d",
+    "bundle": "pos_self_order.assets",
+    "item_count": 2,
+    "path": "addons/pos_self_order_qfpay/__manifest__.py"
+  },
+  {
+    "id": "asset:acdaa0d1bf15",
+    "module": "pos_self_order_qfpay",
+    "module_id": "module:d1b22f99db2d",
+    "bundle": "pos_self_order.assets_tests",
+    "item_count": 3,
+    "path": "addons/pos_self_order_qfpay/__manifest__.py"
+  },
+  {
+    "id": "asset:9b296eceec8b",
+    "module": "pos_self_order_razorpay",
+    "module_id": "module:4272fc66facd",
+    "bundle": "pos_self_order.assets",
+    "item_count": 1,
+    "path": "addons/pos_self_order_razorpay/__manifest__.py"
+  },
+  {
+    "id": "asset:00ec52c1d2ee",
+    "module": "pos_self_order_stripe",
+    "module_id": "module:507aedccfa56",
+    "bundle": "pos_self_order.assets",
+    "item_count": 1,
+    "path": "addons/pos_self_order_stripe/__manifest__.py"
+  },
+  {
+    "id": "asset:9c84e3dfae2d",
+    "module": "pos_self_order_stripe",
+    "module_id": "module:507aedccfa56",
+    "bundle": "pos_self_order.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_self_order_stripe/__manifest__.py"
+  },
+  {
+    "id": "asset:dd90046ad9e9",
+    "module": "pos_sms",
+    "module_id": "module:83897627c1d2",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_sms/__manifest__.py"
+  },
+  {
+    "id": "asset:73d2184dc24d",
+    "module": "pos_sms",
+    "module_id": "module:83897627c1d2",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_sms/__manifest__.py"
+  },
+  {
+    "id": "asset:0ec414c1cdfb",
+    "module": "pos_stripe",
+    "module_id": "module:3b5ff444db4f",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_stripe/__manifest__.py"
+  },
+  {
+    "id": "asset:35a309bf8dc5",
+    "module": "pos_stripe",
+    "module_id": "module:3b5ff444db4f",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_stripe/__manifest__.py"
+  },
+  {
+    "id": "asset:a8d3fae026a3",
+    "module": "pos_viva_com",
+    "module_id": "module:b2bf590cb614",
+    "bundle": "point_of_sale._assets_pos",
+    "item_count": 1,
+    "path": "addons/pos_viva_com/__manifest__.py"
+  },
+  {
+    "id": "asset:28bf8184db75",
+    "module": "pos_viva_com",
+    "module_id": "module:b2bf590cb614",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/pos_viva_com/__manifest__.py"
+  },
+  {
+    "id": "asset:46ce4684eef7",
+    "module": "pos_viva_com",
+    "module_id": "module:b2bf590cb614",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/pos_viva_com/__manifest__.py"
+  },
+  {
+    "id": "asset:d6f1e2c0259c",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "bundle": "web.assets_backend",
+    "item_count": 6,
+    "path": "addons/product/__manifest__.py"
+  },
+  {
+    "id": "asset:15a91a04c330",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/product/__manifest__.py"
+  },
+  {
+    "id": "asset:6b073bf972b4",
+    "module": "product",
+    "module_id": "module:03e073bfe03e",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/product/__manifest__.py"
+  },
+  {
+    "id": "asset:650e50b5668e",
+    "module": "product_expiry",
+    "module_id": "module:be1eba947b9f",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/product_expiry/__manifest__.py"
+  },
+  {
+    "id": "asset:e11fe94cc77c",
+    "module": "product_expiry",
+    "module_id": "module:be1eba947b9f",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/product_expiry/__manifest__.py"
+  },
+  {
+    "id": "asset:c36eeba37d38",
+    "module": "product_matrix",
+    "module_id": "module:d77e05e1ff8d",
+    "bundle": "web.assets_backend",
+    "item_count": 4,
+    "path": "addons/product_matrix/__manifest__.py"
+  },
+  {
+    "id": "asset:f50d30af9a78",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "bundle": "project.webclient",
+    "item_count": 104,
+    "path": "addons/project/__manifest__.py"
+  },
+  {
+    "id": "asset:1dbee5d2b388",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "bundle": "web.assets_backend",
+    "item_count": 20,
+    "path": "addons/project/__manifest__.py"
+  },
+  {
+    "id": "asset:a0bfb6948a39",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 9,
+    "path": "addons/project/__manifest__.py"
+  },
+  {
+    "id": "asset:68e621641b6d",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/project/__manifest__.py"
+  },
+  {
+    "id": "asset:8664072dd311",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/project/__manifest__.py"
+  },
+  {
+    "id": "asset:7e736d5718c5",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/project/__manifest__.py"
+  },
+  {
+    "id": "asset:cd52ea20fb40",
+    "module": "project",
+    "module_id": "module:caf74fb1e75a",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/project/__manifest__.py"
+  },
+  {
+    "id": "asset:d3d9995938f4",
+    "module": "project_purchase",
+    "module_id": "module:aecd9b7df16d",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/project_purchase/__manifest__.py"
+  },
+  {
+    "id": "asset:2b35955e60bc",
+    "module": "project_todo",
+    "module_id": "module:5488d318736d",
+    "bundle": "web.assets_backend",
+    "item_count": 4,
+    "path": "addons/project_todo/__manifest__.py"
+  },
+  {
+    "id": "asset:16a4c357c8da",
+    "module": "project_todo",
+    "module_id": "module:5488d318736d",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/project_todo/__manifest__.py"
+  },
+  {
+    "id": "asset:9bd95781ef95",
+    "module": "project_todo",
+    "module_id": "module:5488d318736d",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/project_todo/__manifest__.py"
+  },
+  {
+    "id": "asset:09f4dc534030",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "bundle": "web.assets_backend",
+    "item_count": 8,
+    "path": "addons/purchase/__manifest__.py"
+  },
+  {
+    "id": "asset:4a7aec316537",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/purchase/__manifest__.py"
+  },
+  {
+    "id": "asset:9fcb74e1ccd1",
+    "module": "purchase",
+    "module_id": "module:6561e820e5dc",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/purchase/__manifest__.py"
+  },
+  {
+    "id": "asset:efb9347c03f2",
+    "module": "purchase_mrp",
+    "module_id": "module:9951137d8b50",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/purchase_mrp/__manifest__.py"
+  },
+  {
+    "id": "asset:0e1e43e62444",
+    "module": "purchase_product_matrix",
+    "module_id": "module:8d0f47aa4103",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/purchase_product_matrix/__manifest__.py"
+  },
+  {
+    "id": "asset:1c7d6c9fd4ff",
+    "module": "purchase_product_matrix",
+    "module_id": "module:8d0f47aa4103",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/purchase_product_matrix/__manifest__.py"
+  },
+  {
+    "id": "asset:2ad6269cc62a",
+    "module": "purchase_requisition",
+    "module_id": "module:819d216e66ad",
+    "bundle": "web.assets_backend",
+    "item_count": 4,
+    "path": "addons/purchase_requisition/__manifest__.py"
+  },
+  {
+    "id": "asset:4659adcbc105",
+    "module": "purchase_stock",
+    "module_id": "module:cf558d113e5c",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/purchase_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:550fcb4ed5ab",
+    "module": "purchase_stock",
+    "module_id": "module:cf558d113e5c",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/purchase_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:ef0cd032500c",
+    "module": "purchase_stock",
+    "module_id": "module:cf558d113e5c",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/purchase_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:affcff0f1778",
+    "module": "rating",
+    "module_id": "module:3e936455690a",
+    "bundle": "mail.assets_public",
+    "item_count": 1,
+    "path": "addons/rating/__manifest__.py"
+  },
+  {
+    "id": "asset:e25d858bae5e",
+    "module": "rating",
+    "module_id": "module:3e936455690a",
+    "bundle": "portal.assets_chatter",
+    "item_count": 1,
+    "path": "addons/rating/__manifest__.py"
+  },
+  {
+    "id": "asset:33aff55b297c",
+    "module": "rating",
+    "module_id": "module:3e936455690a",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/rating/__manifest__.py"
+  },
+  {
+    "id": "asset:3768b1cc693c",
+    "module": "rating",
+    "module_id": "module:3e936455690a",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/rating/__manifest__.py"
+  },
+  {
+    "id": "asset:1b682cff9db8",
+    "module": "rating",
+    "module_id": "module:3e936455690a",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/rating/__manifest__.py"
+  },
+  {
+    "id": "asset:ba475691c211",
+    "module": "repair",
+    "module_id": "module:102faee7db41",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/repair/__manifest__.py"
+  },
+  {
+    "id": "asset:86496ef68d89",
+    "module": "repair",
+    "module_id": "module:102faee7db41",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/repair/__manifest__.py"
+  },
+  {
+    "id": "asset:e4a17acc2e44",
+    "module": "resource",
+    "module_id": "module:41bc54cebf03",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/resource/__manifest__.py"
+  },
+  {
+    "id": "asset:c73c07b1f63c",
+    "module": "resource",
+    "module_id": "module:41bc54cebf03",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/resource/__manifest__.py"
+  },
+  {
+    "id": "asset:b7a058790fae",
+    "module": "resource_mail",
+    "module_id": "module:18d74b3bcf15",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/resource_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:513ce96ee05f",
+    "module": "resource_mail",
+    "module_id": "module:18d74b3bcf15",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/resource_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:4babacc151b9",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "bundle": "web.assets_backend",
+    "item_count": 20,
+    "path": "addons/sale/__manifest__.py"
+  },
+  {
+    "id": "asset:f807d8771a7a",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/sale/__manifest__.py"
+  },
+  {
+    "id": "asset:ff70c2ba2ad5",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "bundle": "web.assets_tests",
+    "item_count": 4,
+    "path": "addons/sale/__manifest__.py"
+  },
+  {
+    "id": "asset:768e939da9ed",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/sale/__manifest__.py"
+  },
+  {
+    "id": "asset:2aba71f931e7",
+    "module": "sale",
+    "module_id": "module:9f16008f0c50",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/sale/__manifest__.py"
+  },
+  {
+    "id": "asset:371cb0980e27",
+    "module": "sale_loyalty",
+    "module_id": "module:ee60342db4b5",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sale_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:c46fa3e44fd1",
+    "module": "sale_management",
+    "module_id": "module:7c32f25aeba7",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sale_management/__manifest__.py"
+  },
+  {
+    "id": "asset:dd3c87d1f6c8",
+    "module": "sale_management",
+    "module_id": "module:7c32f25aeba7",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/sale_management/__manifest__.py"
+  },
+  {
+    "id": "asset:01e2376318dd",
+    "module": "sale_management",
+    "module_id": "module:7c32f25aeba7",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/sale_management/__manifest__.py"
+  },
+  {
+    "id": "asset:79c146df92f2",
+    "module": "sale_management",
+    "module_id": "module:7c32f25aeba7",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/sale_management/__manifest__.py"
+  },
+  {
+    "id": "asset:63e80f51a330",
+    "module": "sale_pdf_quote_builder",
+    "module_id": "module:e73fddadeae4",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sale_pdf_quote_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:58d2c4d16747",
+    "module": "sale_pdf_quote_builder",
+    "module_id": "module:e73fddadeae4",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/sale_pdf_quote_builder/__manifest__.py"
+  },
+  {
+    "id": "asset:9cec8da6ee65",
+    "module": "sale_product_matrix",
+    "module_id": "module:c0fff6ca3e87",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sale_product_matrix/__manifest__.py"
+  },
+  {
+    "id": "asset:0ef2a3ee678e",
+    "module": "sale_project",
+    "module_id": "module:df15c65381f8",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/sale_project/__manifest__.py"
+  },
+  {
+    "id": "asset:a2fb48575d65",
+    "module": "sale_project",
+    "module_id": "module:df15c65381f8",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/sale_project/__manifest__.py"
+  },
+  {
+    "id": "asset:5664135ba103",
+    "module": "sale_project",
+    "module_id": "module:df15c65381f8",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/sale_project/__manifest__.py"
+  },
+  {
+    "id": "asset:7f50f7abd63b",
+    "module": "sale_stock",
+    "module_id": "module:7b9007010a0c",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sale_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:5e7e98f2bace",
+    "module": "sale_stock",
+    "module_id": "module:7b9007010a0c",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/sale_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:c91f1306deaf",
+    "module": "sale_stock_product_expiry",
+    "module_id": "module:1bc5f8a68fd8",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sale_stock_product_expiry/__manifest__.py"
+  },
+  {
+    "id": "asset:fa5bf22d4cb4",
+    "module": "sale_stock_product_expiry",
+    "module_id": "module:1bc5f8a68fd8",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/sale_stock_product_expiry/__manifest__.py"
+  },
+  {
+    "id": "asset:cf32c485facd",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "bundle": "project.webclient",
+    "item_count": 1,
+    "path": "addons/sale_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:538fc8c85b2d",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sale_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:e81bc65acea9",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/sale_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:11f2309db045",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/sale_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:ceb61c6c9259",
+    "module": "sale_timesheet",
+    "module_id": "module:3924709a14f0",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/sale_timesheet/__manifest__.py"
+  },
+  {
+    "id": "asset:b2183270d25f",
+    "module": "sales_team",
+    "module_id": "module:96c78c3dd437",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sales_team/__manifest__.py"
+  },
+  {
+    "id": "asset:911a11c5136c",
+    "module": "sales_team",
+    "module_id": "module:96c78c3dd437",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/sales_team/__manifest__.py"
+  },
+  {
+    "id": "asset:d67d982cf30a",
+    "module": "sms",
+    "module_id": "module:155f559d9e80",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/sms/__manifest__.py"
+  },
+  {
+    "id": "asset:6380348fe1b2",
+    "module": "sms",
+    "module_id": "module:155f559d9e80",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/sms/__manifest__.py"
+  },
+  {
+    "id": "asset:ba9ef669132c",
+    "module": "snailmail",
+    "module_id": "module:a01933cc7d61",
+    "bundle": "snailmail.report_assets_snailmail",
+    "item_count": 5,
+    "path": "addons/snailmail/__manifest__.py"
+  },
+  {
+    "id": "asset:b7e946affeff",
+    "module": "snailmail",
+    "module_id": "module:a01933cc7d61",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/snailmail/__manifest__.py"
+  },
+  {
+    "id": "asset:727489bc70f9",
+    "module": "snailmail",
+    "module_id": "module:a01933cc7d61",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/snailmail/__manifest__.py"
+  },
+  {
+    "id": "asset:d000d0401308",
+    "module": "spreadsheet",
+    "module_id": "module:7f0bb65c263c",
+    "bundle": "spreadsheet.assets_print",
+    "item_count": 1,
+    "path": "addons/spreadsheet/__manifest__.py"
+  },
+  {
+    "id": "asset:7103804064ab",
+    "module": "spreadsheet",
+    "module_id": "module:7f0bb65c263c",
+    "bundle": "spreadsheet.o_spreadsheet",
+    "item_count": 10,
+    "path": "addons/spreadsheet/__manifest__.py"
+  },
+  {
+    "id": "asset:59c3db335614",
+    "module": "spreadsheet",
+    "module_id": "module:7f0bb65c263c",
+    "bundle": "spreadsheet.public_spreadsheet",
+    "item_count": 52,
+    "path": "addons/spreadsheet/__manifest__.py"
+  },
+  {
+    "id": "asset:738de3fc88d4",
+    "module": "spreadsheet",
+    "module_id": "module:7f0bb65c263c",
+    "bundle": "web.assets_backend",
+    "item_count": 6,
+    "path": "addons/spreadsheet/__manifest__.py"
+  },
+  {
+    "id": "asset:0118cf9c105a",
+    "module": "spreadsheet",
+    "module_id": "module:7f0bb65c263c",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 5,
+    "path": "addons/spreadsheet/__manifest__.py"
+  },
+  {
+    "id": "asset:46bec187eacd",
+    "module": "spreadsheet",
+    "module_id": "module:7f0bb65c263c",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/spreadsheet/__manifest__.py"
+  },
+  {
+    "id": "asset:ba1264f0d470",
+    "module": "spreadsheet",
+    "module_id": "module:7f0bb65c263c",
+    "bundle": "web.chartjs_lib",
+    "item_count": 2,
+    "path": "addons/spreadsheet/__manifest__.py"
+  },
+  {
+    "id": "asset:07902f02259c",
+    "module": "spreadsheet_account",
+    "module_id": "module:ed61296a5daf",
+    "bundle": "spreadsheet.o_spreadsheet",
+    "item_count": 1,
+    "path": "addons/spreadsheet_account/__manifest__.py"
+  },
+  {
+    "id": "asset:a9cebcbd67d9",
+    "module": "spreadsheet_account",
+    "module_id": "module:ed61296a5daf",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/spreadsheet_account/__manifest__.py"
+  },
+  {
+    "id": "asset:2c9f890d1c12",
+    "module": "spreadsheet_dashboard",
+    "module_id": "module:dfabe683ecf4",
+    "bundle": "spreadsheet.assets_print",
+    "item_count": 1,
+    "path": "addons/spreadsheet_dashboard/__manifest__.py"
+  },
+  {
+    "id": "asset:92469563424e",
+    "module": "spreadsheet_dashboard",
+    "module_id": "module:dfabe683ecf4",
+    "bundle": "spreadsheet.o_spreadsheet",
+    "item_count": 2,
+    "path": "addons/spreadsheet_dashboard/__manifest__.py"
+  },
+  {
+    "id": "asset:341e1d6e5aa5",
+    "module": "spreadsheet_dashboard",
+    "module_id": "module:dfabe683ecf4",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/spreadsheet_dashboard/__manifest__.py"
+  },
+  {
+    "id": "asset:92dd396b7000",
+    "module": "spreadsheet_dashboard",
+    "module_id": "module:dfabe683ecf4",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/spreadsheet_dashboard/__manifest__.py"
+  },
+  {
+    "id": "asset:5f64f91df3d6",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "bundle": "web.assets_backend",
+    "item_count": 4,
+    "path": "addons/stock/__manifest__.py"
+  },
+  {
+    "id": "asset:21d92c844927",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 1,
+    "path": "addons/stock/__manifest__.py"
+  },
+  {
+    "id": "asset:e31e87c74b27",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/stock/__manifest__.py"
+  },
+  {
+    "id": "asset:54597fe9c304",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/stock/__manifest__.py"
+  },
+  {
+    "id": "asset:470a0ce5f95b",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/stock/__manifest__.py"
+  },
+  {
+    "id": "asset:a6004260533a",
+    "module": "stock",
+    "module_id": "module:5113a170c726",
+    "bundle": "web.report_assets_common",
+    "item_count": 3,
+    "path": "addons/stock/__manifest__.py"
+  },
+  {
+    "id": "asset:65115eb31c7e",
+    "module": "stock_account",
+    "module_id": "module:77313e48b42b",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/stock_account/__manifest__.py"
+  },
+  {
+    "id": "asset:9ac95146d976",
+    "module": "stock_picking_batch",
+    "module_id": "module:06c18c59e36a",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/stock_picking_batch/__manifest__.py"
+  },
+  {
+    "id": "asset:3f3cc83fa174",
+    "module": "stock_picking_batch",
+    "module_id": "module:06c18c59e36a",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/stock_picking_batch/__manifest__.py"
+  },
+  {
+    "id": "asset:ebf31d491f5b",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "survey.survey_assets",
+    "item_count": 15,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:d68fa89b6482",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "survey.survey_user_input_session_assets",
+    "item_count": 6,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:8e91b0308fc7",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "web.assets_backend",
+    "item_count": 6,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:540d708e0be0",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:d2d56c81406d",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:9d98ec1edf9f",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:a8ed7d58c08d",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "web.assets_web_dark",
+    "item_count": 1,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:392fc137b3cc",
+    "module": "survey",
+    "module_id": "module:79422100a612",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/survey/__manifest__.py"
+  },
+  {
+    "id": "asset:3fa1033c8deb",
+    "module": "test_base_automation",
+    "module_id": "module:da5b9740687d",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_base_automation/__manifest__.py"
+  },
+  {
+    "id": "asset:9df7bbdfdbef",
+    "module": "test_discuss_full",
+    "module_id": "module:676ce1c1b3e0",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_discuss_full/__manifest__.py"
+  },
+  {
+    "id": "asset:db4ecb565a98",
+    "module": "test_event_full",
+    "module_id": "module:7728631d248b",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_event_full/__manifest__.py"
+  },
+  {
+    "id": "asset:7344030a2792",
+    "module": "test_event_full",
+    "module_id": "module:7728631d248b",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/test_event_full/__manifest__.py"
+  },
+  {
+    "id": "asset:72e13e6ea5ab",
+    "module": "test_mail",
+    "module_id": "module:61a7dfbf6afc",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:4a7f8993c969",
+    "module": "test_mail",
+    "module_id": "module:61a7dfbf6afc",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/test_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:6a39bc0d45e3",
+    "module": "test_mail_full",
+    "module_id": "module:583d6c0ac077",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_mail_full/__manifest__.py"
+  },
+  {
+    "id": "asset:e84809a46948",
+    "module": "test_mail_full",
+    "module_id": "module:583d6c0ac077",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/test_mail_full/__manifest__.py"
+  },
+  {
+    "id": "asset:b06a5d991764",
+    "module": "test_sale_product_configurators",
+    "module_id": "module:8ec968224231",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_sale_product_configurators/__manifest__.py"
+  },
+  {
+    "id": "asset:fdb963013212",
+    "module": "test_website",
+    "module_id": "module:b158eeab0963",
+    "bundle": "test_website.test_bundle",
+    "item_count": 6,
+    "path": "addons/test_website/__manifest__.py"
+  },
+  {
+    "id": "asset:400e3fdeaa12",
+    "module": "test_website",
+    "module_id": "module:b158eeab0963",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/test_website/__manifest__.py"
+  },
+  {
+    "id": "asset:d6dd9b8f3938",
+    "module": "test_website",
+    "module_id": "module:b158eeab0963",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_website/__manifest__.py"
+  },
+  {
+    "id": "asset:466e8068c50b",
+    "module": "test_website_modules",
+    "module_id": "module:f81a25c546b4",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_website_modules/__manifest__.py"
+  },
+  {
+    "id": "asset:a9e38d4b9a0a",
+    "module": "test_website_slides_full",
+    "module_id": "module:45fb6ae4b50b",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/test_website_slides_full/__manifest__.py"
+  },
+  {
+    "id": "asset:61462f4174c0",
+    "module": "transifex",
+    "module_id": "module:bfe0a80e40b0",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/transifex/__manifest__.py"
+  },
+  {
+    "id": "asset:d0fab2d4056c",
+    "module": "uom",
+    "module_id": "module:0d7fb25e1a57",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/uom/__manifest__.py"
+  },
+  {
+    "id": "asset:f9507eb5b420",
+    "module": "utm",
+    "module_id": "module:bd78a524fcd5",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/utm/__manifest__.py"
+  },
+  {
+    "id": "asset:54b114dd970b",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.__assets_tests_call__",
+    "item_count": 3,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:484d5385c33a",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_backend_helpers",
+    "item_count": 2,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:d85ed28da1c8",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_bootstrap",
+    "item_count": 4,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:58fbf8b6222f",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_bootstrap_backend",
+    "item_count": 3,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:c63b584c7504",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_bootstrap_frontend",
+    "item_count": 2,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:76cfc3df7073",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_core",
+    "item_count": 9,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:ccb814685a13",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_frontend_helpers",
+    "item_count": 1,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:b53e34bf3da8",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_helpers",
+    "item_count": 8,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:265355d45982",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_jquery",
+    "item_count": 2,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:9fa1f9490416",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 2,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:32fa6b740a84",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web._assets_secondary_variables",
+    "item_count": 1,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:fae7107615f4",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.ace_lib",
+    "item_count": 8,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:77e9ec76f18c",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_backend",
+    "item_count": 66,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:51d1d0fae9a9",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 8,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:1c0f36c36747",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_backend_lazy_dark",
+    "item_count": 1,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:913ad17ddb33",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_clickbot",
+    "item_count": 1,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:f0115b6e1848",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_emoji",
+    "item_count": 1,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:a8a135385576",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_frontend",
+    "item_count": 67,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:f09ab5525653",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_frontend_lazy",
+    "item_count": 7,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:cd0ed2c0d851",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_frontend_minimal",
+    "item_count": 10,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:ee095093e756",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_tests",
+    "item_count": 4,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:ca5061954173",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 3,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:a113ea7d96ff",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 17,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:969dfc8409d6",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_unit_tests_setup_ui",
+    "item_count": 2,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:28c9ab099f8f",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_web",
+    "item_count": 3,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:376fcee2525d",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_web_dark",
+    "item_count": 2,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:f41301a38e98",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.assets_web_print",
+    "item_count": 4,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:0746c79771aa",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.chartjs_lib",
+    "item_count": 2,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:56b05d3686a4",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.fullcalendar_lib",
+    "item_count": 7,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:948b365f479f",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.qunit_suite_tests",
+    "item_count": 14,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:e9e35bbe12ff",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.report_assets_common",
+    "item_count": 52,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:ce82baf2d008",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.report_assets_pdf",
+    "item_count": 1,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:3593c72d6cf1",
+    "module": "web",
+    "module_id": "module:c9e181be06ab",
+    "bundle": "web.tests_assets",
+    "item_count": 35,
+    "path": "addons/web/__manifest__.py"
+  },
+  {
+    "id": "asset:d1712c3b7cd0",
+    "module": "web_hierarchy",
+    "module_id": "module:73ac30b08b67",
+    "bundle": "web.assets_backend_lazy",
+    "item_count": 2,
+    "path": "addons/web_hierarchy/__manifest__.py"
+  },
+  {
+    "id": "asset:914981f4e0dd",
+    "module": "web_hierarchy",
+    "module_id": "module:73ac30b08b67",
+    "bundle": "web.assets_backend_lazy_dark",
+    "item_count": 1,
+    "path": "addons/web_hierarchy/__manifest__.py"
+  },
+  {
+    "id": "asset:f8e342af05ac",
+    "module": "web_hierarchy",
+    "module_id": "module:73ac30b08b67",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/web_hierarchy/__manifest__.py"
+  },
+  {
+    "id": "asset:d238b0e9e681",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web.assets_backend",
+    "item_count": 10,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:67eb1bace656",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web.assets_frontend",
+    "item_count": 8,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:c55e93a4f43d",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:ae6028ef16f1",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 4,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:90195be3e75d",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web_tour.automatic",
+    "item_count": 2,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:a9a7c656600e",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web_tour.common",
+    "item_count": 2,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:450500d0e1e9",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web_tour.interactive",
+    "item_count": 2,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:280d2283ef3b",
+    "module": "web_tour",
+    "module_id": "module:fa3d4a6d2d71",
+    "bundle": "web_tour.recorder",
+    "item_count": 4,
+    "path": "addons/web_tour/__manifest__.py"
+  },
+  {
+    "id": "asset:9c5de2c65894",
+    "module": "web_unsplash",
+    "module_id": "module:1d84288ff74d",
+    "bundle": "html_editor.assets_media_dialog",
+    "item_count": 4,
+    "path": "addons/web_unsplash/__manifest__.py"
+  },
+  {
+    "id": "asset:7829dfdcc57b",
+    "module": "web_unsplash",
+    "module_id": "module:1d84288ff74d",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/web_unsplash/__manifest__.py"
+  },
+  {
+    "id": "asset:a73d1d85144b",
+    "module": "web_unsplash",
+    "module_id": "module:1d84288ff74d",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/web_unsplash/__manifest__.py"
+  },
+  {
+    "id": "asset:483b77e9c9a3",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "html_builder.iframe_add_dialog",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:125ec4eb3434",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "html_editor.assets_link_popover",
+    "item_count": 2,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:ec5dd43d1d18",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "html_editor.assets_media_dialog",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:2f844455ab92",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "mail.assets_public",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:00b59ffd0c4f",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web._assets_bootstrap_frontend",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:2d6dc952b221",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web._assets_frontend_helpers",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:1de352ebe790",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 5,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:b4f2e86090b2",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web._assets_secondary_variables",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:bc04784e53d8",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_backend",
+    "item_count": 29,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:6090f5dfe99e",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_frontend",
+    "item_count": 34,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:e4749e690aea",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_frontend_lazy",
+    "item_count": 6,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:82d0635bdd1c",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_frontend_minimal",
+    "item_count": 6,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:8c8fe3c131ad",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_tests",
+    "item_count": 4,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:fdf1abf63886",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 11,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:91c4ef473650",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 17,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:3044318e65cb",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.assets_web_dark",
+    "item_count": 3,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:70d83d508c20",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "web.tests_assets",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:18794c0a7ce3",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "website.assets_all_wysiwyg",
+    "item_count": 1,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:5616c301b497",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "website.assets_editor",
+    "item_count": 26,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:e097e1dcb1df",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "website.assets_inside_builder_iframe",
+    "item_count": 3,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:eba2182222d8",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "website.assets_wysiwyg",
+    "item_count": 13,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:e456c9731e4a",
+    "module": "website",
+    "module_id": "module:b88fdb443bff",
+    "bundle": "website.website_builder_assets",
+    "item_count": 4,
+    "path": "addons/website/__manifest__.py"
+  },
+  {
+    "id": "asset:b6faa8bd3873",
+    "module": "website_blog",
+    "module_id": "module:3bfc0008e756",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/website_blog/__manifest__.py"
+  },
+  {
+    "id": "asset:30adcb1a0d4f",
+    "module": "website_blog",
+    "module_id": "module:3bfc0008e756",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/website_blog/__manifest__.py"
+  },
+  {
+    "id": "asset:1a5f6e46c96e",
+    "module": "website_blog",
+    "module_id": "module:3bfc0008e756",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_blog/__manifest__.py"
+  },
+  {
+    "id": "asset:b64c7ec5e972",
+    "module": "website_blog",
+    "module_id": "module:3bfc0008e756",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/website_blog/__manifest__.py"
+  },
+  {
+    "id": "asset:67a518b9b7fe",
+    "module": "website_blog",
+    "module_id": "module:3bfc0008e756",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 2,
+    "path": "addons/website_blog/__manifest__.py"
+  },
+  {
+    "id": "asset:df6de826dab1",
+    "module": "website_blog",
+    "module_id": "module:3bfc0008e756",
+    "bundle": "website.assets_editor",
+    "item_count": 1,
+    "path": "addons/website_blog/__manifest__.py"
+  },
+  {
+    "id": "asset:c0e3ef1176b2",
+    "module": "website_blog",
+    "module_id": "module:3bfc0008e756",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_blog/__manifest__.py"
+  },
+  {
+    "id": "asset:cc8537d9a336",
+    "module": "website_cf_turnstile",
+    "module_id": "module:ec0e1cf5f63d",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_cf_turnstile/__manifest__.py"
+  },
+  {
+    "id": "asset:4311a9142bf8",
+    "module": "website_cf_turnstile",
+    "module_id": "module:ec0e1cf5f63d",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/website_cf_turnstile/__manifest__.py"
+  },
+  {
+    "id": "asset:7387293c1f1b",
+    "module": "website_cf_turnstile",
+    "module_id": "module:ec0e1cf5f63d",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 2,
+    "path": "addons/website_cf_turnstile/__manifest__.py"
+  },
+  {
+    "id": "asset:f06ffd58c1b2",
+    "module": "website_crm",
+    "module_id": "module:218139729a86",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_crm/__manifest__.py"
+  },
+  {
+    "id": "asset:cb5467ac4319",
+    "module": "website_crm",
+    "module_id": "module:218139729a86",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_crm/__manifest__.py"
+  },
+  {
+    "id": "asset:db75dde23da1",
+    "module": "website_crm_partner_assign",
+    "module_id": "module:6bb2b90e1c24",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_crm_partner_assign/__manifest__.py"
+  },
+  {
+    "id": "asset:2d4a73ef26fd",
+    "module": "website_crm_partner_assign",
+    "module_id": "module:6bb2b90e1c24",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_crm_partner_assign/__manifest__.py"
+  },
+  {
+    "id": "asset:cc3c2988899f",
+    "module": "website_crm_partner_assign",
+    "module_id": "module:6bb2b90e1c24",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_crm_partner_assign/__manifest__.py"
+  },
+  {
+    "id": "asset:d48733aa5737",
+    "module": "website_customer",
+    "module_id": "module:c82312902bbd",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_customer/__manifest__.py"
+  },
+  {
+    "id": "asset:2ac2f5ad28c5",
+    "module": "website_event",
+    "module_id": "module:532906c15813",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/website_event/__manifest__.py"
+  },
+  {
+    "id": "asset:84a1da1aeec9",
+    "module": "website_event",
+    "module_id": "module:532906c15813",
+    "bundle": "web.assets_frontend",
+    "item_count": 6,
+    "path": "addons/website_event/__manifest__.py"
+  },
+  {
+    "id": "asset:24a9b0c609dc",
+    "module": "website_event",
+    "module_id": "module:532906c15813",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_event/__manifest__.py"
+  },
+  {
+    "id": "asset:d5eabd644e5e",
+    "module": "website_event",
+    "module_id": "module:532906c15813",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/website_event/__manifest__.py"
+  },
+  {
+    "id": "asset:33e556053b85",
+    "module": "website_event",
+    "module_id": "module:532906c15813",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 1,
+    "path": "addons/website_event/__manifest__.py"
+  },
+  {
+    "id": "asset:de36b8379d71",
+    "module": "website_event",
+    "module_id": "module:532906c15813",
+    "bundle": "website.assets_editor",
+    "item_count": 1,
+    "path": "addons/website_event/__manifest__.py"
+  },
+  {
+    "id": "asset:7295c56d7910",
+    "module": "website_event",
+    "module_id": "module:532906c15813",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_event/__manifest__.py"
+  },
+  {
+    "id": "asset:74fee6a1df8d",
+    "module": "website_event_booth",
+    "module_id": "module:b2cbdcabdd82",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/website_event_booth/__manifest__.py"
+  },
+  {
+    "id": "asset:07fb0c94af1f",
+    "module": "website_event_booth_exhibitor",
+    "module_id": "module:60ff8894eb65",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_event_booth_exhibitor/__manifest__.py"
+  },
+  {
+    "id": "asset:36009e9a67da",
+    "module": "website_event_booth_exhibitor",
+    "module_id": "module:60ff8894eb65",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/website_event_booth_exhibitor/__manifest__.py"
+  },
+  {
+    "id": "asset:b3ceaa8b78fb",
+    "module": "website_event_booth_sale",
+    "module_id": "module:04e2083b5008",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_event_booth_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:5f302cec3310",
+    "module": "website_event_booth_sale",
+    "module_id": "module:04e2083b5008",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_event_booth_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:e0a5cfbae6ec",
+    "module": "website_event_booth_sale_exhibitor",
+    "module_id": "module:87160cd973fb",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_event_booth_sale_exhibitor/__manifest__.py"
+  },
+  {
+    "id": "asset:d86925cdfe7f",
+    "module": "website_event_exhibitor",
+    "module_id": "module:049c9213c45d",
+    "bundle": "web.assets_frontend",
+    "item_count": 4,
+    "path": "addons/website_event_exhibitor/__manifest__.py"
+  },
+  {
+    "id": "asset:d7b65a2c2e1e",
+    "module": "website_event_exhibitor",
+    "module_id": "module:049c9213c45d",
+    "bundle": "web.report_assets_common",
+    "item_count": 1,
+    "path": "addons/website_event_exhibitor/__manifest__.py"
+  },
+  {
+    "id": "asset:be3267dc4ea8",
+    "module": "website_event_exhibitor",
+    "module_id": "module:049c9213c45d",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_event_exhibitor/__manifest__.py"
+  },
+  {
+    "id": "asset:6d1aaec7538c",
+    "module": "website_event_sale",
+    "module_id": "module:1d0da1fd4e55",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_event_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:fde7ef5a628f",
+    "module": "website_event_sale",
+    "module_id": "module:1d0da1fd4e55",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_event_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:9e703b74e393",
+    "module": "website_event_track",
+    "module_id": "module:de53ee5bfcc3",
+    "bundle": "web.assets_frontend",
+    "item_count": 10,
+    "path": "addons/website_event_track/__manifest__.py"
+  },
+  {
+    "id": "asset:bf8c55e38d34",
+    "module": "website_event_track",
+    "module_id": "module:de53ee5bfcc3",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_event_track/__manifest__.py"
+  },
+  {
+    "id": "asset:65ef92a95114",
+    "module": "website_event_track",
+    "module_id": "module:de53ee5bfcc3",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_event_track/__manifest__.py"
+  },
+  {
+    "id": "asset:72e94edb62a0",
+    "module": "website_event_track_live",
+    "module_id": "module:61f8408772da",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/website_event_track_live/__manifest__.py"
+  },
+  {
+    "id": "asset:8351157e3922",
+    "module": "website_event_track_live_quiz",
+    "module_id": "module:b9903c83a7ac",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_event_track_live_quiz/__manifest__.py"
+  },
+  {
+    "id": "asset:95d509c02b96",
+    "module": "website_event_track_quiz",
+    "module_id": "module:b541870180c2",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/website_event_track_quiz/__manifest__.py"
+  },
+  {
+    "id": "asset:626e67bb408f",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:379a8c8e1db5",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "web.assets_frontend",
+    "item_count": 7,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:5abf6aa1daae",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "web.assets_frontend_minimal",
+    "item_count": 1,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:53ba8c211791",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:39198f2352c4",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:e2bf3522a130",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 6,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:8d87618aa280",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "website.assets_editor",
+    "item_count": 1,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:ee1c658cebe5",
+    "module": "website_forum",
+    "module_id": "module:2be1f3646975",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:2ed01ec66848",
+    "module": "website_hr_recruitment",
+    "module_id": "module:29e25b19e641",
+    "bundle": "web.assets_backend",
+    "item_count": 3,
+    "path": "addons/website_hr_recruitment/__manifest__.py"
+  },
+  {
+    "id": "asset:047ee4108349",
+    "module": "website_hr_recruitment",
+    "module_id": "module:29e25b19e641",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_hr_recruitment/__manifest__.py"
+  },
+  {
+    "id": "asset:78859ff8745f",
+    "module": "website_hr_recruitment",
+    "module_id": "module:29e25b19e641",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_hr_recruitment/__manifest__.py"
+  },
+  {
+    "id": "asset:1e98d87ba1ce",
+    "module": "website_hr_recruitment",
+    "module_id": "module:29e25b19e641",
+    "bundle": "website.assets_editor",
+    "item_count": 1,
+    "path": "addons/website_hr_recruitment/__manifest__.py"
+  },
+  {
+    "id": "asset:eee2cd8580ab",
+    "module": "website_hr_recruitment",
+    "module_id": "module:29e25b19e641",
+    "bundle": "website.website_builder_assets",
+    "item_count": 2,
+    "path": "addons/website_hr_recruitment/__manifest__.py"
+  },
+  {
+    "id": "asset:e740cb6a77c4",
+    "module": "website_links",
+    "module_id": "module:dde8a511bc40",
+    "bundle": "web.assets_frontend",
+    "item_count": 4,
+    "path": "addons/website_links/__manifest__.py"
+  },
+  {
+    "id": "asset:cf819a772faa",
+    "module": "website_links",
+    "module_id": "module:dde8a511bc40",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_links/__manifest__.py"
+  },
+  {
+    "id": "asset:f6652e763ca0",
+    "module": "website_links",
+    "module_id": "module:dde8a511bc40",
+    "bundle": "website.assets_editor",
+    "item_count": 1,
+    "path": "addons/website_links/__manifest__.py"
+  },
+  {
+    "id": "asset:e70cfb097e43",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "im_livechat.assets_embed_core",
+    "item_count": 2,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:deddc09b0b6d",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "im_livechat.embed_assets_unit_tests_setup",
+    "item_count": 6,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:cbb637b8b88e",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "mail.assets_public",
+    "item_count": 1,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:3dd504a9581f",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "web.assets_backend",
+    "item_count": 2,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:680430441ca6",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:0859a0139f07",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:1ccc55293bb3",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:9c37af1eb361",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "website.assets_editor",
+    "item_count": 1,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:c5a746a0e8f6",
+    "module": "website_livechat",
+    "module_id": "module:8614d087cabd",
+    "bundle": "website.assets_wysiwyg",
+    "item_count": 1,
+    "path": "addons/website_livechat/__manifest__.py"
+  },
+  {
+    "id": "asset:00f0abe58a4d",
+    "module": "website_mail",
+    "module_id": "module:606a4c04a81f",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:a8705f842d66",
+    "module": "website_mail",
+    "module_id": "module:606a4c04a81f",
+    "bundle": "web.assets_inside_builder_iframe",
+    "item_count": 1,
+    "path": "addons/website_mail/__manifest__.py"
+  },
+  {
+    "id": "asset:c35186970d32",
+    "module": "website_mail_group",
+    "module_id": "module:e4337e1df169",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_mail_group/__manifest__.py"
+  },
+  {
+    "id": "asset:2af947ca181c",
+    "module": "website_mail_group",
+    "module_id": "module:e4337e1df169",
+    "bundle": "website.assets_inside_builder_iframe",
+    "item_count": 1,
+    "path": "addons/website_mail_group/__manifest__.py"
+  },
+  {
+    "id": "asset:0bd3a5e79939",
+    "module": "website_mail_group",
+    "module_id": "module:e4337e1df169",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_mail_group/__manifest__.py"
+  },
+  {
+    "id": "asset:b808459ddbd7",
+    "module": "website_mass_mailing",
+    "module_id": "module:1fadf180f6f7",
+    "bundle": "web.assets_frontend",
+    "item_count": 5,
+    "path": "addons/website_mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:816004c00d26",
+    "module": "website_mass_mailing",
+    "module_id": "module:1fadf180f6f7",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:e680e170cb31",
+    "module": "website_mass_mailing",
+    "module_id": "module:1fadf180f6f7",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/website_mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:acdebca921c2",
+    "module": "website_mass_mailing",
+    "module_id": "module:1fadf180f6f7",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 1,
+    "path": "addons/website_mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:9d48cba33246",
+    "module": "website_mass_mailing",
+    "module_id": "module:1fadf180f6f7",
+    "bundle": "website.assets_inside_builder_iframe",
+    "item_count": 1,
+    "path": "addons/website_mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:8a2b76093a24",
+    "module": "website_mass_mailing",
+    "module_id": "module:1fadf180f6f7",
+    "bundle": "website.website_builder_assets",
+    "item_count": 4,
+    "path": "addons/website_mass_mailing/__manifest__.py"
+  },
+  {
+    "id": "asset:38a410241555",
+    "module": "website_mass_mailing_sms",
+    "module_id": "module:d97ee89ba59a",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_mass_mailing_sms/__manifest__.py"
+  },
+  {
+    "id": "asset:4d03372e597d",
+    "module": "website_payment",
+    "module_id": "module:27d04c00e726",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/website_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:6cffc5e16959",
+    "module": "website_payment",
+    "module_id": "module:27d04c00e726",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:47072bf2c694",
+    "module": "website_payment",
+    "module_id": "module:27d04c00e726",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "addons/website_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:b78075b864f5",
+    "module": "website_payment",
+    "module_id": "module:27d04c00e726",
+    "bundle": "website.assets_inside_builder_iframe",
+    "item_count": 1,
+    "path": "addons/website_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:bbb50f7b2096",
+    "module": "website_payment",
+    "module_id": "module:27d04c00e726",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_payment/__manifest__.py"
+  },
+  {
+    "id": "asset:9b69a1aea7f3",
+    "module": "website_profile",
+    "module_id": "module:4e7ed32662a7",
+    "bundle": "web.assets_frontend",
+    "item_count": 6,
+    "path": "addons/website_profile/__manifest__.py"
+  },
+  {
+    "id": "asset:0a717c07ad9a",
+    "module": "website_profile",
+    "module_id": "module:4e7ed32662a7",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_profile/__manifest__.py"
+  },
+  {
+    "id": "asset:24270d0a9ae5",
+    "module": "website_profile",
+    "module_id": "module:4e7ed32662a7",
+    "bundle": "website.assets_inside_builder_iframe",
+    "item_count": 1,
+    "path": "addons/website_profile/__manifest__.py"
+  },
+  {
+    "id": "asset:09dbb9ef829d",
+    "module": "website_project",
+    "module_id": "module:dbea856cf5cf",
+    "bundle": "project.webclient",
+    "item_count": 3,
+    "path": "addons/website_project/__manifest__.py"
+  },
+  {
+    "id": "asset:b8c10856dc6f",
+    "module": "website_project",
+    "module_id": "module:dbea856cf5cf",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_project/__manifest__.py"
+  },
+  {
+    "id": "asset:9d984b86e41b",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "web._assets_primary_variables",
+    "item_count": 1,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:5bb866cd0fd5",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "web.assets_backend",
+    "item_count": 7,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:b3d3c3149210",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "web.assets_frontend",
+    "item_count": 46,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:9ed59a4c8ea1",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:6e6fbf2d105b",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:69446a0f7f67",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 6,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:d287dc8515b0",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "website.assets_editor",
+    "item_count": 3,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:68ce56cb4322",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "website.assets_inside_builder_iframe",
+    "item_count": 2,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:d6f23b25bc31",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "website.assets_wysiwyg",
+    "item_count": 2,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:fd4536cd2a65",
+    "module": "website_sale",
+    "module_id": "module:60e2190b0dc8",
+    "bundle": "website.website_builder_assets",
+    "item_count": 4,
+    "path": "addons/website_sale/__manifest__.py"
+  },
+  {
+    "id": "asset:7fb384f1b3ad",
+    "module": "website_sale_autocomplete",
+    "module_id": "module:33a5999a9e06",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/website_sale_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:6d1ee557de1c",
+    "module": "website_sale_autocomplete",
+    "module_id": "module:33a5999a9e06",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_sale_autocomplete/__manifest__.py"
+  },
+  {
+    "id": "asset:1fb1833f460e",
+    "module": "website_sale_collect",
+    "module_id": "module:480a26d548ec",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_sale_collect/__manifest__.py"
+  },
+  {
+    "id": "asset:10cae8b7983a",
+    "module": "website_sale_comparison",
+    "module_id": "module:e120bc56f682",
+    "bundle": "web.assets_frontend",
+    "item_count": 4,
+    "path": "addons/website_sale_comparison/__manifest__.py"
+  },
+  {
+    "id": "asset:9f64182b9243",
+    "module": "website_sale_comparison",
+    "module_id": "module:e120bc56f682",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_sale_comparison/__manifest__.py"
+  },
+  {
+    "id": "asset:cfdcfa2b8620",
+    "module": "website_sale_comparison",
+    "module_id": "module:e120bc56f682",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_sale_comparison/__manifest__.py"
+  },
+  {
+    "id": "asset:37bb6bf1b6fa",
+    "module": "website_sale_comparison_wishlist",
+    "module_id": "module:a977d5b7803d",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_sale_comparison_wishlist/__manifest__.py"
+  },
+  {
+    "id": "asset:105b31b5057b",
+    "module": "website_sale_loyalty",
+    "module_id": "module:e7ef6aeea4a7",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_sale_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:77656ae9f718",
+    "module": "website_sale_loyalty",
+    "module_id": "module:e7ef6aeea4a7",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_sale_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:ba2e633360ba",
+    "module": "website_sale_loyalty",
+    "module_id": "module:e7ef6aeea4a7",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_sale_loyalty/__manifest__.py"
+  },
+  {
+    "id": "asset:751949da3c49",
+    "module": "website_sale_mondialrelay",
+    "module_id": "module:d771a1816536",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_sale_mondialrelay/__manifest__.py"
+  },
+  {
+    "id": "asset:a5d7c1e16626",
+    "module": "website_sale_mrp",
+    "module_id": "module:c026c5c354c5",
+    "bundle": "web.assets_frontend",
+    "item_count": 1,
+    "path": "addons/website_sale_mrp/__manifest__.py"
+  },
+  {
+    "id": "asset:28deb98b5c79",
+    "module": "website_sale_mrp",
+    "module_id": "module:c026c5c354c5",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_sale_mrp/__manifest__.py"
+  },
+  {
+    "id": "asset:19cd0e836453",
+    "module": "website_sale_slides",
+    "module_id": "module:c408ebcc4b43",
+    "bundle": "web.assets_frontend",
+    "item_count": 2,
+    "path": "addons/website_sale_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:8a60ebe63947",
+    "module": "website_sale_slides",
+    "module_id": "module:c408ebcc4b43",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_sale_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:fafef337666a",
+    "module": "website_sale_slides",
+    "module_id": "module:c408ebcc4b43",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_sale_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:4441cb27dbbd",
+    "module": "website_sale_stock",
+    "module_id": "module:458552267c1b",
+    "bundle": "web.assets_frontend",
+    "item_count": 8,
+    "path": "addons/website_sale_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:f7c1af39edcb",
+    "module": "website_sale_stock",
+    "module_id": "module:458552267c1b",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "addons/website_sale_stock/__manifest__.py"
+  },
+  {
+    "id": "asset:e8114df04a0f",
+    "module": "website_sale_stock_wishlist",
+    "module_id": "module:519a1e08d3d4",
+    "bundle": "web.assets_frontend",
+    "item_count": 4,
+    "path": "addons/website_sale_stock_wishlist/__manifest__.py"
+  },
+  {
+    "id": "asset:079878ff356f",
+    "module": "website_sale_wishlist",
+    "module_id": "module:b802db52ea52",
+    "bundle": "web.assets_frontend",
+    "item_count": 3,
+    "path": "addons/website_sale_wishlist/__manifest__.py"
+  },
+  {
+    "id": "asset:a1cba7338649",
+    "module": "website_sale_wishlist",
+    "module_id": "module:b802db52ea52",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_sale_wishlist/__manifest__.py"
+  },
+  {
+    "id": "asset:7ab8ccf6ffa1",
+    "module": "website_sale_wishlist",
+    "module_id": "module:b802db52ea52",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_sale_wishlist/__manifest__.py"
+  },
+  {
+    "id": "asset:3e6172a10781",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "portal.assets_chatter",
+    "item_count": 1,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:8e4348e06217",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "web.assets_backend",
+    "item_count": 8,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:8ab1b97e9edc",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "web.assets_frontend",
+    "item_count": 18,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:49034003419e",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:97cb2a91cad7",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 2,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:4e12f162c739",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "web.assets_unit_tests_setup",
+    "item_count": 2,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:6f4d1bd68e1b",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "website.assets_editor",
+    "item_count": 1,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:4daceabbceaf",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:142179cb9524",
+    "module": "website_slides",
+    "module_id": "module:967d8233359a",
+    "bundle": "website_slides.slide_embed_assets",
+    "item_count": 60,
+    "path": "addons/website_slides/__manifest__.py"
+  },
+  {
+    "id": "asset:cec6ef7a91b9",
+    "module": "website_slides_forum",
+    "module_id": "module:fa8664c4934d",
+    "bundle": "website.website_builder_assets",
+    "item_count": 1,
+    "path": "addons/website_slides_forum/__manifest__.py"
+  },
+  {
+    "id": "asset:0b3d5044ccb6",
+    "module": "website_slides_survey",
+    "module_id": "module:60a5e3dc3827",
+    "bundle": "survey.survey_assets",
+    "item_count": 1,
+    "path": "addons/website_slides_survey/__manifest__.py"
+  },
+  {
+    "id": "asset:82f5e7f0b5e5",
+    "module": "website_slides_survey",
+    "module_id": "module:60a5e3dc3827",
+    "bundle": "web.assets_frontend",
+    "item_count": 4,
+    "path": "addons/website_slides_survey/__manifest__.py"
+  },
+  {
+    "id": "asset:fdceb13c6e34",
+    "module": "base",
+    "module_id": "module:29618744ad88",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "odoo/addons/base/__manifest__.py"
+  },
+  {
+    "id": "asset:512f399da575",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.broken_css",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:cfce4e3aa2e3",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.broken_xml",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:a6734e8be53a",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.bundle2",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:f62efb30cb48",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.bundle3",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:e6dc4d95b774",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.bundle4",
+    "item_count": 9,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:d19eae3abafc",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.file_not_found",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:b0ce8086e113",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.lazy_test_component",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:c996c0017e62",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.manifest1",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:e88d06a27277",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.manifest2",
+    "item_count": 2,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:1014d06fa1c2",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.manifest3",
+    "item_count": 2,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:15c1eb363a36",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.manifest4",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:28ff0ca7c5f0",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.manifest5",
+    "item_count": 4,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:7530211a2076",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.manifest6",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:67c2a28739e9",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.manifest_multi_module1",
+    "item_count": 0,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:fbbd460bf18d",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.multiple_broken_xml",
+    "item_count": 2,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:22e917da586c",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.multiple_same_name",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:0495d8f43c72",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "test_assetsbundle.wo_name",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:736b7701927e",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:7412d5000a58",
+    "module": "test_assetsbundle",
+    "module_id": "module:4a3a0f8a057d",
+    "bundle": "web.assets_unit_tests",
+    "item_count": 1,
+    "path": "odoo/addons/test_assetsbundle/__manifest__.py"
+  },
+  {
+    "id": "asset:d7782277335b",
+    "module": "test_main_flows",
+    "module_id": "module:4ddb8efad7ff",
+    "bundle": "web.assets_tests",
+    "item_count": 1,
+    "path": "odoo/addons/test_main_flows/__manifest__.py"
+  },
+  {
+    "id": "asset:0e65acf9545a",
+    "module": "test_orm",
+    "module_id": "module:2df3c47a0a61",
+    "bundle": "web.assets_tests",
+    "item_count": 2,
+    "path": "odoo/addons/test_orm/__manifest__.py"
+  },
+  {
+    "id": "asset:d3b251dee56f",
+    "module": "test_translation_import",
+    "module_id": "module:ce7f9b2b0844",
+    "bundle": "web.assets_backend",
+    "item_count": 1,
+    "path": "odoo/addons/test_translation_import/__manifest__.py"
+  }
+]

@@ -1,0 +1,42 @@
+# Report Surfaces
+
+- `report_asset_bundle`: `addons/account/__manifest__.py` via `web.report_assets_common`
+- `report_asset_bundle`: `addons/account/__manifest__.py` via `web.report_assets_pdf`
+- `report_template`: `addons/account/report/account_hash_integrity_templates.xml` calls web.external_layout, web.html_container
+- `report_template`: `addons/account/report/account_invoice_report_view.xml`
+- `report_stylesheet`: `addons/account/static/src/css/report_invoice.css`
+- `report_template`: `addons/account/views/report_invoice.xml` calls account.document_tax_totals, account.document_tax_totals_company_currency_template, account.report_invoice, account.report_invoice_document
+- `report_template`: `addons/account/views/report_payment_receipt_templates.xml` calls account.report_payment_receipt_document, web.external_layout, web.html_container
+- `report_template`: `addons/account/views/report_statement.xml` calls account.report_statement_internal_layout, web.html_container
+- `report_template`: `addons/account/views/report_templates.xml` calls account.report_invoice_document_preview, account.report_invoice_qr_code_preview, web.html_preview_container
+- `report_template`: `addons/account_edi_ubl_cii/report/account_edi_ubl_cii_report_templates.xml` calls account_edi_ubl_cii.report_invoice_document, web.html_container, {{ chosen_layout }}
+- `report_template`: `addons/account_test/report/accounting_assert_test_reports.xml`
+- `report_template`: `addons/account_test/report/report_account_test_templates.xml` calls web.html_container, web.internal_layout
+- `report_template`: `addons/crm/report/crm_activity_report_views.xml`
+- `report_template`: `addons/crm/report/crm_opportunity_report_views.xml`
+- `report_template`: `addons/delivery/report/ir_actions_report_templates.xml`
+- `report_asset_bundle`: `addons/event/__manifest__.py` via `web.report_assets_common`
+- `report_asset_bundle`: `addons/event/__manifest__.py` via `web.report_assets_pdf`
+- `report_template`: `addons/event/report/event_event_reports.xml`
+- `report_template`: `addons/event/report/event_event_templates.xml` calls event.event_report_full_page_ticket_layout, event.event_report_template_a6_badge, event.event_report_template_badge_card, event.event_report_template_foldable_badge
+- `report_template`: `addons/event/report/event_registration_report.xml` calls event.attendee_list, web.html_container, web.internal_layout
+- `report_stylesheet`: `addons/event/static/src/scss/event_full_page_ticket_report_pdf.scss`
+- `report_template`: `addons/event_sale/report/event_sale_report_views.xml`
+- `report_template`: `addons/hr/data/report_paperformat.xml`
+- `report_template`: `addons/hr/report/hr_employee_badge.xml` calls web.basic_layout
+- `report_asset_bundle`: `addons/hr_expense/__manifest__.py` via `web.report_assets_common`
+- `report_template`: `addons/hr_expense/report/hr_expense_report.xml` calls web.basic_layout, web.external_layout, web.html_container
+- `report_template`: `addons/hr_holidays/data/report_paperformat.xml`
+- `report_template`: `addons/hr_holidays/report/hr_holidays_reports.xml`
+- `report_template`: `addons/hr_holidays/report/hr_holidays_templates.xml` calls web.html_container, web.internal_layout
+- `report_template`: `addons/hr_holidays/report/hr_leave_employee_type_report.xml`
+- `report_template`: `addons/hr_holidays/report/hr_leave_report_calendar.xml`
+- `report_template`: `addons/hr_holidays/report/hr_leave_reports.xml`
+- `report_asset_bundle`: `addons/hr_skills/__manifest__.py` via `web.report_assets_pdf`
+- `report_template`: `addons/hr_skills/data/report_paperformat.xml`
+- `report_template`: `addons/hr_skills/report/hr_employee_certification_report_views.xml`
+- `report_template`: `addons/hr_skills/report/hr_employee_cv_report.xml`
+- `report_template`: `addons/hr_skills/report/hr_employee_skill_history_report_views.xml`
+- `report_template`: `addons/hr_skills/report/hr_employee_skill_report_views.xml`
+- `report_stylesheet`: `addons/hr_skills/static/src/scss/report_employee_cv.scss`
+- `report_template`: `addons/hr_timesheet/report/hr_timesheet_report_view.xml`
