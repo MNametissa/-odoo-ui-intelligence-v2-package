@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from typing import Any
 
 from .embedded_index import search_query_index
 
@@ -172,9 +173,9 @@ def responsive_change_ranking(registry: dict, profile: str | None = None) -> lis
     ]
 
 
-def answer_query(registry: dict, question: str) -> dict:
+def answer_query(registry: dict, question: str, index_root: Path | None = None) -> dict[str, Any]:
     lower = question.lower()
-    fallback_matches = search_query_index(Path(__file__).resolve().parents[1], question, limit=8)
+    fallback_matches = search_query_index(index_root or Path(__file__).resolve().parents[1], question, limit=8)
     family = infer_family_from_question(question)
     if "navbar" in lower and ("height" in lower or "hauteur" in lower):
         return {

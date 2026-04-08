@@ -1,41 +1,57 @@
 {
   "source_graph": {
-    "node_count": 14483,
-    "edge_count": 60536,
+    "node_count": 14737,
+    "edge_count": 78917,
     "kinds": {
       "application": 20,
-      "asset": 773,
+      "asset": 774,
       "change_surface": 8,
-      "component": 30,
+      "component": 35,
       "component_family": 9,
-      "js_entity": 5757,
-      "module": 638,
+      "js_entity": 5758,
+      "module": 639,
       "owl_component": 1087,
       "pattern": 9,
-      "template": 2354,
-      "trap": 121,
+      "report_surface": 240,
+      "template": 2361,
+      "trap": 120,
       "view": 3677
     }
   },
   "semantic_anatomy": {
-    "count": 8,
+    "count": 16,
     "surface_names": [
+      "shell.webclient",
       "shell.navbar",
+      "shell.action_container",
+      "shell.main_components_container",
       "shell.control_panel",
+      "search.search_view",
+      "search.breadcrumbs",
       "form.sheet",
       "form.header",
       "dialog.modal",
       "list.view",
       "kanban.card",
+      "website.layout",
+      "portal.layout",
+      "pos.navbar",
       "report.layout"
-    ]
+    ],
+    "scope_counts": {
+      "backend": 12,
+      "portal": 1,
+      "pos": 1,
+      "report": 1,
+      "website": 1
+    }
   },
   "token_bridge": {
-    "candidate_token_count": 12,
-    "risky_hardcode_count": 0
+    "candidate_token_count": 162,
+    "risky_hardcode_count": 25
   },
   "state_parity": {
-    "ok": 1,
+    "ok": 35,
     "with_gaps": 0,
     "high_severity": 0
   }

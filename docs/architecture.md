@@ -10,10 +10,12 @@ The package is organized as a source-grounded analysis pipeline:
 
 Current scan metadata:
 
-- Source root: `/home/mnametissa/development/tools/ui_registry/odoo-19.0`
+- Source root: `/home/mnametissa/ERP/odoo19c_v2_patch`
+- Source reference: `not available`
 - Comparative root: `/home/mnametissa/development/tools/odoo_registry/external/ui-ux-pro-max-skill`
-- Modules scanned: 638
-- Files scanned: 20421
+- Comparative reference: `506d923`
+- Modules scanned: 639
+- Files scanned: 20426
 - Resolved metrics: 59
 - UI/UX Pro Max references indexed: 231
 

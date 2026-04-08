@@ -3759,6 +3759,23 @@
     "severity": "medium"
   },
   {
+    "id": "override:d78cbb2655b0",
+    "kind": "asset_bundle_extension",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/__manifest__.py",
+    "target": "web.assets_backend",
+    "severity": "medium"
+  },
+  {
+    "id": "override:fa8981779aa9",
+    "kind": "css_important",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "target": "!important",
+    "severity": "medium",
+    "count": 3
+  },
+  {
     "id": "override:d79a6d3a0ef6",
     "kind": "asset_bundle_extension",
     "module": "onboarding",
@@ -27363,6 +27380,14 @@
     "severity": "high"
   },
   {
+    "id": "override:d93dbece9120",
+    "kind": "js_patch",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/static/src/js/webclient_shell_proof.js",
+    "target": "module",
+    "severity": "high"
+  },
+  {
     "id": "override:3561b6f68c2a",
     "kind": "js_patch",
     "module": "payment_adyen",
@@ -30603,7 +30628,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:60ba96a79a8b",
+    "id": "override:b2653d995499",
     "kind": "template_inherit",
     "module": "calendar",
     "path": "addons/calendar/static/src/activity/activity_list_popover_item_patch.xml",
@@ -30611,7 +30636,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:015c39aba42c",
+    "id": "override:a57d25c85c3f",
     "kind": "template_inherit",
     "module": "calendar",
     "path": "addons/calendar/static/src/activity/activity_menu_patch.xml",
@@ -30619,7 +30644,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:4b0824a6bacb",
+    "id": "override:5e41c9dbf34d",
     "kind": "template_inherit",
     "module": "calendar",
     "path": "addons/calendar/static/src/activity/activity_patch.xml",
@@ -30691,7 +30716,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:a9762505b102",
+    "id": "override:85e16849ee2d",
     "kind": "template_inherit",
     "module": "cloud_storage",
     "path": "addons/cloud_storage/static/src/chatter/web_portal/chatter_patch.xml",
@@ -30699,7 +30724,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:5aa4216630d1",
+    "id": "override:03075c056bcc",
     "kind": "template_inherit",
     "module": "cloud_storage",
     "path": "addons/cloud_storage/static/src/core/common/composer_patch.xml",
@@ -30723,7 +30748,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:63b0f74f41ad",
+    "id": "override:147625304e56",
     "kind": "template_inherit",
     "module": "crm_livechat",
     "path": "addons/crm_livechat/static/src/core/web/livechat_channel_info_list_patch.xml",
@@ -30755,7 +30780,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:aa8dd972e3e2",
+    "id": "override:3ed1a31699b7",
     "kind": "template_inherit",
     "module": "event_sale",
     "path": "addons/event_sale/static/src/client_action/event_registration_summary_dialog.xml",
@@ -30763,7 +30788,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:7e5ba11de9ca",
+    "id": "override:4a9a59908693",
     "kind": "template_inherit",
     "module": "event_sms",
     "path": "addons/event_sms/static/src/template_reference_field/field_event_mail_template_reference.xml",
@@ -30899,7 +30924,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:18f1c49e7d72",
+    "id": "override:4b08a63fce0a",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/avatar_card_popover_patch.xml",
@@ -30907,7 +30932,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:82d96dc71b13",
+    "id": "override:91980231e1dc",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/avatar_card_resource_popover.xml",
@@ -30923,7 +30948,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:b9316c2e434f",
+    "id": "override:73c435ae13d2",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/core/common/composer_patch.xml",
@@ -30931,7 +30956,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:151ac54ae4f9",
+    "id": "override:6d0504f88311",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/discuss/core/common/channel_member_list_patch.xml",
@@ -30939,7 +30964,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:1e04ccf511cb",
+    "id": "override:a6319cdb3d35",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/discuss/core/public_web/discuss_command_palette_patch.xml",
@@ -30947,7 +30972,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:5e799ec57d74",
+    "id": "override:f58ce3aeb17c",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/discuss/core/public_web/discuss_sidebar_categories_patch.xml",
@@ -30955,7 +30980,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:ca7f6120671c",
+    "id": "override:c7dafe4a5581",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/im_status_patch.xml",
@@ -30963,7 +30988,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:b37a3bdba6c0",
+    "id": "override:1535d64b24b7",
     "kind": "template_inherit",
     "module": "hr_holidays",
     "path": "addons/hr_holidays/static/src/thread_patch.xml",
@@ -31075,7 +31100,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:00692878dd61",
+    "id": "override:7195d453685c",
     "kind": "template_inherit",
     "module": "hr_homeworking",
     "path": "addons/hr_homeworking/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml",
@@ -31083,7 +31108,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:506ff090f70e",
+    "id": "override:ca9a0ea77248",
     "kind": "template_inherit",
     "module": "hr_homeworking",
     "path": "addons/hr_homeworking/static/src/im_status_patch.xml",
@@ -31091,7 +31116,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:2133a8356056",
+    "id": "override:b2aed6b03222",
     "kind": "template_inherit",
     "module": "hr_homeworking",
     "path": "addons/hr_homeworking/static/src/im_status_patch.xml",
@@ -31163,7 +31188,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:16a9d207b0e4",
+    "id": "override:616ff3d1157c",
     "kind": "template_inherit",
     "module": "hr_skills",
     "path": "addons/hr_skills/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml",
@@ -31219,7 +31244,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:865d45c85a0e",
+    "id": "override:65da0701974b",
     "kind": "template_inherit",
     "module": "hr_skills_slides",
     "path": "addons/hr_skills_slides/static/src/fields/resume_one2many/resume_one2many.xml",
@@ -31291,7 +31316,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:397d7d98c4eb",
+    "id": "override:4de7998f3cf0",
     "kind": "template_inherit",
     "module": "html_editor",
     "path": "addons/html_editor/static/src/fields/property_value.xml",
@@ -31339,7 +31364,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:861825499420",
+    "id": "override:d92cc679238b",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/common/chat_window_patch.xml",
@@ -31347,7 +31372,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:d4ca2c3e3356",
+    "id": "override:c140d6d31c81",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/common/thread_patch.xml",
@@ -31355,7 +31380,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:70e07400509b",
+    "id": "override:523629dce605",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/public_web/discuss_content_patch.xml",
@@ -31363,7 +31388,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:70f8a1e40002",
+    "id": "override:c52043af3ac5",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/public_web/discuss_sidebar_categories_patch.xml",
@@ -31371,7 +31396,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:cef40470f041",
+    "id": "override:42c92b3f57ff",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/public_web/discuss_sidebar_categories_patch.xml",
@@ -31379,7 +31404,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:203b453efb22",
+    "id": "override:a9515a0fd54f",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/public_web/discuss_sidebar_channel_actions_patch.xml",
@@ -31387,7 +31412,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:f5293ceff756",
+    "id": "override:871d4227432a",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/web/channel_invitation_patch.xml",
@@ -31395,7 +31420,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:ada8da8b2eb1",
+    "id": "override:c0dbb7037486",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/web/channel_member_list_patch.xml",
@@ -31403,7 +31428,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:88465973176b",
+    "id": "override:ab2c1f7f8cbb",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/web/chat_bubble_patch.xml",
@@ -31411,7 +31436,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:3ef6221d324a",
+    "id": "override:01560f8f3d8a",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/web/chat_window_patch.xml",
@@ -31427,7 +31452,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:443b1ae57ebe",
+    "id": "override:7204e847232d",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/web/discuss_sidebar_patch.xml",
@@ -31435,7 +31460,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:8afc15946889",
+    "id": "override:42d2fb37cda9",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/core/web/notification_item_patch.xml",
@@ -31443,7 +31468,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:f5b2db698132",
+    "id": "override:1fe1c8336a16",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/embed/common/chat_hub_patch.xml",
@@ -31451,7 +31476,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:8789a50bb86f",
+    "id": "override:c30dbcbd93a9",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/embed/common/chat_window_patch.xml",
@@ -31459,7 +31484,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:dece5e1d4bde",
+    "id": "override:454b05d5e156",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/embed/common/message_patch.xml",
@@ -31467,7 +31492,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:9a2761425227",
+    "id": "override:c109cfd909b7",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/embed/common/notification_message_patch.xml",
@@ -31475,7 +31500,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:9c797fe5ec48",
+    "id": "override:ab2033694bce",
     "kind": "template_inherit",
     "module": "im_livechat",
     "path": "addons/im_livechat/static/src/embed/common/thread_patch.xml",
@@ -31491,7 +31516,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:98a2b02c6eb2",
+    "id": "override:a0b65d727973",
     "kind": "template_inherit",
     "module": "l10n_ae_pos",
     "path": "addons/l10n_ae_pos/static/src/overrides/screens/receipt_screen/receipt/order_receipt.xml",
@@ -31531,7 +31556,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:02ce6fc05aca",
+    "id": "override:f5c33f285f10",
     "kind": "template_inherit",
     "module": "l10n_fr_pos_cert",
     "path": "addons/l10n_fr_pos_cert/static/src/xml/OrderReceipt.xml",
@@ -31547,7 +31572,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:3d42a99739d1",
+    "id": "override:1bdb95f4c3b2",
     "kind": "template_inherit",
     "module": "l10n_gcc_pos",
     "path": "addons/l10n_gcc_pos/static/src/app/screens/receipt_screen/receipt/order_receipt.xml",
@@ -31555,7 +31580,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:c79c108a7b88",
+    "id": "override:0391118a1c54",
     "kind": "template_inherit",
     "module": "l10n_gcc_pos",
     "path": "addons/l10n_gcc_pos/static/src/app/screens/receipt_screen/receipt/order_receipt.xml",
@@ -31563,7 +31588,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:2cd196ada8f6",
+    "id": "override:e98c06711d02",
     "kind": "template_inherit",
     "module": "l10n_in_hr_holidays",
     "path": "addons/l10n_in_hr_holidays/static/src/views/calendar/side_panel/calendar_side_panel.xml",
@@ -31627,7 +31652,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:5ac835791a39",
+    "id": "override:da7317e9d5be",
     "kind": "template_inherit",
     "module": "l10n_sa_pos",
     "path": "addons/l10n_sa_pos/static/src/overrides/components/order_receipt/order_receipt.xml",
@@ -31635,7 +31660,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:28e829a3f410",
+    "id": "override:6ac8808c8de0",
     "kind": "template_inherit",
     "module": "l10n_sa_pos",
     "path": "addons/l10n_sa_pos/static/src/overrides/components/order_receipt/order_receipt.xml",
@@ -31691,7 +31716,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:49c6c248e5f9",
+    "id": "override:f38daaf0bac8",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/chatter/web/form_controller.xml",
@@ -31707,7 +31732,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:6b235a8c06d0",
+    "id": "override:96293c1a856b",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/core/web/discuss_patch.xml",
@@ -31731,7 +31756,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:8de1eacfcb2e",
+    "id": "override:f43050374955",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/core/web/messaging_menu_patch.xml",
@@ -31739,7 +31764,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:d0009077fec8",
+    "id": "override:a9e984459767",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/core/web/messaging_menu_patch.xml",
@@ -31755,7 +31780,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:6af29aa432fa",
+    "id": "override:0c494d15103f",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/core/web/thread_patch.xml",
@@ -31763,7 +31788,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:3a8c31776b0d",
+    "id": "override:1c9d752f3701",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/call/common/chat_window_patch.xml",
@@ -31771,7 +31796,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:70e3baa144f9",
+    "id": "override:5b5f7ba0f6a4",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/call/public_web/discuss_sidebar_categories_patch.xml",
@@ -31779,7 +31804,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:ad560f65fb0a",
+    "id": "override:eca6f532d239",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/common/message_patch.xml",
@@ -31787,7 +31812,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:234a51da4d1e",
+    "id": "override:29adac1d53c7",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/common/thread_patch.xml",
@@ -31795,7 +31820,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:10bb5de496cd",
+    "id": "override:438e83ef77c9",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/public/discuss_client_action_patch.xml",
@@ -31803,7 +31828,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:6e6d627161ec",
+    "id": "override:ae020a28f9f0",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/public_web/discuss_content_patch.xml",
@@ -31811,7 +31836,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:b9fd38a35594",
+    "id": "override:5453129a75c0",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/public_web/message_patch.xml",
@@ -31819,7 +31844,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:be39348fa308",
+    "id": "override:b889d4fd80b3",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/web/burger_menu_patch.xml",
@@ -31827,7 +31852,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:567cbbaaa534",
+    "id": "override:85095005ae36",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/web/messaging_menu_patch.xml",
@@ -31835,7 +31860,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:657423f54c52",
+    "id": "override:72ed009629ea",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/core/web/user_menu_patch.xml",
@@ -31843,7 +31868,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:10bdebdeb204",
+    "id": "override:9f09e8737523",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/typing/common/composer_patch.xml",
@@ -31851,7 +31876,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:720b63415f34",
+    "id": "override:baeb904cde92",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/typing/common/thread_icon_patch.xml",
@@ -31859,7 +31884,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:4683bad29419",
+    "id": "override:82e982a048ea",
     "kind": "template_inherit",
     "module": "mail",
     "path": "addons/mail/static/src/discuss/voice_message/common/attachment_list_patch.xml",
@@ -32099,6 +32124,46 @@
     "severity": "medium"
   },
   {
+    "id": "override:569581e842ad",
+    "kind": "template_inherit",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/static/src/xml/shell_proof.xml",
+    "target": "web.ActionContainer",
+    "severity": "medium"
+  },
+  {
+    "id": "override:6408a2f3280e",
+    "kind": "template_inherit",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/static/src/xml/shell_proof.xml",
+    "target": "web.Breadcrumbs",
+    "severity": "medium"
+  },
+  {
+    "id": "override:b538c2f8d63b",
+    "kind": "template_inherit",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/static/src/xml/shell_proof.xml",
+    "target": "web.ControlPanel",
+    "severity": "medium"
+  },
+  {
+    "id": "override:6e44239ebcf1",
+    "kind": "template_inherit",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/static/src/xml/shell_proof.xml",
+    "target": "web.NavBar",
+    "severity": "medium"
+  },
+  {
+    "id": "override:4548b2ede7fe",
+    "kind": "template_inherit",
+    "module": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof/static/src/xml/shell_proof.xml",
+    "target": "web.WebClient",
+    "severity": "medium"
+  },
+  {
     "id": "override:18d7634bfacb",
     "kind": "template_inherit",
     "module": "partner_autocomplete",
@@ -32171,7 +32236,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:6173621ce346",
+    "id": "override:064a12f7ad24",
     "kind": "template_inherit",
     "module": "portal",
     "path": "addons/portal/static/src/chatter/core/message_patch.xml",
@@ -32187,7 +32252,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:e04ac4dd8e62",
+    "id": "override:5f61907bea48",
     "kind": "template_inherit",
     "module": "portal_rating",
     "path": "addons/portal_rating/static/src/chatter/frontend/composer_patch.xml",
@@ -32195,7 +32260,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:7ad32f7a1a81",
+    "id": "override:e7cf39520158",
     "kind": "template_inherit",
     "module": "portal_rating",
     "path": "addons/portal_rating/static/src/chatter/frontend/message_patch.xml",
@@ -32203,7 +32268,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:c79336815914",
+    "id": "override:9611c7ba08a9",
     "kind": "template_inherit",
     "module": "portal_rating",
     "path": "addons/portal_rating/static/src/chatter/frontend/portal_chatter_patch.xml",
@@ -32211,7 +32276,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:5ea1974d0e16",
+    "id": "override:9b011013a975",
     "kind": "template_inherit",
     "module": "portal_rating",
     "path": "addons/portal_rating/static/src/xml/portal_chatter.xml",
@@ -32251,7 +32316,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:5f25476a7f29",
+    "id": "override:a1ea6e833afa",
     "kind": "template_inherit",
     "module": "pos_glory_cash",
     "path": "addons/pos_glory_cash/static/src/app/screens/payment_screen/payment_lines/payment_lines.xml",
@@ -32259,7 +32324,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:b5599f547ab9",
+    "id": "override:792c0aa0b417",
     "kind": "template_inherit",
     "module": "pos_glory_cash",
     "path": "addons/pos_glory_cash/static/src/app/screens/receipt_screen/receipt/order_receipt.xml",
@@ -32339,7 +32404,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:8c71ef5dba93",
+    "id": "override:aab344a8ee1d",
     "kind": "template_inherit",
     "module": "pos_loyalty",
     "path": "addons/pos_loyalty/static/src/portal/loyalty_card_dialog.xml",
@@ -32659,7 +32724,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:f1d997d70090",
+    "id": "override:82b67b4687cc",
     "kind": "template_inherit",
     "module": "project",
     "path": "addons/project/static/src/project_sharing/chatter/portal_chatter_patch.xml",
@@ -32819,7 +32884,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:f8d85127aa9c",
+    "id": "override:d2b50ee92101",
     "kind": "template_inherit",
     "module": "purchase",
     "path": "addons/purchase/static/src/components/tax_totals/tax_totals.xml",
@@ -32907,7 +32972,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:d2e106b56fcc",
+    "id": "override:a4ff4bd73a4c",
     "kind": "template_inherit",
     "module": "rating",
     "path": "addons/rating/static/src/core/web/messaging_menu_patch.xml",
@@ -32915,7 +32980,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:da012c8e9d4b",
+    "id": "override:87d6a033cbe9",
     "kind": "template_inherit",
     "module": "rating",
     "path": "addons/rating/static/src/core/web/notification_item_patch.xml",
@@ -33019,7 +33084,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:4ee31e81759e",
+    "id": "override:b69ebf1e570c",
     "kind": "template_inherit",
     "module": "sale_project",
     "path": "addons/sale_project/static/src/components/project_right_side_panel/components/project_milestone.xml",
@@ -33059,7 +33124,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:09b7384d0813",
+    "id": "override:e64c82cc3653",
     "kind": "template_inherit",
     "module": "sms",
     "path": "addons/sms/static/src/components/phone_field/phone_field.xml",
@@ -33067,7 +33132,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:b1bd2d485878",
+    "id": "override:d93a5b1e8fdb",
     "kind": "template_inherit",
     "module": "sms",
     "path": "addons/sms/static/src/components/phone_field/phone_field.xml",
@@ -33243,7 +33308,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:191814c11b38",
+    "id": "override:02ca477b6dc0",
     "kind": "template_inherit",
     "module": "transifex",
     "path": "addons/transifex/static/src/views/fields/translation_dialog.xml",
@@ -33467,7 +33532,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:c7e07738ea2f",
+    "id": "override:ad998bf9cc68",
     "kind": "template_inherit",
     "module": "web_unsplash",
     "path": "addons/web_unsplash/static/src/media_dialog/media_dialog.xml",
@@ -33475,7 +33540,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:e9c835c8fe8b",
+    "id": "override:3aaa1ddf8c9f",
     "kind": "template_inherit",
     "module": "web_unsplash",
     "path": "addons/web_unsplash/static/src/media_dialog/media_dialog.xml",
@@ -33483,7 +33548,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:c35d4867fb9c",
+    "id": "override:16b2241318fb",
     "kind": "template_inherit",
     "module": "web_unsplash",
     "path": "addons/web_unsplash/static/src/media_dialog/media_dialog.xml",
@@ -33491,7 +33556,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:184c3adfce0b",
+    "id": "override:1b1eb964e6f0",
     "kind": "template_inherit",
     "module": "web_unsplash",
     "path": "addons/web_unsplash/static/src/media_dialog/media_dialog.xml",
@@ -33531,7 +33596,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:9d3d71809dd1",
+    "id": "override:5617e0143dc1",
     "kind": "template_inherit",
     "module": "website",
     "path": "addons/website/static/src/builder/plugins/image/image_tool_option.xml",
@@ -33603,7 +33668,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:fd2dd0858cbf",
+    "id": "override:9af1615f785b",
     "kind": "template_inherit",
     "module": "website",
     "path": "addons/website/static/src/components/navbar/navbar.xml",
@@ -33659,7 +33724,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:f75b43286742",
+    "id": "override:693b52ba4860",
     "kind": "template_inherit",
     "module": "website_blog",
     "path": "addons/website_blog/static/src/website_builder/blog_searchbar_option.xml",
@@ -33675,7 +33740,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:014cccbd0115",
+    "id": "override:f16555f4e174",
     "kind": "template_inherit",
     "module": "website_event",
     "path": "addons/website_event/static/src/snippets/s_searchbar/000.xml",
@@ -33691,7 +33756,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:6c96fc33dfe8",
+    "id": "override:f3d14db95fe5",
     "kind": "template_inherit",
     "module": "website_event",
     "path": "addons/website_event/static/src/website_builder/event_searchbar_option.xml",
@@ -33699,7 +33764,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:2497b6b49ea4",
+    "id": "override:9dba43046813",
     "kind": "template_inherit",
     "module": "website_event_track",
     "path": "addons/website_event_track/static/src/snippets/s_searchbar/000.xml",
@@ -33707,7 +33772,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:2c27fe520081",
+    "id": "override:ebe08c41a9cb",
     "kind": "template_inherit",
     "module": "website_event_track_live_quiz",
     "path": "addons/website_event_track_live_quiz/static/src/xml/website_event_track_live_templates.xml",
@@ -33715,7 +33780,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:b84bff6e3e6d",
+    "id": "override:bdb0c4df950e",
     "kind": "template_inherit",
     "module": "website_event_track_live_quiz",
     "path": "addons/website_event_track_live_quiz/static/src/xml/website_event_track_quiz_templates.xml",
@@ -33731,7 +33796,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:fa1f65f1495c",
+    "id": "override:aff04e49bd9b",
     "kind": "template_inherit",
     "module": "website_forum",
     "path": "addons/website_forum/static/src/website_builder/forum_searchbar_option.xml",
@@ -33747,7 +33812,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:2227c7e06c9a",
+    "id": "override:94008139b4b9",
     "kind": "template_inherit",
     "module": "website_hr_recruitment",
     "path": "addons/website_hr_recruitment/static/src/website_builder/website_hr_recruitment_searchbar_option.xml",
@@ -33755,7 +33820,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:8160cfe2c1c4",
+    "id": "override:3d58cf312ca8",
     "kind": "template_inherit",
     "module": "website_livechat",
     "path": "addons/website_livechat/static/src/web/livechat_channel_info_list_patch.xml",
@@ -33763,7 +33828,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:94b0b34024c4",
+    "id": "override:a06062144258",
     "kind": "template_inherit",
     "module": "website_mass_mailing_sms",
     "path": "addons/website_mass_mailing_sms/static/src/website_builder/newsletter_layout_option.xml",
@@ -33771,7 +33836,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:7e15a9037071",
+    "id": "override:9e74e7990188",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/js/combo_configurator_dialog/combo_configurator_dialog.xml",
@@ -33795,7 +33860,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:5045b84064a3",
+    "id": "override:8759dbb02949",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/js/product_configurator_dialog/product_configurator_dialog.xml",
@@ -33803,7 +33868,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:1569286202ac",
+    "id": "override:3681ed966935",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/js/product_list/product_list.xml",
@@ -33811,7 +33876,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:52fc96ff7b0a",
+    "id": "override:58f785ec1911",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/js/product_template_attribute_line/product_template_attribute_line.xml",
@@ -33819,7 +33884,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:c1e80dd1afe5",
+    "id": "override:6cdb54771b3d",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/js/product_template_attribute_line/product_template_attribute_line.xml",
@@ -33827,7 +33892,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:9bfa2cf37a16",
+    "id": "override:eba866470aaa",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/js/quantity_buttons/quantity_buttons.xml",
@@ -33851,7 +33916,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:91e41f99b4c8",
+    "id": "override:48c9a596e9e6",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/website_builder/footer_option.xml",
@@ -33859,7 +33924,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:03de4c51460a",
+    "id": "override:329a54bfd4cf",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/website_builder/mega_menu_option.xml",
@@ -33867,7 +33932,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:88b1c4bb6855",
+    "id": "override:907fc555e389",
     "kind": "template_inherit",
     "module": "website_sale",
     "path": "addons/website_sale/static/src/website_builder/products_searchbar_option.xml",
@@ -33875,7 +33940,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:c4865e81d494",
+    "id": "override:c2364e9ad8c5",
     "kind": "template_inherit",
     "module": "website_sale_collect",
     "path": "addons/website_sale_collect/static/src/js/location_selector/location/location.xml",
@@ -33883,7 +33948,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:fdc2970178ed",
+    "id": "override:044afa17adcc",
     "kind": "template_inherit",
     "module": "website_sale_collect",
     "path": "addons/website_sale_collect/static/src/js/location_selector/location_selector_dialog/location_selector_dialog.xml",
@@ -33891,7 +33956,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:f5a546d9d48e",
+    "id": "override:7afd910efb6e",
     "kind": "template_inherit",
     "module": "website_sale_collect",
     "path": "addons/website_sale_collect/static/src/js/location_selector/map_container/map_container.xml",
@@ -33899,7 +33964,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:ddd08b2f9025",
+    "id": "override:419aec4b3409",
     "kind": "template_inherit",
     "module": "website_sale_collect",
     "path": "addons/website_sale_collect/static/src/xml/product_availability.xml",
@@ -33923,7 +33988,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:9ee1d4dde812",
+    "id": "override:b885cf5b2c86",
     "kind": "template_inherit",
     "module": "website_sale_loyalty",
     "path": "addons/website_sale_loyalty/static/src/js/portal_loyalty_card.xml",
@@ -33931,7 +33996,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:561742de83d7",
+    "id": "override:9843a682a08c",
     "kind": "template_inherit",
     "module": "website_sale_slides",
     "path": "addons/website_sale_slides/static/src/xml/slide_course_join.xml",
@@ -33939,7 +34004,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:89990977bdf5",
+    "id": "override:89c0a5b4e4a9",
     "kind": "template_inherit",
     "module": "website_sale_slides",
     "path": "addons/website_sale_slides/static/src/xml/website_sale_slides_quiz.xml",
@@ -33947,7 +34012,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:074a0606b2ca",
+    "id": "override:bf7bfce4e02c",
     "kind": "template_inherit",
     "module": "website_sale_slides",
     "path": "addons/website_sale_slides/static/src/xml/website_slides_unsubscribe.xml",
@@ -33955,7 +34020,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:fcb5cb8b43bc",
+    "id": "override:cc67c412b39a",
     "kind": "template_inherit",
     "module": "website_sale_stock",
     "path": "addons/website_sale_stock/static/src/js/combo_configurator_dialog/combo_configurator_dialog.xml",
@@ -33971,7 +34036,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:74b2f6fef3d5",
+    "id": "override:efb9d57c746f",
     "kind": "template_inherit",
     "module": "website_sale_stock",
     "path": "addons/website_sale_stock/static/src/js/product_card/product_card.xml",
@@ -33979,7 +34044,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:790b1cf29fd9",
+    "id": "override:e4a9b094c2b3",
     "kind": "template_inherit",
     "module": "website_sale_stock",
     "path": "addons/website_sale_stock/static/src/js/product_configurator_dialog/product_configurator_dialog.xml",
@@ -34027,7 +34092,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:2be1f40705d5",
+    "id": "override:e80ece4d051f",
     "kind": "template_inherit",
     "module": "website_slides",
     "path": "addons/website_slides/static/src/activity/activity_patch.xml",
@@ -34051,7 +34116,7 @@
     "severity": "medium"
   },
   {
-    "id": "override:a098990407fe",
+    "id": "override:03a30688a713",
     "kind": "template_inherit",
     "module": "website_slides",
     "path": "addons/website_slides/static/src/website_builder/slides_searchbar_option.xml",

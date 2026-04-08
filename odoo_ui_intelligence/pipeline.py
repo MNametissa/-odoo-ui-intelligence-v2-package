@@ -3,6 +3,8 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from pathlib import Path
 import json
+import re
+import subprocess
 
 from .analyzers import (
     application_mapper,
@@ -122,6 +124,32 @@ def _write_registry(root: Path, registry: dict) -> None:
         },
     )
     write_json(root / "artifacts" / "execution-summary.json", registry["meta"])
+    write_json(root / "artifacts" / "source-roots.json", registry["meta"].get("source_reference", {}))
+
+
+def _git_commit(path: Path | None) -> str | None:
+    if not path or not path.exists():
+        return None
+    try:
+        result = subprocess.run(
+            ["git", "-C", str(path), "rev-parse", "--short", "HEAD"],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+    except Exception:
+        return None
+    return result.stdout.strip() or None
+
+
+def _detect_odoo_series(source_root: Path) -> str | None:
+    release_path = source_root / "odoo" / "release.py"
+    if not release_path.exists():
+        return None
+    match = re.search(r"version_info\s*=\s*\((\d+),\s*(\d+),", read_text(release_path))
+    if not match:
+        return None
+    return f"{match.group(1)}.{match.group(2)}"
 
 
 def write_registry_outputs(root: Path, registry: dict) -> dict:
@@ -215,6 +243,13 @@ def run_scan(
             "generated_at": datetime.now(timezone.utc).isoformat(),
             "source_root": str(source_root),
             "comparative_root": str(comparative_root) if comparative_root else None,
+            "source_reference": {
+                "odoo_root": str(source_root),
+                "odoo_series": _detect_odoo_series(source_root),
+                "odoo_git_commit": _git_commit(source_root),
+                "comparative_root": str(comparative_root) if comparative_root else None,
+                "comparative_git_commit": _git_commit(comparative_root) if comparative_root else None,
+            },
             "module_filter": module_filter,
             "layer_counts": cartography["summary"]["layer_counts"],
             "coverage_detail": coverage_data["coverage"],

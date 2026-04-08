@@ -104,6 +104,24 @@ SURFACE_SELECTOR_SETS = {
         ".page",
         ".article",
     ],
+    "secondary_shell": [
+        ".o_v2_shell_sidebar",
+        ".o_v2_shell_proof_button",
+        ".o_v2_shell_main_components_container",
+        ".o_notification_manager",
+        ".o_notification",
+        ".o_notification_close",
+        ".o-overlay-container",
+        ".o-overlay-item",
+        ".o_dialog",
+        ".modal",
+        ".modal-dialog",
+        ".modal-content",
+        ".modal-header",
+        ".modal-footer",
+        ".o_searchview_dropdown_toggler",
+        ".o_search_bar_menu",
+    ],
 }
 
 DEFAULT_ODOO_SELECTORS = list(dict.fromkeys(SURFACE_SELECTOR_SETS["shell"]))
@@ -171,6 +189,24 @@ JS_VISIBLE_NAV = """
       classes: el.className,
       text: (el.textContent || '').trim().slice(0, 120),
   }))
+"""
+
+JS_ACTIVE_ELEMENT = """
+() => {
+    const el = document.activeElement;
+    if (!el) {
+        return null;
+    }
+    return {
+        tag: el.tagName,
+        id: el.id || "",
+        classes: el.className || "",
+        name: el.getAttribute("name") || "",
+        role: el.getAttribute("role") || "",
+        ariaLabel: el.getAttribute("aria-label") || "",
+        text: (el.textContent || "").trim().slice(0, 120),
+    };
+}
 """
 
 
@@ -508,6 +544,7 @@ def _capture_odoo_session(
         "final_url": page.url,
         "selectors": results,
         "visible_nav_nodes": page.evaluate(JS_VISIBLE_NAV),
+        "active_element": page.evaluate(JS_ACTIVE_ELEMENT),
         "apps_menu_opened_by": opened_selector,
         "surface_sets": surface_sets or ["shell"],
         "path_hint": target_url,

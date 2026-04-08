@@ -134,6 +134,7 @@
     "inline_style_count": 0,
     "template_calls": [
       "account_edi_ubl_cii.report_invoice_document",
+      "web.external_layout",
       "web.html_container",
       "{{ chosen_layout }}"
     ]
@@ -695,6 +696,7 @@
     "template_calls": [
       "l10n_br_sales.document_tax_totals_brazil",
       "l10n_br_sales.report_saleorder_document_brazil",
+      "sale.document_tax_totals",
       "sale.report_saleorder_document"
     ]
   },
@@ -771,6 +773,7 @@
     "inline_style_count": 0,
     "template_calls": [
       "account.document_tax_totals",
+      "account.report_invoice_document",
       "l10n_cl.custom_footer",
       "l10n_cl.informations",
       "l10n_cl.report_invoice_document"
@@ -1130,6 +1133,7 @@
     "asset_paths": [],
     "inline_style_count": 0,
     "template_calls": [
+      "account.document_tax_totals",
       "account.report_invoice_document",
       "l10n_hu_edi.report_invoice_document"
     ]
@@ -2567,6 +2571,7 @@
     "inline_style_count": 0,
     "template_calls": [
       "stock.assets_stock_print_report",
+      "stock.report_stock_body_print",
       "web.html_container"
     ]
   },

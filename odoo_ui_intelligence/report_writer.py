@@ -96,7 +96,9 @@ The package is organized as a source-grounded analysis pipeline:
 Current scan metadata:
 
 - Source root: `{meta['source_root']}`
+- Source reference: `{meta.get('source_reference', {}).get('odoo_git_commit') or 'not available'}`
 - Comparative root: `{meta.get('comparative_root') or 'not provided'}`
+- Comparative reference: `{meta.get('source_reference', {}).get('comparative_git_commit') or 'not available'}`
 - Modules scanned: {coverage['modules_scanned']}
 - Files scanned: {coverage['files_scanned']}
 - Resolved metrics: {coverage['resolved_metrics_mapped']}
@@ -334,6 +336,7 @@ Usage pattern:
 
 - run a full scan
 - validate the generated registry
+- inspect `artifacts/source-roots.json` to confirm the stable Odoo/comparative path reference
 - query resolved metrics or change surfaces
 - inspect docs for human-readable synthesis
 - consume JSON artifacts for agentic automation

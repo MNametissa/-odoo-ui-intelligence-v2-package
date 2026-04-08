@@ -5,6 +5,7 @@ Ensure transformations do not leave hover/focus/active/selected/disabled/mobile 
 
 ## Implemented now
 The verifier produces:
+- component-scoped state groups derived from component/state co-occurrence in XML, JS, SCSS, and CSS,
 - checked component count,
 - components with missing essential states,
 - severity summaries.

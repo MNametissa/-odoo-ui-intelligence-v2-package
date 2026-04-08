@@ -546,39 +546,10 @@
     ]
   },
   {
-    "id": "trap:ea1f455b538f",
-    "kind": "state_asymmetry",
-    "severity": "high",
-    "summary": "Hover state coverage significantly exceeds focus-state coverage.",
-    "paths": [
-      "addons/account/static/src/components/document_state/document_state_field.scss",
-      "addons/account/static/src/components/product_catalog/search/search_panel.scss",
-      "addons/account/static/src/components/tax_totals/tax_totals.css",
-      "addons/account/static/src/scss/account_journal_dashboard.scss",
-      "addons/account_peppol/static/src/css/account_peppol.scss",
-      "addons/api_doc/static/src/doc_client.css",
-      "addons/board/static/tests/add_to_dashboard.test.js",
-      "addons/calendar/static/src/scss/calendar.scss",
-      "addons/event/static/src/scss/event.scss",
-      "addons/event/static/src/scss/event_full_page_ticket_responsive_html_report.scss",
-      "addons/google_calendar/static/src/scss/google_calendar.scss",
-      "addons/hr_expense/static/src/scss/hr_expense.scss",
-      "addons/hr_holidays/static/src/components/accrual_level/accrual_levels.scss",
-      "addons/hr_holidays/static/src/dashboard/time_off_card.scss",
-      "addons/hr_holidays/static/src/dashboard/time_off_dashboard.scss",
-      "addons/hr_holidays/static/src/views/calendar/calendar_renderer.scss",
-      "addons/hr_org_chart/static/src/fields/hr_org_chart.scss",
-      "addons/hr_recruitment/static/src/applicant_char/applicant_char.scss",
-      "addons/hr_recruitment/views/hr_recruitment_stage_views.xml",
-      "addons/hr_work_entry/static/src/views/work_entry_calendar/work_entry_calendar.scss",
-      "addons/html_builder/static/src/core/builder_overlay/builder_overlay.scss"
-    ]
-  },
-  {
-    "id": "trap:936ad5ec4b06",
+    "id": "trap:b8d8c6084314",
     "kind": "cross_app_divergence",
     "severity": "high",
-    "summary": "638 modules expose frontend-relevant surfaces, increasing harmonization risk.",
+    "summary": "639 modules expose frontend-relevant surfaces, increasing harmonization risk.",
     "paths": [
       "addons/account",
       "addons/account_add_gln",

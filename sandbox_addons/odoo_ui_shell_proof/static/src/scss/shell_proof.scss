@@ -1,0 +1,415 @@
+body.o_v2_shell_proof {
+    --o-v2-shell-navbar-height: 42px;
+    --o-v2-shell-surface-gap: #{map-get($spacers, 2)};
+    --o-v2-shell-radius: 14px;
+    --o-v2-shell-sidebar-reserved-width: 0px;
+}
+
+body.o_v2_shell_proof .o_web_client.o_v2_shell_sidebar_ready {
+    background:
+        linear-gradient(180deg, rgba($o-gray-200, 0.3), rgba($o-view-background-color, 0.94) 180px),
+        $o-webclient-background-color;
+}
+
+body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar {
+    height: var(--o-v2-shell-navbar-height);
+    padding-top: map-get($spacers, 1);
+    padding-bottom: map-get($spacers, 1);
+    gap: map-get($spacers, 2);
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+    backdrop-filter: blur(10px);
+    background: rgba($o-navbar-background, 0.92);
+}
+
+body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_brand {
+    font-size: $font-size-base;
+    font-weight: 500;
+    opacity: 0.82;
+    max-width: 16rem;
+}
+
+body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_navbar_breadcrumbs {
+    display: none !important;
+}
+
+body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_sections {
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_sections::-webkit-scrollbar {
+    display: none;
+}
+
+body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel {
+    padding-top: calc(0.5rem + var(--o-v2-shell-surface-gap));
+}
+
+body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_control_panel_main {
+    align-items: stretch;
+}
+
+body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_control_panel_breadcrumbs {
+    min-width: 0;
+}
+
+body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail {
+    display: none;
+}
+
+body.o_v2_shell_proof .o_v2_shell_breadcrumbs {
+    gap: map-get($spacers, 2);
+}
+
+body.o_v2_shell_proof .o_v2_shell_breadcrumbs .o_last_breadcrumb_item {
+    min-height: 2rem;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop {
+    --o-v2-shell-sidebar-reserved-width: 18.5rem;
+}
+
+body.o_v2_shell_proof .o_v2_shell_workspace {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+}
+
+body.o_v2_shell_proof .o_v2_shell_content_lane {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_workspace {
+    display: grid;
+    grid-template-columns: var(--o-v2-shell-sidebar-reserved-width) minmax(0, 1fr);
+    align-items: stretch;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_web_client.o_v2_shell_sidebar_ready > .o_navbar.o_v2_shell_navbar_host,
+body.o_v2_shell_proof.o_v2_shell_desktop .o_web_client.o_v2_shell_sidebar_ready > .o_main_navbar.o_v2_shell_navbar {
+    min-width: 0;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_workspace > .o_v2_shell_sidebar {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    width: var(--o-v2-shell-sidebar-reserved-width);
+    max-width: var(--o-v2-shell-sidebar-reserved-width);
+    overflow: auto;
+    padding: map-get($spacers, 3);
+    border-inline-end: 1px solid rgba($border-color, 0.9);
+    background:
+        linear-gradient(180deg, rgba($o-brand-primary, 0.08), rgba($o-view-background-color, 0.94) 180px),
+        rgba($o-view-background-color, 0.96);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_panel {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: map-get($spacers, 3);
+    min-height: 0;
+    padding: map-get($spacers, 3);
+    border: 1px solid rgba($border-color, 0.85);
+    border-radius: calc(var(--o-v2-shell-radius) + 2px);
+    background: rgba($o-view-background-color, 0.96);
+    box-shadow: 0 18px 40px rgba($o-black, 0.05);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_label {
+    font-size: $font-size-sm;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba($o-brand-primary, 0.92);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_title {
+    margin: 0;
+    font-size: $h5-font-size;
+    line-height: 1.2;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_copy {
+    margin: 0;
+    color: $text-muted;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slots {
+    display: grid;
+    gap: map-get($spacers, 2);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_actions {
+    display: grid;
+    gap: map-get($spacers, 2);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_actions .o_v2_shell_proof_button {
+    justify-content: center;
+    min-height: 2.75rem;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_hint {
+    margin: 0;
+    color: $text-muted;
+    font-size: $font-size-sm;
+    line-height: 1.45;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_hint kbd {
+    font-size: 0.75rem;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: map-get($spacers, 2);
+    padding: map-get($spacers, 2) map-get($spacers, 3);
+    border-radius: var(--o-v2-shell-radius);
+    background: rgba($o-brand-primary, 0.06);
+    color: $o-main-text-color;
+    font-weight: 500;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slot::after {
+    content: "Reserved";
+    font-size: $font-size-sm;
+    font-weight: 400;
+    color: $text-muted;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_footer {
+    margin-top: auto;
+    padding-top: map-get($spacers, 2);
+    border-top: 1px solid rgba($border-color, 0.75);
+    color: $text-muted;
+    font-size: $font-size-sm;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o_action_manager.o_v2_shell_action_container {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 0;
+    width: auto;
+    height: 100%;
+    overflow: hidden;
+    border-inline-start: 1px solid rgba($border-color, 0.55);
+    background: rgba($o-view-background-color, 0.96);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o_action_manager.o_v2_shell_action_container > .o_v2_shell_action_surface {
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    overflow: hidden;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_action_container .o_control_panel {
+    max-width: 100%;
+    min-width: 0;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_action_container .o_content {
+    min-width: 0;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o-main-components-container.o_v2_shell_main_components_container {
+    position: absolute;
+    inset: 0;
+    width: auto;
+    min-width: 0;
+    min-height: 0;
+    overflow: visible;
+    pointer-events: none;
+    z-index: 1200;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > * {
+    pointer-events: auto;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o_notification_manager {
+    position: absolute;
+    inset: map-get($spacers, 3) map-get($spacers, 3) auto auto;
+    width: calc(100% - #{2 * map-get($spacers, 3)});
+    max-width: 24rem;
+    z-index: 1240;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o_notification_manager .o_notification {
+    border-radius: calc(var(--o-v2-shell-radius) + 2px);
+    border-color: rgba($border-color, 0.82);
+    box-shadow: 0 18px 46px rgba($o-black, 0.12);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container > .o-overlay-item {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: map-get($spacers, 4);
+    pointer-events: none;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container > .o-overlay-item > * {
+    pointer-events: auto;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog > .modal {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: map-get($spacers, 4);
+    background: rgba($o-black, 0.14);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog .modal-dialog {
+    width: calc(100% - #{2 * map-get($spacers, 4)});
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog .modal-content {
+    border: 1px solid rgba($border-color, 0.88);
+    border-radius: calc(var(--o-v2-shell-radius) + 4px);
+    box-shadow: 0 22px 60px rgba($o-black, 0.18);
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container[data-overlay-state="active"] {
+    pointer-events: auto;
+}
+
+body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container[data-overlay-state="active"]::after {
+    content: "";
+    position: absolute;
+    inset: map-get($spacers, 2);
+    border-radius: calc(var(--o-v2-shell-radius) + 6px);
+    border: 1px dashed rgba($o-brand-primary, 0.16);
+    pointer-events: none;
+}
+
+body.o_v2_shell_proof .o_v2_shell_action_container {
+    transition: width 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+
+    &:hover {
+        box-shadow: inset 0 0 0 1px rgba($o-brand-primary, 0.08);
+    }
+
+    &:focus-within {
+        box-shadow: inset 0 0 0 2px rgba($o-brand-primary, 0.16);
+        border-inline-start-color: rgba($o-brand-primary, 0.38);
+    }
+
+    &.o_v2_shell_action_container--disabled,
+    &[data-sidebar-disabled="true"] {
+        opacity: 0.99;
+    }
+}
+
+body.o_v2_shell_proof .o_v2_shell_main_components_container {
+    transition: opacity 180ms ease, box-shadow 180ms ease;
+
+    &:hover {
+        box-shadow: inset 0 0 0 1px rgba($o-brand-primary, 0.06);
+    }
+
+    &:focus-within {
+        box-shadow: inset 0 0 0 2px rgba($o-brand-primary, 0.1);
+    }
+
+    &.o_v2_shell_main_components_container--readonly,
+    &[data-sidebar-readonly="true"] {
+        opacity: 1;
+    }
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_sidebar {
+    display: none !important;
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_workspace {
+    display: block;
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_content_lane > .o-main-components-container.o_v2_shell_main_components_container {
+    position: static;
+    width: auto;
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_proof_hint {
+    display: none;
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_main_navbar.o_v2_shell_navbar .o_menu_brand {
+    display: none;
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel {
+    padding-top: map-get($spacers, 2);
+    padding-bottom: map-get($spacers, 2);
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_control_panel_breadcrumbs {
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    row-gap: map-get($spacers, 2);
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail {
+    display: flex;
+    flex: 1 1 100%;
+    min-width: 0;
+    padding: map-get($spacers, 2) map-get($spacers, 3);
+    border: 1px solid rgba($border-color, 0.85);
+    border-radius: var(--o-v2-shell-radius);
+    background: rgba($o-view-background-color, 0.94);
+    box-shadow: 0 10px 24px rgba($o-black, 0.04);
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail .o_breadcrumb {
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_control_panel_navigation {
+    width: 100%;
+}
+
+body.o_v2_shell_proof.o_v2_shell_fullscreen {
+    --o-v2-shell-sidebar-reserved-width: 0px;
+}
+
+body.o_v2_shell_proof.o_v2_shell_fullscreen .o_v2_shell_workspace {
+    display: block;
+}
+
+body.o_v2_shell_proof.o_v2_shell_fullscreen .o_v2_shell_sidebar {
+    display: none !important;
+}

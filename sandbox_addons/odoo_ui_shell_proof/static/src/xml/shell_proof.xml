@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-inherit="web.WebClient" t-inherit-mode="extension">
+        <xpath expr="//ActionContainer" position="replace">
+            <div class="o_v2_shell_workspace" data-sidebar-layout="stacked">
+                <aside class="o_v2_shell_sidebar d-none d-lg-flex" aria-label="Sidebar reserved shell">
+                    <div class="o_v2_shell_sidebar_panel">
+                        <div class="o_v2_shell_sidebar_label">Sidebar Reserve</div>
+                        <h2 class="o_v2_shell_sidebar_title">Shell Navigation Rail</h2>
+                        <p class="o_v2_shell_sidebar_copy">Desktop width is now reserved for future app navigation, section stacks, and contextual shortcuts.</p>
+                        <div class="o_v2_shell_sidebar_slots">
+                            <div class="o_v2_shell_sidebar_slot"><span>App navigation</span></div>
+                            <div class="o_v2_shell_sidebar_slot"><span>Section stack</span></div>
+                            <div class="o_v2_shell_sidebar_slot"><span>Context actions</span></div>
+                        </div>
+                        <div class="o_v2_shell_proof_actions" role="group" aria-label="Shell proof overlay actions">
+                            <button type="button" class="btn btn-primary o_v2_shell_proof_button" data-proof-action="dialog">Open proof dialog</button>
+                            <button type="button" class="btn btn-outline-secondary o_v2_shell_proof_button" data-proof-action="notification">Trigger proof toast</button>
+                        </div>
+                        <p class="o_v2_shell_proof_hint">Keyboard shortcuts: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> for the dialog and <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd> for the notification.</p>
+                        <div class="o_v2_shell_sidebar_footer">Addon proof pass only. Core Odoo remains untouched.</div>
+                    </div>
+                </aside>
+                <div class="o_v2_shell_content_lane">
+                    <ActionContainer/>
+                    <MainComponentsContainer/>
+                </div>
+            </div>
+        </xpath>
+        <xpath expr="//MainComponentsContainer" position="replace"/>
+    </t>
+
+    <t t-inherit="web.NavBar" t-inherit-mode="extension">
+        <xpath expr="//header[contains(@class, 'o_navbar')]" position="attributes">
+            <attribute name="class" add="o_v2_shell_navbar_host" separator=" "/>
+        </xpath>
+        <xpath expr="//nav[contains(@class, 'o_main_navbar')]" position="attributes">
+            <attribute name="class" add="o_v2_shell_navbar" separator=" "/>
+        </xpath>
+    </t>
+
+    <t t-inherit="web.ControlPanel" t-inherit-mode="extension">
+        <xpath expr="//div[contains(@class, 'o_control_panel')]" position="attributes">
+            <attribute name="class" add="o_v2_shell_control_panel" separator=" "/>
+        </xpath>
+        <xpath expr="//div[contains(@class, 'o_fallback_breadcrumbs')]" position="before">
+            <div class="o_v2_mobile_breadcrumb_rail"/>
+        </xpath>
+        <xpath expr="//Breadcrumbs[contains(@t-portal, 'o_navbar_breadcrumbs')]" position="attributes">
+            <attribute name="t-portal">'.o_v2_mobile_breadcrumb_rail, .o_fallback_breadcrumbs'</attribute>
+        </xpath>
+    </t>
+
+    <t t-inherit="web.ActionContainer" t-inherit-mode="extension">
+        <xpath expr="//div[contains(@class, 'o_action_manager')]" position="attributes">
+            <attribute name="class" add="o_v2_shell_action_container" separator=" "/>
+        </xpath>
+    </t>
+
+    <t t-inherit="web.Breadcrumbs" t-inherit-mode="extension">
+        <xpath expr="//div[contains(@class, 'o_breadcrumb')][1]" position="attributes">
+            <attribute name="class" add="o_v2_shell_breadcrumbs" separator=" "/>
+        </xpath>
+        <xpath expr="//div[contains(@class, 'o_breadcrumb')][last()]" position="attributes">
+            <attribute name="class" add="o_v2_shell_breadcrumbs" separator=" "/>
+        </xpath>
+    </t>
+
+</templates>

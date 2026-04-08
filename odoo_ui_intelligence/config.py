@@ -31,6 +31,11 @@ STATE_PATTERNS = OrderedDict(
 
 COMPONENT_MARKERS = OrderedDict(
     [
+        ("webclient", ["WebClient", "o_web_client", "webclient"]),
+        ("action_container", ["ActionContainer", "action_container", "action-manager"]),
+        ("main_components_container", ["MainComponentsContainer", "main_components_container"]),
+        ("control_panel", ["o_control_panel", "control_panel", "ControlPanel"]),
+        ("breadcrumb", ["breadcrumb", "breadcrumbs"]),
         ("button", ["btn", "button", "oe_stat_button", "o_form_button"]),
         ("icon_button", ["icon-button", "fa-", "oi-", "btn-icon"]),
         ("stat_button", ["oe_stat_button", "o_stat_button"]),

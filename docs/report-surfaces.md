@@ -9,7 +9,7 @@
 - `report_template`: `addons/account/views/report_payment_receipt_templates.xml` calls account.report_payment_receipt_document, web.external_layout, web.html_container
 - `report_template`: `addons/account/views/report_statement.xml` calls account.report_statement_internal_layout, web.html_container
 - `report_template`: `addons/account/views/report_templates.xml` calls account.report_invoice_document_preview, account.report_invoice_qr_code_preview, web.html_preview_container
-- `report_template`: `addons/account_edi_ubl_cii/report/account_edi_ubl_cii_report_templates.xml` calls account_edi_ubl_cii.report_invoice_document, web.html_container, {{ chosen_layout }}
+- `report_template`: `addons/account_edi_ubl_cii/report/account_edi_ubl_cii_report_templates.xml` calls account_edi_ubl_cii.report_invoice_document, web.external_layout, web.html_container, {{ chosen_layout }}
 - `report_template`: `addons/account_test/report/accounting_assert_test_reports.xml`
 - `report_template`: `addons/account_test/report/report_account_test_templates.xml` calls web.html_container, web.internal_layout
 - `report_template`: `addons/crm/report/crm_activity_report_views.xml`

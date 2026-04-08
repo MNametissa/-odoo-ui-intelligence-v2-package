@@ -1,15 +1,22 @@
 {
-  "generated_at": "2026-03-25T12:41:16.493033+00:00",
-  "source_root": "/home/mnametissa/development/tools/ui_registry/odoo-19.0",
+  "generated_at": "2026-03-27T16:35:51.002641+00:00",
+  "source_root": "/home/mnametissa/ERP/odoo19c_v2_patch",
   "comparative_root": "/home/mnametissa/development/tools/odoo_registry/external/ui-ux-pro-max-skill",
+  "source_reference": {
+    "odoo_root": "/home/mnametissa/ERP/odoo19c_v2_patch",
+    "odoo_series": "19.0",
+    "odoo_git_commit": null,
+    "comparative_root": "/home/mnametissa/development/tools/odoo_registry/external/ui-ux-pro-max-skill",
+    "comparative_git_commit": "506d923"
+  },
   "module_filter": null,
   "layer_counts": {
     "controller_py": 483,
-    "javascript": 5757,
-    "manifest": 641,
-    "python": 7006,
-    "style": 1141,
-    "template_xml": 74,
+    "javascript": 5758,
+    "manifest": 642,
+    "python": 7007,
+    "style": 1142,
+    "template_xml": 75,
     "view_xml": 2540,
     "xml": 2779
   },
@@ -17,9 +24,9 @@
     "module_roots": [
       {
         "root": "addons",
-        "module_count": 614,
-        "relevant_file_count": 19928,
-        "ui_relevant_file_count": 10527
+        "module_count": 615,
+        "relevant_file_count": 19933,
+        "ui_relevant_file_count": 10531
       },
       {
         "root": "odoo/addons",
@@ -29,16 +36,16 @@
       }
     ],
     "source_scope_coverage": {
-      "modules_scanned": 638,
-      "modules_total": 638,
-      "files_scanned": 20421,
-      "files_total": 20421,
+      "modules_scanned": 639,
+      "modules_total": 639,
+      "files_scanned": 20426,
+      "files_total": 20426,
       "modules_percent": 100.0,
       "files_percent": 100.0
     },
     "ui_surface_coverage": {
-      "ui_relevant_files_scanned": 10636,
-      "ui_relevant_files_total": 10636,
+      "ui_relevant_files_scanned": 10640,
+      "ui_relevant_files_total": 10640,
       "ui_relevant_files_percent": 100.0
     },
     "scan_gaps": []
@@ -57,27 +64,27 @@
     ]
   },
   "coverage": {
-    "modules_scanned": 638,
-    "files_scanned": 20421,
+    "modules_scanned": 639,
+    "files_scanned": 20426,
     "view_files_scanned": 2540,
     "views_mapped": 3677,
     "view_links_mapped": 1759,
-    "templates_mapped": 2354,
+    "templates_mapped": 2361,
     "report_surfaces_mapped": 240,
-    "js_entities_mapped": 5757,
+    "js_entities_mapped": 5758,
     "owl_components_mapped": 1087,
-    "components_mapped": 30,
+    "components_mapped": 35,
     "component_families_mapped": 9,
     "patterns_mapped": 9,
-    "assets_mapped": 773,
-    "overrides_mapped": 3993,
-    "style_values_mapped": 7739,
+    "assets_mapped": 774,
+    "overrides_mapped": 4001,
+    "style_values_mapped": 7775,
     "resolved_metrics_mapped": 59,
-    "runtime_proofs_mapped": 353,
-    "runtime_surface_profiles_mapped": 427,
-    "responsive_runtime_summaries_mapped": 230,
+    "runtime_proofs_mapped": 152,
+    "runtime_surface_profiles_mapped": 398,
+    "responsive_runtime_summaries_mapped": 332,
     "uupm_references_indexed": 231,
-    "traps_mapped": 121,
+    "traps_mapped": 120,
     "change_surfaces_mapped": 8
   }
 }

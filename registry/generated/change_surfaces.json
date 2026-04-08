@@ -62,25 +62,21 @@
       "icon_button",
       "input",
       "list_row",
-      "navbar",
       "owl_component",
       "popover",
-      "tooltip"
+      "tooltip",
+      "webclient"
     ],
     "state_dependencies": [
       "active",
-      "collapsed",
-      "compact",
+      "default",
       "disabled",
-      "empty",
+      "editable",
       "error",
-      "expanded",
-      "focus",
-      "hover",
-      "info",
-      "loading",
-      "mobile",
-      "selected"
+      "readonly",
+      "selected",
+      "success",
+      "compact"
     ],
     "override_dependencies": [
       "override:330af440547f",
@@ -161,17 +157,14 @@
       "control_panel_pattern"
     ],
     "components": [
+      "breadcrumb",
+      "control_panel",
       "date_time_control",
       "list_row",
       "navbar",
       "pagination"
     ],
-    "state_dependencies": [
-      "empty",
-      "error",
-      "expanded",
-      "mobile"
-    ],
+    "state_dependencies": [],
     "override_dependencies": [
       "override:2dea1fb003a3",
       "override:1c11a7ca998f",
@@ -205,6 +198,8 @@
     "name": "shell_navigation_sidebar",
     "description": "Shell redesign, sidebar insertion, top navigation replacement, and systray alignment.",
     "paths": [
+      "addons/account/static/tests/account_widgets.test.js",
+      "addons/account/static/tests/tours/tax_group_tests.js",
       "addons/account/views/account_menuitem.xml",
       "addons/account/views/base_document_layout_views.xml",
       "addons/account/wizard/base_document_layout.py",
@@ -213,6 +208,9 @@
       "addons/auth_signup/views/webclient_templates.xml",
       "addons/auth_totp/static/tests/totp_flow.js",
       "addons/base_automation/static/src/group_config_menu_patch.js",
+      "addons/base_import/static/tests/import_action.test.js",
+      "addons/board/static/src/board_controller.scss",
+      "addons/board/static/tests/board.test.js",
       "addons/bus/static/src/debug/bus_logs_menu_item.js",
       "addons/bus/static/src/debug/bus_logs_menu_item.xml",
       "addons/calendar/static/src/activity/activity_menu_patch.js",
@@ -239,12 +237,7 @@
       "addons/hr_expense/static/src/js/web/activity_menu_patch.js",
       "addons/hr_gamification/static/src/messaging_menu_patch.js",
       "addons/hr_gamification/static/tests/messaging_menu_patch.test.js",
-      "addons/hr_holidays_attendance/models/ir_ui_menu.py",
-      "addons/hr_presence/static/src/search/hr_presence_action_menus/hr_presence_action_menus.js",
-      "addons/hr_presence/static/src/search/hr_presence_action_menus/hr_presence_action_menus.xml",
-      "addons/hr_presence/static/src/search/hr_presence_cog_menu/hr_presence_cog_menu.js",
-      "addons/hr_presence/static/src/search/hr_presence_cog_menu/hr_presence_cog_menu.xml",
-      "addons/hr_recruitment/models/ir_ui_menu.py"
+      "addons/hr_holidays_attendance/models/ir_ui_menu.py"
     ],
     "patterns": [
       "control_panel_pattern",
@@ -253,14 +246,22 @@
       "contextual_action_pattern"
     ],
     "components": [
+      "action_container",
       "activity_item",
+      "breadcrumb",
+      "card",
       "checkbox",
+      "control_panel",
       "dialog",
+      "dropdown",
       "kanban_card",
+      "list_row",
+      "main_components_container",
       "menu_item",
       "navbar",
       "pagination",
       "panel",
+      "pill_tag",
       "radio",
       "search_control",
       "statusbar",
@@ -268,19 +269,33 @@
     ],
     "state_dependencies": [
       "active",
-      "collapsed",
-      "compact",
+      "default",
       "disabled",
+      "editable",
+      "empty",
+      "error",
+      "expanded",
+      "focus",
+      "hover",
+      "info",
       "loading",
-      "readonly"
+      "mobile",
+      "readonly",
+      "selected",
+      "success",
+      "warning",
+      "collapsed",
+      "compact"
     ],
     "override_dependencies": [
       "override:f3cbb500cfcd",
+      "override:3ed196e302ac",
       "override:b887f266efe6",
       "override:a2c46b9b7863",
       "override:6dee2cb061fe",
       "override:a36677f63d42",
       "override:63a390403004",
+      "override:fa8981779aa9",
       "override:7da29caab17d",
       "override:055750e688c1",
       "override:e23a954890bb",
@@ -292,9 +307,7 @@
       "override:cc77d2c016f4",
       "override:81604a35ee1a",
       "override:da39db0aa3f7",
-      "override:753827c8f90c",
-      "override:a782f699a03b",
-      "override:c2a907bfbf48"
+      "override:753827c8f90c"
     ],
     "hidden_dependencies": [
       "Navbar, app menu, systray, action container, and shell styles are distributed across XML, JS, and SCSS.",
@@ -355,11 +368,14 @@
       "contextual_action_pattern"
     ],
     "components": [
+      "action_container",
       "activity_item",
       "badge",
+      "breadcrumb",
       "button",
       "card",
       "checkbox",
+      "control_panel",
       "date_time_control",
       "dialog",
       "dropdown",
@@ -367,30 +383,28 @@
       "input",
       "kanban_card",
       "list_row",
+      "main_components_container",
       "menu_item",
       "navbar",
       "notebook_tab",
-      "owl_component",
-      "pagination",
-      "panel",
-      "pill_tag",
-      "popover"
+      "owl_component"
     ],
     "state_dependencies": [
       "active",
-      "collapsed",
-      "compact",
+      "default",
       "disabled",
       "editable",
       "empty",
       "error",
       "expanded",
       "focus",
+      "hover",
       "info",
       "loading",
       "mobile",
       "readonly",
       "selected",
+      "success",
       "warning"
     ],
     "override_dependencies": [
@@ -473,31 +487,30 @@
       "contextual_action_pattern"
     ],
     "components": [
+      "action_container",
       "activity_item",
       "badge",
+      "breadcrumb",
       "button",
       "card",
       "checkbox",
+      "control_panel",
       "date_time_control",
       "dialog",
       "dropdown",
       "icon_button",
       "kanban_card",
       "list_row",
+      "main_components_container",
       "menu_item",
       "navbar",
       "notebook_tab",
       "owl_component",
-      "pagination",
-      "panel",
-      "pill_tag",
-      "popover",
-      "radio"
+      "pagination"
     ],
     "state_dependencies": [
       "active",
-      "collapsed",
-      "compact",
+      "default",
       "disabled",
       "editable",
       "empty",
@@ -508,8 +521,11 @@
       "info",
       "loading",
       "mobile",
+      "readonly",
       "selected",
-      "warning"
+      "success",
+      "warning",
+      "compact"
     ],
     "override_dependencies": [
       "override:112f7f986f54",
@@ -594,6 +610,7 @@
       "button",
       "card",
       "checkbox",
+      "control_panel",
       "date_time_control",
       "dialog",
       "icon_button",
@@ -609,12 +626,22 @@
     ],
     "state_dependencies": [
       "active",
+      "disabled",
+      "editable",
       "empty",
+      "error",
       "expanded",
+      "focus",
       "hover",
       "info",
+      "loading",
+      "mobile",
+      "readonly",
       "selected",
-      "warning"
+      "success",
+      "warning",
+      "collapsed",
+      "compact"
     ],
     "override_dependencies": [
       "override:ffa8d9e6f44e",
@@ -700,13 +727,16 @@
       "contextual_action_pattern"
     ],
     "components": [
+      "action_container",
       "activity_item",
       "alert",
       "badge",
+      "breadcrumb",
       "button",
       "card",
       "chatter",
       "checkbox",
+      "control_panel",
       "date_time_control",
       "dialog",
       "dropdown",
@@ -715,16 +745,12 @@
       "kanban_card",
       "label",
       "list_row",
-      "menu_item",
-      "navbar",
-      "notebook_tab",
-      "owl_component",
-      "pagination"
+      "main_components_container",
+      "menu_item"
     ],
     "state_dependencies": [
       "active",
-      "collapsed",
-      "compact",
+      "default",
       "disabled",
       "editable",
       "empty",
@@ -738,7 +764,8 @@
       "readonly",
       "selected",
       "success",
-      "warning"
+      "warning",
+      "collapsed"
     ],
     "override_dependencies": [
       "override:330af440547f",
@@ -820,11 +847,15 @@
       "pagination"
     ],
     "state_dependencies": [
+      "active",
       "empty",
       "error",
       "expanded",
+      "info",
+      "loading",
       "mobile",
-      "selected"
+      "selected",
+      "warning"
     ],
     "override_dependencies": [
       "override:330af440547f",

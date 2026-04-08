@@ -1,0 +1,7 @@
+{
+  "odoo_root": "/home/mnametissa/ERP/odoo19c_v2_patch",
+  "odoo_series": "19.0",
+  "odoo_git_commit": null,
+  "comparative_root": "/home/mnametissa/development/tools/odoo_registry/external/ui-ux-pro-max-skill",
+  "comparative_git_commit": "506d923"
+}

@@ -1,91 +1,3495 @@
 {
   "candidate_tokens": [
     {
-      "id": "token_candidate:be148d9b6f0e",
+      "id": "token_candidate:e939e1df2951",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.bs_gutter_x",
+      "legacy_ref": "--bs-gutter-x",
+      "value": "--bs-gutter-x",
+      "occurrence_count": 38,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:1642de4ce031",
+      "bucket": "surface",
+      "token": "surface.bs_gutter_y",
+      "legacy_ref": "--bs-gutter-y",
+      "value": "--bs-gutter-y",
+      "occurrence_count": 38,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:4ad5d4fb9186",
+      "bucket": "surface",
+      "token": "surface.bs_text_opacity",
+      "legacy_ref": "--bs-text-opacity",
+      "value": "--bs-text-opacity",
+      "occurrence_count": 22,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:2648e7ad03f3",
+      "bucket": "surface",
+      "token": "surface.o_wsale_card_info_padding",
+      "legacy_ref": "--o-wsale-card-info-padding",
+      "value": "--o-wsale-card-info-padding",
+      "occurrence_count": 22,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/website_sale/static/src/scss/product_tile.scss",
+        "addons/website_sale/static/src/scss/website_sale.scss",
+        "addons/website_sale_wishlist/static/src/scss/website_sale_wishlist.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:50c1d0ae13a7",
+      "bucket": "surface",
+      "token": "surface.bs_link_underline_opacity",
+      "legacy_ref": "--bs-link-underline-opacity",
+      "value": "--bs-link-underline-opacity",
+      "occurrence_count": 21,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:11bd894fb9ad",
+      "bucket": "surface",
+      "token": "surface.bs_bg_opacity",
+      "legacy_ref": "--bs-bg-opacity",
+      "value": "--bs-bg-opacity",
+      "occurrence_count": 20,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/project/static/src/views/project_task_kanban/project_task_kanban_view.scss",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:7fb024074dcb",
+      "bucket": "surface",
+      "token": "surface.border_opacity",
+      "legacy_ref": "--border-opacity",
+      "value": "--border-opacity",
+      "occurrence_count": 19,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/im_livechat/static/src/core/web/discuss_sidebar_category_patch.scss",
+        "addons/mail/static/src/core/common/chat_window.scss",
+        "addons/mail/static/src/core/common/composer.dark.scss",
+        "addons/mail/static/src/core/common/core.scss",
+        "addons/mail/static/src/core/common/message.scss",
+        "addons/mail/static/src/core/common/message_card_list.scss",
+        "addons/mail/static/src/core/common/message_reactions.scss",
+        "addons/mail/static/src/core/common/thread.scss",
+        "addons/mail/static/src/core/public_web/discuss_sidebar.scss",
+        "addons/mail/static/src/core/public_web/notification_item.scss",
+        "addons/mail/static/src/discuss/core/public_web/discuss_search.dark.scss",
+        "addons/mail/static/src/discuss/core/public_web/discuss_sidebar_categories.scss",
+        "addons/web/static/src/core/emoji_picker/emoji_picker.dark.scss",
+        "addons/web/static/src/core/emoji_picker/emoji_picker.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:c584031318fd",
+      "bucket": "surface",
+      "token": "surface.background_color",
+      "legacy_ref": "--background-color",
+      "value": "--background-color",
+      "occurrence_count": 18,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/html_builder/static/src/core/building_blocks/select_many2x.scss",
+        "addons/im_livechat/static/src/core/web/discuss_sidebar_category_patch.scss",
+        "addons/point_of_sale/static/src/app/screens/product_screen/product_screen.scss",
+        "addons/point_of_sale/static/src/scss/pos.scss",
+        "addons/pos_self_order/static/src/app/self_order_index.scss",
+        "addons/web/static/src/scss/bs_mixins_overrides.scss",
+        "addons/web/static/src/views/kanban/kanban_column_progressbar.scss",
+        "addons/web/static/src/views/pivot/pivot_view.scss",
+        "addons/website/static/src/components/website_loader/website_loader.scss",
+        "addons/website/static/src/scss/website.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:a1637c060a29",
+      "bucket": "surface",
+      "token": "surface.kanbanrecord_width",
+      "legacy_ref": "--KanbanRecord-width",
+      "value": "--KanbanRecord-width",
+      "occurrence_count": 16,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/account/static/src/scss/account_journal_dashboard.scss",
+        "addons/hr/static/src/scss/hr.scss",
+        "addons/maintenance/static/src/scss/maintenance_team_dashboard.scss",
+        "addons/mrp/static/src/scss/mrp_workorder_kanban.scss",
+        "addons/sales_team/static/src/scss/crm_team_views.scss",
+        "addons/stock/static/src/scss/stock_overview.scss",
+        "addons/utm/static/src/scss/utm_views.scss",
+        "addons/web/static/src/views/kanban/kanban_controller.scss",
+        "addons/website/static/src/components/views/theme_preview_kanban.scss",
+        "addons/website_sale/static/src/scss/kanban_record.scss",
+        "addons/website_slides/static/src/scss/slide_views.scss",
+        "odoo/addons/base/static/src/css/modules.css"
+      ]
+    },
+    {
+      "id": "token_candidate:11621e9c33da",
+      "bucket": "surface",
+      "token": "surface.bs_border_opacity",
+      "legacy_ref": "--bs-border-opacity",
+      "value": "--bs-border-opacity",
+      "occurrence_count": 15,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:23a77ad847cf",
+      "bucket": "surface",
+      "token": "surface.bs_position",
+      "legacy_ref": "--bs-position",
+      "value": "--bs-position",
+      "occurrence_count": 14,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_dropdown.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:c90c8fc2cb8e",
+      "bucket": "surface",
+      "token": "surface.o_bg_opacity",
+      "legacy_ref": "--o-bg-opacity",
+      "value": "--o-bg-opacity",
+      "occurrence_count": 12,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/calendar/static/src/scss/calendar.scss",
+        "addons/web/static/src/views/calendar/calendar_renderer.scss",
+        "addons/web/static/src/views/calendar/calendar_year/calendar_year_popover.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:42fd055b0973",
+      "bucket": "shell",
+      "token": "shell.border_color",
+      "legacy_ref": "--border-color",
+      "value": "--border-color",
+      "occurrence_count": 26,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/delivery/static/src/js/location_selector/location_selector_dialog/location_selector_dialog.scss",
+        "addons/html_builder/static/src/builder.scss",
+        "addons/html_builder/static/src/core/building_blocks/builder_select.scss",
+        "addons/html_builder/static/src/core/building_blocks/select_many2x.scss",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+        "addons/html_editor/static/src/main/link/link_popover.scss",
+        "addons/im_livechat/static/src/core/web/discuss_sidebar_category_patch.scss",
+        "addons/mail/static/src/core/common/composer.scss",
+        "addons/mail/static/src/core/common/core.scss",
+        "addons/mail/static/src/core/common/country_flag.scss",
+        "addons/mail/static/src/core/common/message_in_reply.scss",
+        "addons/mail/static/src/discuss/core/public_web/discuss_sidebar_categories.scss",
+        "addons/point_of_sale/static/src/app/components/numpad/numpad.scss",
+        "addons/point_of_sale/static/src/app/components/popups/product_configurator_popup/product_configurator_popup.scss",
+        "addons/point_of_sale/static/src/scss/pos.scss",
+        "addons/website/static/src/components/navbar/navbar.scss",
+        "addons/website_sale/static/src/scss/product_tile.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:14b1475fa80f",
+      "bucket": "shell",
+      "token": "shell.font_size_base",
+      "legacy_ref": "$font-size-base",
+      "value": "$font-size-base",
+      "occurrence_count": 7,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/hr_attendance/static/src/scss/kiosk/bootstrap_overridden.scss",
+        "addons/pos_self_order/static/src/app/bootstrap_overridden.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:9b29fd637ad2",
+      "bucket": "shell",
+      "token": "shell.value",
+      "legacy_ref": "$-value",
+      "value": "$-value",
+      "occurrence_count": 7,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/html_editor/static/src/scss/secondary_variables.scss",
+        "addons/web/static/src/core/dropdown/dropdown.scss",
+        "addons/web/static/src/search/control_panel/control_panel.scss",
+        "addons/website/static/src/scss/website.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:3d119e29383b",
+      "bucket": "shell",
+      "token": "shell.body_bg",
+      "legacy_ref": "$body-bg",
+      "value": "$body-bg",
+      "occurrence_count": 7,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/portal/static/src/scss/bootstrap_overridden.scss",
+        "addons/pos_self_order/static/src/app/bootstrap_overridden.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:546f68681a7b",
+      "bucket": "shell",
+      "token": "shell.text_muted",
+      "legacy_ref": "$text-muted",
+      "value": "$text-muted",
+      "occurrence_count": 6,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:86c3fd357cb5",
+      "bucket": "shell",
+      "token": "shell.o_input_border_color",
+      "legacy_ref": "--o-input-border-color",
+      "value": "--o-input-border-color",
+      "occurrence_count": 6,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/mail/static/src/core/common/autoresize_input.scss",
+        "addons/mail/static/src/views/web/fields/html_composer_message_field/html_composer_message_field.scss",
+        "addons/web/static/src/views/form/form_controller.scss",
+        "addons/web/static/src/webclient/res_user_group_ids_field/res_user_group_ids_field.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:d94cf8719d19",
+      "bucket": "shell",
+      "token": "shell.border_radius_lg",
+      "legacy_ref": "$border-radius-lg",
+      "value": "$border-radius-lg",
+      "occurrence_count": 5,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/hr_attendance/static/src/scss/kiosk/bootstrap_overridden.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:79e64d55cbae",
+      "bucket": "shell",
+      "token": "shell.border_color",
+      "legacy_ref": "$border-color",
+      "value": "$border-color",
+      "occurrence_count": 5,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/hr_attendance/static/src/scss/kiosk/bootstrap_overridden.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:55bdef857fbc",
+      "bucket": "shell",
+      "token": "shell.font_weight_bold",
+      "legacy_ref": "$font-weight-bold",
+      "value": "$font-weight-bold",
+      "occurrence_count": 5,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/pos_self_order/static/src/app/bootstrap_overridden.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:cb46c8c0f4b5",
+      "bucket": "shell",
+      "token": "shell.body_color",
+      "legacy_ref": "$body-color",
+      "value": "$body-color",
+      "occurrence_count": 5,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:54ce1f34ac83",
+      "bucket": "shell",
+      "token": "shell.font_family_sans_serif",
+      "legacy_ref": "$font-family-sans-serif",
+      "value": "$font-family-sans-serif",
+      "occurrence_count": 5,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:33282deb97e8",
+      "bucket": "shell",
+      "token": "shell.h1_font_size",
+      "legacy_ref": "$h1-font-size",
+      "value": "$h1-font-size",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden.scss",
+        "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:6d6c3fbca278",
+      "bucket": "control",
+      "token": "control.btn_padding_x",
+      "legacy_ref": "--btn-padding-x",
+      "value": "--btn-padding-x",
+      "occurrence_count": 20,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/hr_org_chart/static/src/fields/hr_org_chart.scss",
+        "addons/html_builder/static/src/bs/bs.buttons.scss",
+        "addons/html_builder/static/src/builder.scss",
+        "addons/html_builder/static/src/core/building_blocks/builder_button.scss",
+        "addons/html_builder/static/src/core/building_blocks/builder_fontfamilypicker.scss",
+        "addons/html_builder/static/src/core/building_blocks/builder_select.scss",
+        "addons/html_builder/static/src/core/building_blocks/select_many2x.scss",
+        "addons/html_builder/static/src/core/overlay_buttons/overlay_buttons.scss",
+        "addons/website_event/static/src/scss/event_templates_page.scss",
+        "addons/website_sale/static/src/scss/product_tile.scss",
+        "addons/website_sale/static/src/scss/website_sale.scss",
+        "addons/website_sale_wishlist/static/src/scss/website_sale_wishlist.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:7929cd4ff848",
+      "bucket": "control",
+      "token": "control.bs_btn_color",
+      "legacy_ref": "--bs-btn-color",
+      "value": "--bs-btn-color",
+      "occurrence_count": 18,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:fefbab233bf9",
+      "bucket": "control",
+      "token": "control.bs_btn_border_color",
+      "legacy_ref": "--bs-btn-border-color",
+      "value": "--bs-btn-border-color",
+      "occurrence_count": 18,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:30bb0929d0ed",
+      "bucket": "control",
+      "token": "control.bs_btn_hover_border_color",
+      "legacy_ref": "--bs-btn-hover-border-color",
+      "value": "--bs-btn-hover-border-color",
+      "occurrence_count": 18,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:bc4d02ff2966",
+      "bucket": "control",
+      "token": "control.bs_btn_hover_color",
+      "legacy_ref": "--bs-btn-hover-color",
+      "value": "--bs-btn-hover-color",
+      "occurrence_count": 17,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:b0ecef6902fd",
+      "bucket": "control",
+      "token": "control.bs_btn_focus_shadow_rgb",
+      "legacy_ref": "--bs-btn-focus-shadow-rgb",
+      "value": "--bs-btn-focus-shadow-rgb",
+      "occurrence_count": 17,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:06f81f621593",
+      "bucket": "control",
+      "token": "control.bs_btn_active_color",
+      "legacy_ref": "--bs-btn-active-color",
+      "value": "--bs-btn-active-color",
+      "occurrence_count": 17,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:af0bbb2313f9",
+      "bucket": "control",
+      "token": "control.bs_btn_active_border_color",
+      "legacy_ref": "--bs-btn-active-border-color",
+      "value": "--bs-btn-active-border-color",
+      "occurrence_count": 17,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:f967f21b97b8",
+      "bucket": "control",
+      "token": "control.bs_btn_disabled_color",
+      "legacy_ref": "--bs-btn-disabled-color",
+      "value": "--bs-btn-disabled-color",
+      "occurrence_count": 17,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:0fcd0f9d0645",
+      "bucket": "control",
+      "token": "control.bs_btn_disabled_border_color",
+      "legacy_ref": "--bs-btn-disabled-border-color",
+      "value": "--bs-btn-disabled-border-color",
+      "occurrence_count": 17,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:64be8663229a",
+      "bucket": "control",
+      "token": "control.bs_btn_hover_bg",
+      "legacy_ref": "--bs-btn-hover-bg",
+      "value": "--bs-btn-hover-bg",
+      "occurrence_count": 16,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:0ac98bb698db",
+      "bucket": "control",
+      "token": "control.bs_btn_active_bg",
+      "legacy_ref": "--bs-btn-active-bg",
+      "value": "--bs-btn-active-bg",
+      "occurrence_count": 16,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:e344f6b5e50d",
+      "bucket": "report",
+      "token": "report.separator_color",
+      "legacy_ref": "--separator-color",
+      "value": "--separator-color",
+      "occurrence_count": 8,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:26b713b9c8ee",
+      "bucket": "report",
+      "token": "report.hover_outline_color",
+      "legacy_ref": "--hover-outline-color",
+      "value": "--hover-outline-color",
+      "occurrence_count": 6,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:0068bc211b03",
+      "bucket": "report",
+      "token": "report.text_primary_color",
+      "legacy_ref": "--text-primary-color",
+      "value": "--text-primary-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:bf462f0fc14f",
+      "bucket": "report",
+      "token": "report.text_secondary_color",
+      "legacy_ref": "--text-secondary-color",
+      "value": "--text-secondary-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:0e3ed1aa825e",
+      "bucket": "report",
+      "token": "report.hover_filter",
+      "legacy_ref": "--hover-filter",
+      "value": "--hover-filter",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:47a157509f44",
+      "bucket": "report",
+      "token": "report.focus_ring_color",
+      "legacy_ref": "--focus-ring-color",
+      "value": "--focus-ring-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:3d2ef996c2e5",
+      "bucket": "report",
+      "token": "report.link_fg_color",
+      "legacy_ref": "--link-fg-color",
+      "value": "--link-fg-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:e30f227bcd6d",
+      "bucket": "report",
+      "token": "report.link_hover_fg_color",
+      "legacy_ref": "--link-hover-fg-color",
+      "value": "--link-hover-fg-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:a599e4e1d130",
+      "bucket": "report",
+      "token": "report.textarea_bg_color",
+      "legacy_ref": "--textarea-bg-color",
+      "value": "--textarea-bg-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:d72ca553fbf5",
+      "bucket": "report",
+      "token": "report.radio_bg_color",
+      "legacy_ref": "--radio-bg-color",
+      "value": "--radio-bg-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:6003dbb2d6ff",
+      "bucket": "report",
+      "token": "report.radio_checked_bg_color",
+      "legacy_ref": "--radio-checked-bg-color",
+      "value": "--radio-checked-bg-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:fb9320d67bff",
+      "bucket": "report",
+      "token": "report.radio_checked_border_color",
+      "legacy_ref": "--radio-checked-border-color",
+      "value": "--radio-checked-border-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:52de4cf97707",
+      "bucket": "feedback",
+      "token": "feedback.bs_alert_bg",
+      "legacy_ref": "--bs-alert-bg",
+      "value": "--bs-alert-bg",
+      "occurrence_count": 9,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:ae7ea067dc41",
+      "bucket": "feedback",
+      "token": "feedback.bs_alert_color",
+      "legacy_ref": "--bs-alert-color",
+      "value": "--bs-alert-color",
+      "occurrence_count": 9,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:d2a60fde0e85",
+      "bucket": "feedback",
+      "token": "feedback.bs_alert_border_color",
+      "legacy_ref": "--bs-alert-border-color",
+      "value": "--bs-alert-border-color",
+      "occurrence_count": 9,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:c763a88ed3e9",
+      "bucket": "feedback",
+      "token": "feedback.bs_alert_link_color",
+      "legacy_ref": "--bs-alert-link-color",
+      "value": "--bs-alert-link-color",
+      "occurrence_count": 9,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:f2121c80e421",
+      "bucket": "feedback",
+      "token": "feedback.badge_color",
+      "legacy_ref": "--badge-color",
+      "value": "--badge-color",
+      "occurrence_count": 7,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/mass_mailing/static/src/iframe_assets/snippets_style.scss",
+        "addons/website/static/src/scss/website.scss",
+        "addons/website_sale_comparison/static/src/scss/website_sale_comparison.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:199d5f358d62",
+      "bucket": "feedback",
+      "token": "feedback.badge_bg",
+      "legacy_ref": "--badge-bg",
+      "value": "--badge-bg",
+      "occurrence_count": 6,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/mass_mailing/static/src/iframe_assets/snippets_style.scss",
+        "addons/website/static/src/scss/website.scss",
+        "addons/website_sale/static/src/scss/website_sale.scss",
+        "addons/website_sale_comparison/static/src/scss/website_sale_comparison.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:065abdc94590",
+      "bucket": "feedback",
+      "token": "feedback.badge_border_color",
+      "legacy_ref": "--badge-border-color",
+      "value": "--badge-border-color",
+      "occurrence_count": 5,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/mass_mailing/static/src/iframe_assets/snippets_style.scss",
+        "addons/website/static/src/scss/website.scss",
+        "addons/website_sale/static/src/scss/website_sale.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:b2e0a29d55ac",
+      "bucket": "feedback",
+      "token": "feedback.o_discuss_badge_bg",
+      "legacy_ref": "--o-discuss-badge-bg",
+      "value": "--o-discuss-badge-bg",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/mail/static/src/core/common/core.scss",
+        "addons/mail/static/src/core/public_web/messaging_menu.scss",
+        "addons/mail/static/src/core/public_web/notification_item.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:584150f71888",
+      "bucket": "feedback",
+      "token": "feedback.badge_color_hover",
+      "legacy_ref": "--badge-color-hover",
+      "value": "--badge-color-hover",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/mass_mailing/static/src/iframe_assets/snippets_style.scss",
+        "addons/website/static/src/scss/website.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:1e2694816cfc",
+      "bucket": "feedback",
+      "token": "feedback.alt_text_warning_color",
+      "legacy_ref": "--alt-text-warning-color",
+      "value": "--alt-text-warning-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:c3e632ec89e5",
+      "bucket": "feedback",
+      "token": "feedback.no_alt_text_badge_border_color",
+      "legacy_ref": "--no-alt-text-badge-border-color",
+      "value": "--no-alt-text-badge-border-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:29ff53319dd7",
+      "bucket": "feedback",
+      "token": "feedback.no_alt_text_badge_bg_color",
+      "legacy_ref": "--no-alt-text-badge-bg-color",
+      "value": "--no-alt-text-badge-bg-color",
+      "occurrence_count": 4,
+      "evidence_kind": "legacy_variable",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:2d2005b8d69a",
+      "bucket": "surface",
+      "token": "surface.ffffff",
+      "legacy_ref": "#FFFFFF",
       "value": "#FFFFFF",
-      "occurrence_count": 1
+      "occurrence_count": 205,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/auth_totp_mail/data/mail_template_data.xml",
+        "addons/base_install_request/data/mail_template_data.xml",
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_expense/data/mail_templates.xml",
+        "addons/hr_recruitment/data/mail_template_data.xml",
+        "addons/hr_recruitment_survey/data/mail_template_data.xml",
+        "addons/html_builder/static/src/scss/builder.variables.scss",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/im_livechat/static/tests/livechat_test_helpers.js",
+        "addons/im_livechat/views/im_livechat_channel_views.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml"
+      ]
     },
     {
-      "id": "token_candidate:61ff39149147",
+      "id": "token_candidate:06a1261276e6",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.fff",
+      "legacy_ref": "#fff",
       "value": "#fff",
-      "occurrence_count": 1
+      "occurrence_count": 181,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/api_doc/static/src/doc_client.css",
+        "addons/auth_totp_mail/data/mail_template_data.xml",
+        "addons/barcodes/static/src/components/barcode_scanner.scss",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_expense/static/src/scss/hr_expense.scss",
+        "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+        "addons/html_builder/static/src/core/editor.edit.scss",
+        "addons/html_editor/static/lib/cropperjs/cropper.css",
+        "addons/html_editor/static/lib/diff2html/diff2html.min.css",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+        "addons/html_editor/static/src/main/chatgpt/language_selector.dark.scss",
+        "addons/html_editor/static/src/main/media/image_transformation.scss",
+        "addons/html_editor/static/src/main/table/table_align_selector.dark.scss",
+        "addons/html_editor/static/src/main/table/table_menu.scss",
+        "addons/html_editor/static/src/main/toolbar/toolbar.scss",
+        "addons/html_editor/static/src/others/collaboration/collaboration_selection.scss",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mail/data/security_notifications_templates.xml",
+        "addons/mail/static/src/discuss/call/common/call_invitation.scss"
+      ]
     },
     {
-      "id": "token_candidate:a343dcf02152",
+      "id": "token_candidate:194977e24c49",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.ffffff",
+      "legacy_ref": "#ffffff",
       "value": "#ffffff",
-      "occurrence_count": 1
+      "occurrence_count": 162,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/api_doc/static/src/doc_client.css",
+        "addons/digest/data/digest_data.xml",
+        "addons/html_editor/static/src/main/link/link_popover.js",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml",
+        "addons/mail/static/src/core/common/message.js",
+        "addons/mail/static/tests/inline/convert_inline.test.js",
+        "addons/marketing_card/data/card_template_data.xml",
+        "addons/mass_mailing/data/mailing_data_templates.xml",
+        "addons/mass_mailing/static/src/themes/theme_selector/theme_selector.scss",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/payment_xendit/static/src/js/auth_ui.js",
+        "addons/point_of_sale/static/lib/qrcode.js",
+        "addons/point_of_sale/static/src/app/services/render_service.js",
+        "addons/pos_self_order/static/src/app/kiosk_style.js",
+        "addons/rating/static/src/scss/rating_templates.scss",
+        "addons/sale/data/mail_template_data.xml",
+        "addons/spreadsheet/static/src/helpers/model.js"
+      ]
     },
     {
-      "id": "token_candidate:d4c3487dbe1a",
+      "id": "token_candidate:ee904b7d04fc",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.000000",
+      "legacy_ref": "#000000",
       "value": "#000000",
-      "occurrence_count": 1
+      "occurrence_count": 155,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_builder/static/src/core/building_blocks/builder_colorpicker.scss",
+        "addons/html_editor/static/src/main/font/gradient_picker/gradient_picker.js",
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/mail/static/src/views/web/fields/html_mail_field/convert_inline.js",
+        "addons/mail/static/tests/inline/convert_inline.test.js",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/point_of_sale/static/lib/qrcode.js",
+        "addons/point_of_sale/static/src/app/screens/receipt_screen/receipt_screen.scss",
+        "addons/point_of_sale/static/src/css/pos_receipts.css",
+        "addons/pos_restaurant/static/src/app/screens/floor_screen/floor_screen.xml",
+        "addons/pos_self_order/static/src/app/kiosk_style.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/spreadsheet/static/tests/charts/model/odoo_chart_plugin.test.js",
+        "addons/test_sale_product_configurators/static/tests/tours/product_configurator_edition_ui.js",
+        "addons/test_sale_product_configurators/static/tests/tours/product_configurator_ui.js",
+        "addons/web/static/lib/pdfjs/build/pdf.js",
+        "addons/web/static/lib/pdfjs/build/pdf.worker.js"
+      ]
     },
     {
-      "id": "token_candidate:e76da1a991c7",
-      "bucket": "surface",
-      "token": "surface.color",
+      "id": "token_candidate:d81269cd5e8a",
+      "bucket": "report",
+      "token": "report.875a7b",
+      "legacy_ref": "#875A7B",
       "value": "#875A7B",
-      "occurrence_count": 1
+      "occurrence_count": 129,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/auth_totp_mail/data/mail_template_data.xml",
+        "addons/base_install_request/data/mail_template_data.xml",
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/event/report/event_event_templates.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_expense/data/mail_templates.xml",
+        "addons/hr_recruitment/data/mail_template_data.xml",
+        "addons/hr_recruitment_survey/data/mail_template_data.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/im_livechat/static/tests/livechat_test_helpers.js",
+        "addons/im_livechat/views/im_livechat_channel_views.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/lunch/data/mail_template_data.xml",
+        "addons/lunch/views/lunch_product_views.xml"
+      ]
     },
     {
-      "id": "token_candidate:83799b98fa96",
+      "id": "token_candidate:f89c284b2817",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.000",
+      "legacy_ref": "#000",
       "value": "#000",
-      "occurrence_count": 1
+      "occurrence_count": 114,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/delivery/static/src/js/location_selector/map/map.xml",
+        "addons/html_editor/static/lib/cropperjs/cropper.css",
+        "addons/html_editor/static/src/main/chatgpt/language_selector.scss",
+        "addons/html_editor/static/src/main/font/color_picker_gradient_tab.scss",
+        "addons/html_editor/static/src/main/table/table_align_selector.scss",
+        "addons/html_editor/static/src/others/collaboration/collaboration_selection.scss",
+        "addons/mail/static/tests/gif_picker/gif_picker.test.js",
+        "addons/onboarding/static/src/scss/onboarding.scss",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_buttons.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/lib/qunit/qunit-2.9.1.css",
+        "addons/web/static/src/core/effects/rainbow_man.xml",
+        "addons/web/static/src/core/install_scoped_app/install_scoped_app.xml",
+        "addons/web/static/src/core/ui/block_ui.scss",
+        "addons/web/static/src/scss/pre_variables.scss"
+      ]
     },
     {
-      "id": "token_candidate:9753b404727c",
+      "id": "token_candidate:d29249bebd66",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.454748",
+      "legacy_ref": "#454748",
       "value": "#454748",
-      "occurrence_count": 1
+      "occurrence_count": 93,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/lunch/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+        "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+        "addons/project/data/mail_template_data.xml",
+        "addons/project/data/mail_template_demo.xml",
+        "addons/sale/data/mail_template_data.xml",
+        "addons/website_crm_partner_assign/data/mail_template_data.xml",
+        "addons/website_event_track/data/mail_template_data.xml",
+        "addons/website_profile/data/mail_template_data.xml",
+        "addons/website_sale/data/mail_template_data.xml"
+      ]
     },
     {
-      "id": "token_candidate:9d8c7a869fc2",
+      "id": "token_candidate:136203fcc9e0",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.ff0000",
+      "legacy_ref": "#FF0000",
       "value": "#FF0000",
-      "occurrence_count": 1
+      "occurrence_count": 37,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_builder/static/tests/custom_tab/builder_components/builder_colorpicker.test.js",
+        "addons/html_builder/static/tests/operation.test.js",
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/link/button.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/mail/static/src/core/common/link_preview.scss",
+        "addons/sale/static/src/js/product_template_attribute_line/product_template_attribute_line.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/src/core/color_picker/custom_color_picker/custom_color_picker.js",
+        "addons/web/static/tests/core/color_picker.test.js",
+        "addons/website/static/tests/builder/image_shape.test.js",
+        "addons/website/static/tests/builder/website_builder/dynamic_svg_option.test.js",
+        "addons/website/static/tests/builder/website_builder/popup_option.test.js",
+        "addons/website/static/tests/builder/website_builder/steps_options.test.js",
+        "addons/website/static/tests/tours/website_page_options.js",
+        "addons/website_sale/static/src/scss/product_configurator.scss"
+      ]
     },
     {
-      "id": "token_candidate:638080d965c6",
-      "bucket": "surface",
-      "token": "surface.color",
+      "id": "token_candidate:d890de52c744",
+      "bucket": "control",
+      "token": "control.ff0000",
+      "legacy_ref": "#ff0000",
       "value": "#ff0000",
-      "occurrence_count": 1
+      "occurrence_count": 37,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/html_editor/static/tests/utils/color.test.js",
+        "addons/mail/static/tests/inline/html_mail_field.test.js",
+        "addons/pos_self_order/static/src/app/kiosk_style.js",
+        "addons/website/static/src/scss/primary_variables.scss",
+        "addons/website/static/tests/tours/website_page_options.js"
+      ]
     },
     {
-      "id": "token_candidate:9208975b314a",
+      "id": "token_candidate:ba48fe2c9251",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.eb6d00",
+      "legacy_ref": "#eb6d00",
       "value": "#eb6d00",
-      "occurrence_count": 1
+      "occurrence_count": 37,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
     },
     {
-      "id": "token_candidate:c3007d5d29fb",
-      "bucket": "surface",
-      "token": "surface.color",
+      "id": "token_candidate:23464946a002",
+      "bucket": "report",
+      "token": "report.212529",
+      "legacy_ref": "#212529",
       "value": "#212529",
-      "occurrence_count": 1
+      "occurrence_count": 36,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/mail/static/src/discuss/call/common/call_context_menu.scss",
+        "addons/mass_mailing/static/src/scss/themes/theme_default.scss",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/point_of_sale/static/src/css/customer_facing_display.css",
+        "addons/portal/static/src/scss/bootstrap_overridden.scss",
+        "addons/survey/static/src/interactions/survey_session_chart.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss",
+        "addons/web/views/report_templates.xml",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
     },
     {
-      "id": "token_candidate:1657a61cfb23",
+      "id": "token_candidate:d40889e84a5d",
       "bucket": "surface",
-      "token": "surface.color",
+      "token": "surface.0074d9",
+      "legacy_ref": "#0074d9",
       "value": "#0074d9",
-      "occurrence_count": 1
+      "occurrence_count": 36,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:5ec4fe5a1743",
+      "bucket": "surface",
+      "token": "surface.f1f1f1",
+      "legacy_ref": "#F1F1F1",
+      "value": "#F1F1F1",
+      "occurrence_count": 34,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_timesheet/report/report_timesheet_templates.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/iot_drivers/static/src/app/css/homepage.css",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/lunch/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+        "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+        "addons/mrp_account/report/report_mrp_templates.xml",
+        "addons/website_crm_partner_assign/data/mail_template_data.xml",
+        "addons/website_event_track/data/mail_template_data.xml",
+        "addons/website_profile/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:d11aa96d03a2",
+      "bucket": "surface",
+      "token": "surface.0d6efd",
+      "legacy_ref": "#0d6efd",
+      "value": "#0d6efd",
+      "occurrence_count": 32,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/scss/pre_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:4df690727770",
+      "bucket": "surface",
+      "token": "surface.374151",
+      "legacy_ref": "#374151",
+      "value": "#374151",
+      "occurrence_count": 30,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/digest/data/digest_data.xml",
+        "addons/event/static/src/scss/event_full_page_ticket_responsive_html_report.scss",
+        "addons/iot_drivers/static/src/app/css/homepage.css",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/project_todo/data/todo_template.xml",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_extended.dark.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:aed3eb35b9ea",
+      "bucket": "surface",
+      "token": "surface.c4e4ff",
+      "legacy_ref": "#c4e4ff",
+      "value": "#c4e4ff",
+      "occurrence_count": 29,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:5bcc52998a95",
+      "bucket": "surface",
+      "token": "surface.ffe1c8",
+      "legacy_ref": "#ffe1c8",
+      "value": "#ffe1c8",
+      "occurrence_count": 29,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:236d796402b3",
+      "bucket": "report",
+      "token": "report.495057",
+      "legacy_ref": "#495057",
+      "value": "#495057",
+      "occurrence_count": 27,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:f8feef352418",
+      "bucket": "report",
+      "token": "report.6c757d",
+      "legacy_ref": "#6c757d",
+      "value": "#6c757d",
+      "occurrence_count": 26,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mass_mailing/views/themes_templates.xml",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:ea962888db62",
+      "bucket": "surface",
+      "token": "surface.dee2e6",
+      "legacy_ref": "#dee2e6",
+      "value": "#dee2e6",
+      "occurrence_count": 25,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/static/src/components/grouped_view_widget/grouped_view_widget.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/portal/static/src/scss/bootstrap_overridden.scss",
+        "addons/sale/data/mail_template_data.xml",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:f5127fbdfd29",
+      "bucket": "surface",
+      "token": "surface.999999",
+      "legacy_ref": "#999999",
+      "value": "#999999",
+      "occurrence_count": 25,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/hr_expense/data/mail_templates.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+        "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+        "addons/website_slides/data/mail_templates.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:31063b246fe6",
+      "bucket": "surface",
+      "token": "surface.fff",
+      "legacy_ref": "#FFF",
+      "value": "#FFF",
+      "occurrence_count": 25,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mail/static/src/core/common/composer.scss",
+        "addons/mail/static/src/core/common/core.scss",
+        "addons/onboarding/static/src/scss/onboarding.scss",
+        "addons/point_of_sale/static/src/app/components/odoo_logo/odoo_logo.xml",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/lib/qunit/qunit-2.9.1.css",
+        "addons/web/static/src/core/color_picker/color_picker.scss",
+        "addons/web/static/src/scss/animation.scss",
+        "addons/website/static/src/client_actions/configurator/configurator.scss",
+        "addons/website/static/src/components/website_loader/website_loader.scss",
+        "addons/website/static/src/libs/zoomodoo/zoomodoo.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss",
+        "addons/website/views/website_templates.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:4de68a042395",
+      "bucket": "surface",
+      "token": "surface.4ea7f2",
+      "legacy_ref": "#4EA7F2",
+      "value": "#4EA7F2",
+      "occurrence_count": 24,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/tests/charts/model/odoo_chart_plugin.test.js",
+        "addons/web/static/tests/views/graph/graph_view.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:7c2b4197a695",
+      "bucket": "surface",
+      "token": "surface.676f7b",
+      "legacy_ref": "#676F7B",
+      "value": "#676F7B",
+      "occurrence_count": 23,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/calendar/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:4d2e3267375e",
+      "bucket": "surface",
+      "token": "surface.444",
+      "legacy_ref": "#444",
+      "value": "#444",
+      "occurrence_count": 23,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/web/static/lib/ace/ace.js"
+      ]
+    },
+    {
+      "id": "token_candidate:0857a03a7c6b",
+      "bucket": "surface",
+      "token": "surface.111827",
+      "legacy_ref": "#111827",
+      "value": "#111827",
+      "occurrence_count": 22,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/mail/static/src/discuss/call/common/meeting.scss",
+        "addons/mail/static/tests/inline/html_mail_field.test.js",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_extended.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss",
+        "addons/web/static/src/views/fields/journal_dashboard_graph/journal_dashboard_graph_field.js",
+        "addons/web/static/src/views/graph/graph_renderer.js",
+        "addons/website/static/src/components/website_loader/website_loader.scss",
+        "addons/website/views/snippets/s_cta_mobile.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:6c300a1f06a2",
+      "bucket": "surface",
+      "token": "surface.e7e9ed",
+      "legacy_ref": "#E7E9ED",
+      "value": "#E7E9ED",
+      "occurrence_count": 21,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/iot_drivers/static/src/app/css/homepage.css",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/spreadsheet/static/src/public_readonly_app/public_readonly.scss",
+        "addons/website_event_track/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:c1007fe9437c",
+      "bucket": "surface",
+      "token": "surface.ddd",
+      "legacy_ref": "#ddd",
+      "value": "#ddd",
+      "occurrence_count": 21,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/crm/static/src/views/crm_form/crm_pls_tooltip_button.scss",
+        "addons/html_editor/static/lib/diff2html/diff2html.min.css",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+        "addons/portal/static/src/scss/portal.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/lib/fullcalendar/core/index.global.js",
+        "addons/web/views/memory_template.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:84048a1957da",
+      "bucket": "report",
+      "token": "report.f8f9fa",
+      "legacy_ref": "#f8f9fa",
+      "value": "#f8f9fa",
+      "occurrence_count": 21,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:64357e3ff14b",
+      "bucket": "report",
+      "token": "report.333333",
+      "legacy_ref": "#333333",
+      "value": "#333333",
+      "occurrence_count": 20,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/loyalty/report/loyalty_report_templates.xml",
+        "addons/website/static/src/scss/primary_variables.scss",
+        "odoo/addons/base/static/src/css/description.css"
+      ]
+    },
+    {
+      "id": "token_candidate:ae720a822f89",
+      "bucket": "surface",
+      "token": "surface.160",
+      "legacy_ref": "#160",
+      "value": "#160",
+      "occurrence_count": 19,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/l10n_ar/views/report_invoice.xml",
+        "addons/mass_mailing/views/snippets/mass_mailing_images_snippets.xml",
+        "addons/website/views/snippets/s_cta_card.xml",
+        "addons/website_mass_mailing/views/snippets/s_newsletter_benefits_popup.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:68c412ee1fee",
+      "bucket": "surface",
+      "token": "surface.dc3545",
+      "legacy_ref": "#dc3545",
+      "value": "#dc3545",
+      "occurrence_count": 19,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:4377b3cbf555",
+      "bucket": "surface",
+      "token": "surface.aaa",
+      "legacy_ref": "#aaa",
+      "value": "#aaa",
+      "occurrence_count": 18,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_builder/static/src/core/editor.edit.scss",
+        "addons/html_editor/static/src/others/collaboration/PeerToPeer.js",
+        "addons/website/static/src/scss/website.edit_mode.scss",
+        "addons/website/static/src/snippets/s_image_gallery/000.scss",
+        "addons/website/static/src/snippets/s_image_gallery/001.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:02f1795dddb6",
+      "bucket": "surface",
+      "token": "surface.198754",
+      "legacy_ref": "#198754",
+      "value": "#198754",
+      "occurrence_count": 18,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:f44fb9d42447",
+      "bucket": "surface",
+      "token": "surface.ffc107",
+      "legacy_ref": "#ffc107",
+      "value": "#ffc107",
+      "occurrence_count": 17,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/website_sale/data/data.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:dac5018d1ae7",
+      "bucket": "shell",
+      "token": "shell.714b67",
+      "legacy_ref": "#714B67",
+      "value": "#714B67",
+      "occurrence_count": 16,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/digest/data/digest_data.xml",
+        "addons/hr_recruitment/data/digest_data.xml",
+        "addons/html_editor/static/src/main/link/link_popover.js",
+        "addons/iot_drivers/static/src/app/css/homepage.css",
+        "addons/pos_self_order/static/src/app/pages/landing_page/landing_page.xml",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/project/data/digest_data.xml",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/views/webclient_templates.xml",
+        "addons/website/static/tests/builder/image_shape.test.js",
+        "addons/website/static/tests/interactions/zoomed_background_shape.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:deca018dbe06",
+      "bucket": "surface",
+      "token": "surface.008f8c",
+      "legacy_ref": "#008f8c",
+      "value": "#008f8c",
+      "occurrence_count": 16,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/html_editor/static/src/main/link/link.scss",
+        "addons/html_editor/static/src/scss/html_editor.backend.scss",
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/initialization.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:aa29c98dbef3",
+      "bucket": "surface",
+      "token": "surface.999",
+      "legacy_ref": "#999",
+      "value": "#999",
+      "occurrence_count": 16,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+        "addons/html_editor/static/src/main/link/link_popover.scss",
+        "addons/point_of_sale/static/src/css/customer_facing_display.css",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/lib/prismjs/themes/default.css",
+        "addons/web/static/lib/qunit/qunit-2.9.1.css",
+        "addons/web/views/memory_template.xml",
+        "addons/website/static/src/scss/website.ui.scss",
+        "addons/website_links/static/src/css/website_links.css"
+      ]
+    },
+    {
+      "id": "token_candidate:669612dceb7a",
+      "bucket": "surface",
+      "token": "surface.0dcaf0",
+      "legacy_ref": "#0dcaf0",
+      "value": "#0dcaf0",
+      "occurrence_count": 16,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:779a78c5facb",
+      "bucket": "surface",
+      "token": "surface.666666",
+      "legacy_ref": "#666666",
+      "value": "#666666",
+      "occurrence_count": 15,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/static/src/components/product_catalog/search/search_panel.scss",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/src/views/fields/fields.scss",
+        "addons/website/static/src/scss/website.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:97c8201fb1c7",
+      "bucket": "surface",
+      "token": "surface.f3cc00",
+      "legacy_ref": "#f3cc00",
+      "value": "#f3cc00",
+      "occurrence_count": 15,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mass_mailing/views/snippets/mass_mailing_inner_snippets.xml",
+        "addons/mass_mailing/views/snippets/mass_mailing_people_snippets.xml",
+        "addons/point_of_sale/static/src/app/components/popups/product_info_popup/product_info_popup.xml",
+        "addons/point_of_sale/static/src/app/components/product_card/product_card.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/website/views/snippets/s_rating.xml",
+        "addons/website/views/snippets/s_reviews_wall.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:82f1ca7b208d",
+      "bucket": "surface",
+      "token": "surface.ececec",
+      "legacy_ref": "#ececec",
+      "value": "#ececec",
+      "occurrence_count": 15,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/point_of_sale/static/src/css/customer_facing_display.css",
+        "addons/website/static/src/scss/primary_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:5dcdf422a550",
+      "bucket": "surface",
+      "token": "surface.f6f6f6",
+      "legacy_ref": "#f6f6f6",
+      "value": "#f6f6f6",
+      "occurrence_count": 14,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/point_of_sale/static/src/css/customer_facing_display.css"
+      ]
+    },
+    {
+      "id": "token_candidate:983be259d19c",
+      "bucket": "surface",
+      "token": "surface.3e3e3e",
+      "legacy_ref": "#3E3E3E",
+      "value": "#3E3E3E",
+      "occurrence_count": 14,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/point_of_sale/static/src/css/customer_facing_display.css"
+      ]
+    },
+    {
+      "id": "token_candidate:bc2f7a538c30",
+      "bucket": "shell",
+      "token": "shell.ccc",
+      "legacy_ref": "#ccc",
+      "value": "#ccc",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/static/src/css/account_payment.scss",
+        "addons/html_editor/static/src/main/media/image_transformation.scss",
+        "addons/point_of_sale/static/src/app/components/popups/product_configurator_popup/product_configurator_popup.scss",
+        "addons/point_of_sale/static/src/css/customer_facing_display.css",
+        "addons/sale/static/src/js/product_template_attribute_line/product_template_attribute_line.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/src/core/file_viewer/file_viewer.js",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/webclient/actions/reports/reset.min.css"
+      ]
+    },
+    {
+      "id": "token_candidate:45c282c0117f",
+      "bucket": "surface",
+      "token": "surface.f5f5f5",
+      "legacy_ref": "#f5f5f5",
+      "value": "#f5f5f5",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+        "addons/point_of_sale/static/src/css/customer_facing_display.css",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/lib/fullcalendar/list/index.global.js",
+        "addons/web/views/memory_template.xml",
+        "addons/website/static/src/scss/primary_variables.scss",
+        "addons/website/static/src/scss/website.scss",
+        "addons/website_forum/static/src/components/website_forum_wysiwyg/resizer.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:c3fb2dea0d25",
+      "bucket": "surface",
+      "token": "surface.f7f7f7",
+      "legacy_ref": "#f7f7f7",
+      "value": "#f7f7f7",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/lib/diff2html/diff2html.min.css",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+        "addons/website/static/src/scss/primary_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:72f14474296c",
+      "bucket": "surface",
+      "token": "surface.0d1117",
+      "legacy_ref": "#0d1117",
+      "value": "#0d1117",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/lib/diff2html/diff2html.min.css"
+      ]
+    },
+    {
+      "id": "token_candidate:24f37fe94670",
+      "bucket": "report",
+      "token": "report.343a40",
+      "legacy_ref": "#343a40",
+      "value": "#343a40",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss",
+        "addons/web/static/src/views/graph/graph_renderer.js",
+        "addons/web/static/tests/views/graph/graph_view.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:6224959e66f8",
+      "bucket": "report",
+      "token": "report.15141a",
+      "legacy_ref": "#15141a",
+      "value": "#15141a",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:684c6bf4f5b7",
+      "bucket": "surface",
+      "token": "surface.222222",
+      "legacy_ref": "#222222",
+      "value": "#222222",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/website/static/src/scss/primary_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:5db8b1c35f54",
+      "bucket": "surface",
+      "token": "surface.adb5bd",
+      "legacy_ref": "#adb5bd",
+      "value": "#adb5bd",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account/static/src/components/product_catalog/search/search_panel.scss",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss",
+        "addons/web/static/src/views/fields/fields.scss",
+        "addons/web/static/src/views/fields/properties/property_definition_selection.scss",
+        "addons/website_event_exhibitor/static/src/scss/event_exhibitor_templates.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:9c7acaa9b897",
+      "bucket": "surface",
+      "token": "surface.d8dadd",
+      "legacy_ref": "#d8dadd",
+      "value": "#d8dadd",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/digest/data/digest_data.xml",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss",
+        "addons/spreadsheet_dashboard/static/src/bundle/chart/chart_dashboard_menu.scss",
+        "addons/web/static/lib/hoot-dom/hoot_dom_utils.js",
+        "addons/web/static/src/views/fields/journal_dashboard_graph/journal_dashboard_graph_field.js"
+      ]
+    },
+    {
+      "id": "token_candidate:3d0394935c49",
+      "bucket": "report",
+      "token": "report.fbfbfe",
+      "legacy_ref": "#fbfbfe",
+      "value": "#fbfbfe",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:3cf414025ca6",
+      "bucket": "report",
+      "token": "report.0df",
+      "legacy_ref": "#0df",
+      "value": "#0df",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:f958e574749f",
+      "bucket": "surface",
+      "token": "surface.2d313f",
+      "legacy_ref": "#2d313f",
+      "value": "#2d313f",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/website/static/src/snippets/s_google_map/google_map.js"
+      ]
+    },
+    {
+      "id": "token_candidate:d20665ede9f9",
+      "bucket": "surface",
+      "token": "surface.9a6c8e",
+      "legacy_ref": "#9A6C8E",
+      "value": "#9A6C8E",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_recruitment/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:20a73a413654",
+      "bucket": "surface",
+      "token": "surface.3572b0",
+      "legacy_ref": "#3572b0",
+      "value": "#3572b0",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/lib/diff2html/diff2html.min.css"
+      ]
+    },
+    {
+      "id": "token_candidate:d3fc5b216951",
+      "bucket": "surface",
+      "token": "surface.30363d",
+      "legacy_ref": "#30363d",
+      "value": "#30363d",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/lib/diff2html/diff2html.min.css"
+      ]
+    },
+    {
+      "id": "token_candidate:ab24b0e4f512",
+      "bucket": "surface",
+      "token": "surface.d1d1d1",
+      "legacy_ref": "#d1d1d1",
+      "value": "#d1d1d1",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:aa87f62562e9",
+      "bucket": "report",
+      "token": "report.e9ecef",
+      "legacy_ref": "#e9ecef",
+      "value": "#e9ecef",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss",
+        "addons/web/static/src/views/graph/graph_renderer.js",
+        "addons/website/static/src/scss/primary_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:1f7837374e43",
+      "bucket": "report",
+      "token": "report.60660",
+      "legacy_ref": "#60660",
+      "value": "#60660",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/l10n_ae/views/report_invoice_templates.xml",
+        "addons/l10n_ar/views/report_invoice.xml",
+        "addons/l10n_au/views/report_invoice.xml",
+        "addons/l10n_gcc_invoice/views/report_invoice.xml",
+        "addons/l10n_gr_edi/views/report_invoice.xml",
+        "addons/l10n_in/views/report_invoice.xml",
+        "addons/l10n_jo_edi/views/report_invoice.xml",
+        "addons/l10n_my_edi/views/report_invoice.xml",
+        "addons/l10n_nz/views/report_invoice.xml",
+        "addons/l10n_sa/views/report_invoice.xml",
+        "addons/l10n_th/views/report_invoice.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:331531b13192",
+      "bucket": "surface",
+      "token": "surface.ced4da",
+      "legacy_ref": "#ced4da",
+      "value": "#ced4da",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mass_mailing/views/themes_templates.xml",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/pos_restaurant/static/src/app/screens/payment_screen/payment_screen.xml",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:c9e489a13026",
+      "bucket": "surface",
+      "token": "surface.ea6175",
+      "legacy_ref": "#EA6175",
+      "value": "#EA6175",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/tests/charts/model/odoo_chart_plugin.test.js",
+        "addons/web/static/tests/views/graph/graph_view.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:dec4c18678a5",
+      "bucket": "surface",
+      "token": "surface.cccccc",
+      "legacy_ref": "#CCCCCC",
+      "value": "#CCCCCC",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/spreadsheet/static/lib/chartjs-chart-geo/chartjs-chart-geo.js",
+        "addons/website_event_exhibitor/static/src/scss/event_templates_sponsor.scss",
+        "addons/website_sale/static/src/website_builder/product_ribbon_options.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:98a26eb04230",
+      "bucket": "surface",
+      "token": "surface.eeeeee",
+      "legacy_ref": "#eeeeee",
+      "value": "#eeeeee",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/crm_iap_mine/views/mail_templates.xml",
+        "addons/portal/static/src/scss/bootstrap_overridden.scss",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/project/static/src/scss/portal_rating.scss",
+        "addons/web/static/src/libs/fontawesome/css/font-awesome.css"
+      ]
+    },
+    {
+      "id": "token_candidate:4aa306b65b26",
+      "bucket": "surface",
+      "token": "surface.f9fafb",
+      "legacy_ref": "#F9FAFB",
+      "value": "#F9FAFB",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/digest/data/digest_data.xml",
+        "addons/mail/static/src/discuss/call/common/call_context_menu.scss",
+        "addons/mail/static/src/discuss/call/common/call_participant_card.scss",
+        "addons/pos_self_order/static/src/app/primary_variables.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:ad4fbef320ac",
+      "bucket": "surface",
+      "token": "surface.161315",
+      "legacy_ref": "#161315",
+      "value": "#161315",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/marketing_card/data/card_template_data.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:d84ab94ec68f",
+      "bucket": "surface",
+      "token": "surface.585858",
+      "legacy_ref": "#585858",
+      "value": "#585858",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/point_of_sale/static/src/css/customer_facing_display.css"
+      ]
+    },
+    {
+      "id": "token_candidate:1d3fc175cc02",
+      "bucket": "surface",
+      "token": "surface.215",
+      "legacy_ref": "#215",
+      "value": "#215",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/website_blog/views/website_blog_components.xml",
+        "addons/website_blog/views/website_blog_posts_loop.xml",
+        "addons/website_event_exhibitor/views/event_exhibitor_templates_list.xml",
+        "addons/website_mass_mailing/views/snippets/s_newsletter_benefits_popup.xml",
+        "addons/website_slides/views/website_slides_templates_homepage.xml",
+        "addons/website_slides_survey/views/website_slides_templates_homepage.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:8ab764867045",
+      "bucket": "control",
+      "token": "control.rgb_255_0_0",
+      "legacy_ref": "rgb(255, 0, 0)",
+      "value": "rgb(255, 0, 0)",
+      "occurrence_count": 316,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_builder/static/tests/custom_tab/builder_components/builder_colorpicker.test.js",
+        "addons/html_builder/static/tests/operation.test.js",
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/copy.test.js",
+        "addons/html_editor/static/tests/delete/backward.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/initialization.test.js",
+        "addons/html_editor/static/tests/link/button.test.js",
+        "addons/html_editor/static/tests/list/color_list.test.js",
+        "addons/html_editor/static/tests/list/toggle_cl.test.js",
+        "addons/html_editor/static/tests/list/toggle_ol.test.js",
+        "addons/html_editor/static/tests/list/toggle_ul.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/html_editor/static/tests/utils/color.test.js",
+        "addons/mail/static/tests/inline/convert_inline.test.js",
+        "addons/mail_group/data/mail_group_demo.xml",
+        "addons/project/views/project_update_templates.xml",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/lib/hoot/tests/core/expect.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:890d105b8098",
+      "bucket": "surface",
+      "token": "surface.rgb_0_0_255",
+      "legacy_ref": "rgb(0, 0, 255)",
+      "value": "rgb(0, 0, 255)",
+      "occurrence_count": 73,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/link/button.test.js",
+        "addons/html_editor/static/tests/list/color_list.test.js",
+        "addons/html_editor/static/tests/table/selection.test.js",
+        "addons/html_editor/static/tests/utils/color.test.js",
+        "addons/web/static/tests/core/color_picker.test.js",
+        "addons/web/static/tests/public/interaction.test.js",
+        "addons/web/static/tests/search/search_panel_desktop.test.js",
+        "addons/web/static/tests/views/form/form_view.test.js",
+        "addons/website/static/tests/builder/website_builder/chart_option.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:6c2c25421537",
+      "bucket": "surface",
+      "token": "surface.rgb_204_204_204",
+      "legacy_ref": "rgb(204,204,204)",
+      "value": "rgb(204,204,204)",
+      "occurrence_count": 57,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_expense/data/mail_templates.xml",
+        "addons/hr_recruitment/data/mail_template_data.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/lunch/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mail/data/mail_templates_mailgateway.xml",
+        "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+        "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+        "addons/website_crm_partner_assign/data/mail_template_data.xml",
+        "addons/website_event_track/data/mail_template_data.xml",
+        "addons/website_profile/data/mail_template_data.xml",
+        "addons/website_slides/data/mail_templates.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:724545487c7e",
+      "bucket": "report",
+      "token": "report.rgb_255_255_255",
+      "legacy_ref": "rgb(255, 255, 255)",
+      "value": "rgb(255, 255, 255)",
+      "occurrence_count": 41,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/src/main/media/image_save_plugin.js",
+        "addons/html_editor/static/src/main/movenode.dark.scss",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/mass_mailing/demo/mailing_mailing.xml",
+        "addons/mass_mailing/static/src/builder/plugins/customize_mailing_variables.js",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/web/static/lib/pdfjs/web/viewer.js",
+        "addons/website/static/tests/builder/options/border_configurator_option.test.js",
+        "addons/website/static/tests/builder/website_builder/dynamic_svg_option.test.js",
+        "addons/website/views/snippets/s_banner_categories.xml",
+        "addons/website/views/snippets/s_banner_connected.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:3f2e3663232c",
+      "bucket": "control",
+      "token": "control.rgba_0_0_0_0",
+      "legacy_ref": "rgba(0, 0, 0, 0)",
+      "value": "rgba(0, 0, 0, 0)",
+      "occurrence_count": 31,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_builder/static/tests/custom_tab/builder_components/builder_colorpicker.test.js",
+        "addons/point_of_sale/static/src/app/pos_app.scss",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/tests/views/fields/color_field.test.js",
+        "addons/website/static/src/builder/plugins/image/image_hover_plugin.js",
+        "addons/website/static/src/builder/plugins/options/cover_properties_option_plugin.js",
+        "addons/website/static/src/components/website_loader/website_loader.scss",
+        "addons/website/static/src/scss/primary_variables.scss",
+        "addons/website/static/src/scss/website.scss",
+        "addons/website/static/src/snippets/s_countdown/countdown.js",
+        "addons/website/static/tests/interactions/image_shape_hover_effect.test.js",
+        "addons/website/views/snippets/s_features_wave.xml",
+        "addons/website_sale/static/src/scss/product_tile.scss",
+        "addons/website_sale/static/src/scss/website_sale.scss",
+        "odoo/addons/base/static/src/css/description.css"
+      ]
+    },
+    {
+      "id": "token_candidate:13c7bf3e193e",
+      "bucket": "surface",
+      "token": "surface.rgb_214_255_127",
+      "legacy_ref": "rgb(214, 255, 127)",
+      "value": "rgb(214, 255, 127)",
+      "occurrence_count": 30,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/initialization.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:6d1c9ac02b01",
+      "bucket": "surface",
+      "token": "surface.rgb_0_179_204",
+      "legacy_ref": "rgb(0, 179, 204)",
+      "value": "rgb(0, 179, 204)",
+      "occurrence_count": 30,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/initialization.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:84a40fba996d",
+      "bucket": "control",
+      "token": "control.rgb_0_255_0",
+      "legacy_ref": "rgb(0, 255, 0)",
+      "value": "rgb(0, 255, 0)",
+      "occurrence_count": 24,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/link/button.test.js",
+        "addons/html_editor/static/tests/list/color_list.test.js",
+        "addons/web/static/tests/core/color_picker.test.js",
+        "addons/web/static/tests/public/interaction.test.js",
+        "addons/website/static/tests/builder/website_builder/chart_option.test.js",
+        "addons/website/static/tests/tours/website_style_edition.js"
+      ]
+    },
+    {
+      "id": "token_candidate:6689f5bcadb3",
+      "bucket": "surface",
+      "token": "surface.rgb_0_0_0",
+      "legacy_ref": "rgb(0, 0, 0)",
+      "value": "rgb(0, 0, 0)",
+      "occurrence_count": 20,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/link/button.test.js",
+        "addons/html_editor/static/tests/link/popover.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/mail/static/tests/inline/convert_inline.test.js",
+        "addons/mass_mailing/static/src/builder/plugins/customize_mailing_variables.js",
+        "addons/web/static/tests/public/interaction.test.js",
+        "addons/web/static/tests/search/search_panel_desktop.test.js",
+        "addons/website/static/tests/builder/website_builder/dynamic_svg_option.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:113872e37171",
+      "bucket": "surface",
+      "token": "surface.rgb_255_255_0",
+      "legacy_ref": "rgb(255,255,0)",
+      "value": "rgb(255,255,0)",
+      "occurrence_count": 20,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/tabs.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:9eea6b26289e",
+      "bucket": "surface",
+      "token": "surface.rgb_53_211_116",
+      "legacy_ref": "rgb(53,211,116)",
+      "value": "rgb(53,211,116)",
+      "occurrence_count": 20,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/pos_restaurant/data/scenarios/restaurant_floor.xml",
+        "addons/pos_restaurant/static/tests/unit/data/restaurant_table.data.js"
+      ]
+    },
+    {
+      "id": "token_candidate:5abe22bff883",
+      "bucket": "surface",
+      "token": "surface.rgb_206_231_247",
+      "legacy_ref": "rgb(206, 231, 247)",
+      "value": "rgb(206, 231, 247)",
+      "occurrence_count": 18,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/table/selection.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:fe74b5275300",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_0_15",
+      "legacy_ref": "rgba(0, 0, 0, 0.15)",
+      "value": "rgba(0, 0, 0, 0.15)",
+      "occurrence_count": 17,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_builder/static/tests/shadow_option.test.js",
+        "addons/mass_mailing/static/src/iframe/mass_mailing_iframe.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/website/static/src/scss/website.backend.scss",
+        "addons/website/views/snippets/s_bento_banner.xml",
+        "addons/website/views/snippets/s_bento_block.xml",
+        "addons/website/views/snippets/s_card_offset.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:54fb00e6879e",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_0_1",
+      "legacy_ref": "rgba(0, 0, 0, 0.1)",
+      "value": "rgba(0, 0, 0, 0.1)",
+      "occurrence_count": 16,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/hr_holidays/static/src/dashboard/time_off_dashboard.scss",
+        "addons/pos_self_order/static/src/app/self_order_index.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.scss",
+        "addons/survey/static/src/interactions/survey_result_chart.js",
+        "addons/web/static/lib/hoot/ui/hoot_main.js",
+        "addons/web/static/src/views/kanban/kanban_record.scss",
+        "addons/website_hr_recruitment/static/src/scss/website_hr_recruitment.scss",
+        "addons/website_sale/static/src/scss/website_sale.scss",
+        "odoo/addons/base/static/src/css/description.css"
+      ]
+    },
+    {
+      "id": "token_candidate:5a91a3f60777",
+      "bucket": "surface",
+      "token": "surface.rgb_36_37_48",
+      "legacy_ref": "rgb(36, 37, 48)",
+      "value": "rgb(36, 37, 48)",
+      "occurrence_count": 16,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:dd648c028866",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_0_125",
+      "legacy_ref": "rgba(0, 0, 0, 0.125)",
+      "value": "rgba(0, 0, 0, 0.125)",
+      "occurrence_count": 16,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:996f20814d13",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_25",
+      "legacy_ref": "rgba(0,0,0,.25)",
+      "value": "rgba(0,0,0,.25)",
+      "occurrence_count": 14,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mass_mailing/views/snippets/mass_mailing_columns_snippets.xml",
+        "addons/web/static/lib/fullcalendar/core/index.global.js",
+        "addons/website/views/snippets/s_attributes_horizontal.xml",
+        "addons/website/views/snippets/s_attributes_vertical.xml",
+        "addons/website/views/website_templates.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:bd9d55e574c9",
+      "bucket": "surface",
+      "token": "surface.rgb_255_204_51",
+      "legacy_ref": "rgb(255, 204, 51)",
+      "value": "rgb(255, 204, 51)",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/link/popover.test.js",
+        "addons/website/static/tests/tours/colorpicker.js"
+      ]
+    },
+    {
+      "id": "token_candidate:45d21a504496",
+      "bucket": "surface",
+      "token": "surface.rgb_226_51_255",
+      "legacy_ref": "rgb(226, 51, 255)",
+      "value": "rgb(226, 51, 255)",
+      "occurrence_count": 13,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/link/popover.test.js",
+        "addons/website/static/tests/tours/colorpicker.js"
+      ]
+    },
+    {
+      "id": "token_candidate:8bc25880f3ba",
+      "bucket": "surface",
+      "token": "surface.rgb_81_81_102",
+      "legacy_ref": "rgb(81,81,102)",
+      "value": "rgb(81,81,102)",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/event/data/mail_template_data.xml",
+        "addons/website_event_track/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:e4eaf2722045",
+      "bucket": "surface",
+      "token": "surface.rgb_255_174_127",
+      "legacy_ref": "rgb(255, 174, 127)",
+      "value": "rgb(255, 174, 127)",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:630b9569a8b8",
+      "bucket": "surface",
+      "token": "surface.rgb_109_204_0",
+      "legacy_ref": "rgb(109, 204, 0)",
+      "value": "rgb(109, 204, 0)",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:18bd088d3bb0",
+      "bucket": "surface",
+      "token": "surface.rgb_255_187_0",
+      "legacy_ref": "rgb(255, 187, 0)",
+      "value": "rgb(255, 187, 0)",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:d9af8b1bccf6",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_0",
+      "legacy_ref": "rgba(0,0,0,0)",
+      "value": "rgba(0,0,0,0)",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/web/static/lib/Chart/Chart.js",
+        "addons/web/static/lib/signature_pad/signature_pad.umd.js",
+        "addons/website/static/src/scss/website.scss",
+        "addons/website_event_exhibitor/static/src/scss/event_exhibitor_templates.scss"
+      ]
+    },
+    {
+      "id": "token_candidate:c658d3c1cbcc",
+      "bucket": "report",
+      "token": "report.rgb_255_255_255",
+      "legacy_ref": "rgb(255 255 255)",
+      "value": "rgb(255 255 255)",
+      "occurrence_count": 12,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/pdfjs/web/debugger.css",
+        "addons/web/static/lib/pdfjs/web/viewer.css"
+      ]
+    },
+    {
+      "id": "token_candidate:226f7cfe0892",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_0_2",
+      "legacy_ref": "rgba(0, 0, 0, 0.2)",
+      "value": "rgba(0, 0, 0, 0.2)",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+        "addons/html_builder/static/src/snippets/snippet_viewer.scss",
+        "addons/html_editor/static/src/scss/html_editor.common.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.scss",
+        "addons/survey/static/src/interactions/survey_session_chart.js",
+        "addons/web/static/src/views/calendar/calendar_renderer.scss",
+        "addons/website/static/src/components/dialog/add_page_dialog.scss",
+        "odoo/addons/base/static/src/css/description.css"
+      ]
+    },
+    {
+      "id": "token_candidate:c2311a6e10cd",
+      "bucket": "surface",
+      "token": "surface.rgb_113_75_103",
+      "legacy_ref": "rgb(113, 75, 103)",
+      "value": "rgb(113, 75, 103)",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/mass_mailing/static/src/builder/plugins/customize_mailing_variables.js",
+        "addons/mass_mailing/static/src/scss/mass_mailing.scss",
+        "addons/web/static/tests/core/color_picker.test.js"
+      ]
+    },
+    {
+      "id": "token_candidate:258058713bb9",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_0_08",
+      "legacy_ref": "rgba(0, 0, 0, 0.08)",
+      "value": "rgba(0, 0, 0, 0.08)",
+      "occurrence_count": 11,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js"
+      ]
+    },
+    {
+      "id": "token_candidate:533f7cbed8e3",
+      "bucket": "surface",
+      "token": "surface.rgba_0_0_0_0_5",
+      "legacy_ref": "rgba(0, 0, 0, 0.5)",
+      "value": "rgba(0, 0, 0, 0.5)",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/im_livechat/static/src/core/common/close_confirmation.scss",
+        "addons/mail/static/src/discuss/call/common/call.scss",
+        "addons/mail/static/src/discuss/call/common/call_preview.xml",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.scss",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/qunit/qunit-2.9.1.css",
+        "addons/web/static/src/views/calendar/calendar_renderer.scss",
+        "addons/web/static/src/views/kanban/kanban_record.scss",
+        "odoo/addons/base/static/src/css/modules.css"
+      ]
+    },
+    {
+      "id": "token_candidate:87c13ac97b6f",
+      "bucket": "surface",
+      "token": "surface.rgba_255_255_255_0",
+      "legacy_ref": "rgba(255, 255, 255, 0)",
+      "value": "rgba(255, 255, 255, 0)",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/pos_self_order/static/src/app/components/combo_stepper/combo_stepper.scss",
+        "addons/pos_self_order/static/src/app/pages/product_list_page/product_list_page.scss",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/website/static/tests/builder/website_builder/chart_option.test.js",
+        "addons/website/views/snippets/s_banner_categories.xml",
+        "addons/website_sale/views/templates.xml"
+      ]
+    },
+    {
+      "id": "token_candidate:c2a94e58c948",
+      "bucket": "surface",
+      "token": "surface.rgba_13_110_253_0_25",
+      "legacy_ref": "rgba(13, 110, 253, 0.25)",
+      "value": "rgba(13, 110, 253, 0.25)",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
+    },
+    {
+      "id": "token_candidate:4ad9abd2dbc0",
+      "bucket": "surface",
+      "token": "surface.rgba_var_bs_emphasis_color_rgb",
+      "legacy_ref": "rgba(var(--bs-emphasis-color-rgb)",
+      "value": "rgba(var(--bs-emphasis-color-rgb)",
+      "occurrence_count": 10,
+      "evidence_kind": "hardcoded_literal",
+      "source_paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css"
+      ]
     }
   ],
-  "risky_hardcodes": [],
+  "resolved_metric_bridges": [
+    {
+      "id": "token_metric_bridge:10aaf34f0524",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.height",
+      "family": "navbar.desktop",
+      "metric": "height",
+      "value": "46px",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:1e217db6a4d7",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.entry_border_radius",
+      "family": "navbar.desktop",
+      "metric": "entry_border_radius",
+      "value": "0",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:365a2f38dff6",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.padding_vertical",
+      "family": "navbar.desktop",
+      "metric": "padding_vertical",
+      "value": "0px",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:0bf74bb96d7b",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.entry_padding_horizontal",
+      "family": "navbar.desktop",
+      "metric": "entry_padding_horizontal",
+      "value": ".63em",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:2b83c02ec7b3",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.entry_font_size",
+      "family": "navbar.desktop",
+      "metric": "entry_font_size",
+      "value": "1em",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:327e7b8422c4",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.entry_color",
+      "family": "navbar.desktop",
+      "metric": "entry_color",
+      "value": "rgba($o-white, .9)",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:42c6dbb68c9f",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.entry_color_hover",
+      "family": "navbar.desktop",
+      "metric": "entry_color_hover",
+      "value": "$o-white",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:bc8b6dc962b1",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.entry_background_hover",
+      "family": "navbar.desktop",
+      "metric": "entry_background_hover",
+      "value": "rgba($o-black, .08)",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:2e411b002329",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.background",
+      "family": "navbar.desktop",
+      "metric": "background",
+      "value": "$o-brand-odoo",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:fb599a9d6720",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.border_bottom",
+      "family": "navbar.desktop",
+      "metric": "border_bottom",
+      "value": "1px solid darken($o-brand-odoo, 10%)",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:5a2db6ffbbe1",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.padding_top",
+      "family": "navbar.desktop",
+      "metric": "padding_top",
+      "value": "$o-navbar-padding-v",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.scss"
+    },
+    {
+      "id": "token_metric_bridge:d86563cbb346",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.padding_bottom",
+      "family": "navbar.desktop",
+      "metric": "padding_bottom",
+      "value": "$o-navbar-padding-v",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.scss"
+    },
+    {
+      "id": "token_metric_bridge:f5838f6e4b1b",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.background_runtime_rule",
+      "family": "navbar.desktop",
+      "metric": "background_runtime_rule",
+      "value": "$o-navbar-background",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.scss"
+    },
+    {
+      "id": "token_metric_bridge:b1c97f30aafa",
+      "bucket": "shell",
+      "token": "shell.navbar_desktop.font_size_runtime_rule",
+      "family": "navbar.desktop",
+      "metric": "font_size_runtime_rule",
+      "value": "$o-navbar-font-size",
+      "source_path": "addons/web/static/src/webclient/navbar/navbar.scss"
+    },
+    {
+      "id": "token_metric_bridge:6439f061d2d4",
+      "bucket": "surface",
+      "token": "surface.card_bootstrap.radius",
+      "family": "card.bootstrap",
+      "metric": "radius",
+      "value": "o-to-rem(4px)",
+      "source_path": "addons/web/static/src/scss/primary_variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:148decbfb67c",
+      "bucket": "surface",
+      "token": "surface.card_bootstrap.radius_sm",
+      "family": "card.bootstrap",
+      "metric": "radius_sm",
+      "value": "o-to-rem(3px)",
+      "source_path": "addons/web/static/src/scss/primary_variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:ff212b3f03ea",
+      "bucket": "surface",
+      "token": "surface.card_bootstrap.radius_lg",
+      "family": "card.bootstrap",
+      "metric": "radius_lg",
+      "value": "o-to-rem(6px)",
+      "source_path": "addons/web/static/src/scss/primary_variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:c17d0993aeaa",
+      "bucket": "control",
+      "token": "control.input_base.padding_y_compact",
+      "family": "input.base",
+      "metric": "padding_y_compact",
+      "value": "2px",
+      "source_path": "addons/web/static/src/scss/primary_variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:237a8301a8e2",
+      "bucket": "control",
+      "token": "control.input_base.padding_x_compact",
+      "family": "input.base",
+      "metric": "padding_x_compact",
+      "value": "4px",
+      "source_path": "addons/web/static/src/scss/primary_variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:fd1527d6cd0e",
+      "bucket": "control",
+      "token": "control.input_base.background_token",
+      "family": "input.base",
+      "metric": "background_token",
+      "value": "transparent",
+      "source_path": "addons/web/static/src/scss/primary_variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:b169140824f4",
+      "bucket": "control",
+      "token": "control.input_base.required_border_color",
+      "family": "input.base",
+      "metric": "required_border_color",
+      "value": "$o-brand-primary",
+      "source_path": "addons/web/static/src/scss/primary_variables.scss"
+    },
+    {
+      "id": "token_metric_bridge:2521e0ece588",
+      "bucket": "surface",
+      "token": "surface.dialog_modal.radius",
+      "family": "dialog.modal",
+      "metric": "radius",
+      "value": "$border-radius",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:d9793baf6dfc",
+      "bucket": "surface",
+      "token": "surface.popover_default.radius",
+      "family": "popover.default",
+      "metric": "radius",
+      "value": "$border-radius",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:7bb95c8b7540",
+      "bucket": "control",
+      "token": "control.input_base.padding_y",
+      "family": "input.base",
+      "metric": "padding_y",
+      "value": "o-to-rem(5)",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:b43f3346a92a",
+      "bucket": "control",
+      "token": "control.input_base.padding_x",
+      "family": "input.base",
+      "metric": "padding_x",
+      "value": "o-to-rem(10)",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:d4ef172f42fe",
+      "bucket": "control",
+      "token": "control.input_base.padding_y_sm",
+      "family": "input.base",
+      "metric": "padding_y_sm",
+      "value": "o-to-rem(3)",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:870025a9de08",
+      "bucket": "control",
+      "token": "control.input_base.padding_x_sm",
+      "family": "input.base",
+      "metric": "padding_x_sm",
+      "value": "o-to-rem(8)",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:3a6e8d3791d4",
+      "bucket": "control",
+      "token": "control.input_base.padding_y_lg",
+      "family": "input.base",
+      "metric": "padding_y_lg",
+      "value": "o-to-rem(6)",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:7ee4b1f53426",
+      "bucket": "control",
+      "token": "control.input_base.padding_x_lg",
+      "family": "input.base",
+      "metric": "padding_x_lg",
+      "value": "o-to-rem(12)",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:fa297216f599",
+      "bucket": "control",
+      "token": "control.button_base.font_weight",
+      "family": "button.base",
+      "metric": "font_weight",
+      "value": "$font-weight-bold",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:1d7e480167b1",
+      "bucket": "control",
+      "token": "control.button_base.border_radius",
+      "family": "button.base",
+      "metric": "border_radius",
+      "value": "$border-radius",
+      "source_path": "addons/web/static/src/scss/bootstrap_overridden.scss"
+    },
+    {
+      "id": "token_metric_bridge:6b40de588d04",
+      "bucket": "surface",
+      "token": "surface.card_form_sheet.radius",
+      "family": "card.form_sheet",
+      "metric": "radius",
+      "value": "0",
+      "source_path": "addons/web/static/src/views/form/form_controller.scss"
+    },
+    {
+      "id": "token_metric_bridge:6b40de588d04",
+      "bucket": "surface",
+      "token": "surface.card_form_sheet.radius",
+      "family": "card.form_sheet",
+      "metric": "radius",
+      "value": "$border-radius",
+      "source_path": "addons/web/static/src/views/form/form_controller.scss"
+    },
+    {
+      "id": "token_metric_bridge:a379882bf267",
+      "bucket": "surface",
+      "token": "surface.card_kanban_record.attachment_image_radius",
+      "family": "card.kanban_record",
+      "metric": "attachment_image_radius",
+      "value": "$border-radius",
+      "source_path": "addons/web/static/src/views/kanban/kanban_record.scss"
+    },
+    {
+      "id": "token_metric_bridge:a8c78c25dff0",
+      "bucket": "surface",
+      "token": "surface.card_kanban_record.new_button_radius",
+      "family": "card.kanban_record",
+      "metric": "new_button_radius",
+      "value": "0",
+      "source_path": "addons/web/static/src/views/kanban/kanban_record.scss"
+    },
+    {
+      "id": "token_metric_bridge:4b51171aef1f",
+      "bucket": "surface",
+      "token": "surface.card_pos_product.image_top_radius",
+      "family": "card.pos_product",
+      "metric": "image_top_radius",
+      "value": "$border-radius-lg",
+      "source_path": "addons/point_of_sale/static/src/app/components/product_card/product_card.scss"
+    },
+    {
+      "id": "token_metric_bridge:687319d219c4",
+      "bucket": "surface",
+      "token": "surface.card_pos_product.image_top_left_radius",
+      "family": "card.pos_product",
+      "metric": "image_top_left_radius",
+      "value": "$border-radius-lg",
+      "source_path": "addons/point_of_sale/static/src/app/components/product_card/product_card.scss"
+    },
+    {
+      "id": "token_metric_bridge:8f782be77404",
+      "bucket": "shell",
+      "token": "shell.control_panel_default.border_bottom",
+      "family": "control_panel.default",
+      "metric": "border_bottom",
+      "value": "var(--ControlPanel-border-bottom, #{$o-control-panel-border-bottom})",
+      "source_path": "addons/web/static/src/search/control_panel/control_panel.scss"
+    },
+    {
+      "id": "token_metric_bridge:e25dd5405d91",
+      "bucket": "shell",
+      "token": "shell.control_panel_default.background_color",
+      "family": "control_panel.default",
+      "metric": "background_color",
+      "value": "$o-control-panel-background-color",
+      "source_path": "addons/web/static/src/search/control_panel/control_panel.scss"
+    },
+    {
+      "id": "token_metric_bridge:9e06795eabbd",
+      "bucket": "control",
+      "token": "control.search_view_default.background_color",
+      "family": "search_view.default",
+      "metric": "background_color",
+      "value": "var(--SearchBar-background-color)",
+      "source_path": "addons/web/static/src/search/search_panel/search_view.scss"
+    }
+  ],
+  "risky_hardcodes": [
+    {
+      "id": "color:f023b2f7bef3",
+      "kind": "hex_color",
+      "value": "#FFFFFF",
+      "occurrence_count": 205,
+      "paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/auth_totp_mail/data/mail_template_data.xml",
+        "addons/base_install_request/data/mail_template_data.xml",
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_expense/data/mail_templates.xml",
+        "addons/hr_recruitment/data/mail_template_data.xml",
+        "addons/hr_recruitment_survey/data/mail_template_data.xml",
+        "addons/html_builder/static/src/scss/builder.variables.scss",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/im_livechat/static/tests/livechat_test_helpers.js",
+        "addons/im_livechat/views/im_livechat_channel_views.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml"
+      ]
+    },
+    {
+      "id": "color:d13ed5108076",
+      "kind": "hex_color",
+      "value": "#fff",
+      "occurrence_count": 181,
+      "paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/api_doc/static/src/doc_client.css",
+        "addons/auth_totp_mail/data/mail_template_data.xml",
+        "addons/barcodes/static/src/components/barcode_scanner.scss",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_expense/static/src/scss/hr_expense.scss",
+        "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+        "addons/html_builder/static/src/core/editor.edit.scss",
+        "addons/html_editor/static/lib/cropperjs/cropper.css",
+        "addons/html_editor/static/lib/diff2html/diff2html.min.css",
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.dark.scss",
+        "addons/html_editor/static/src/main/chatgpt/language_selector.dark.scss",
+        "addons/html_editor/static/src/main/media/image_transformation.scss",
+        "addons/html_editor/static/src/main/table/table_align_selector.dark.scss",
+        "addons/html_editor/static/src/main/table/table_menu.scss",
+        "addons/html_editor/static/src/main/toolbar/toolbar.scss",
+        "addons/html_editor/static/src/others/collaboration/collaboration_selection.scss",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mail/data/security_notifications_templates.xml",
+        "addons/mail/static/src/discuss/call/common/call_invitation.scss"
+      ]
+    },
+    {
+      "id": "color:79ad1e02fcda",
+      "kind": "hex_color",
+      "value": "#ffffff",
+      "occurrence_count": 162,
+      "paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/api_doc/static/src/doc_client.css",
+        "addons/digest/data/digest_data.xml",
+        "addons/html_editor/static/src/main/link/link_popover.js",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml",
+        "addons/mail/static/src/core/common/message.js",
+        "addons/mail/static/tests/inline/convert_inline.test.js",
+        "addons/marketing_card/data/card_template_data.xml",
+        "addons/mass_mailing/data/mailing_data_templates.xml",
+        "addons/mass_mailing/static/src/themes/theme_selector/theme_selector.scss",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/payment_xendit/static/src/js/auth_ui.js",
+        "addons/point_of_sale/static/lib/qrcode.js",
+        "addons/point_of_sale/static/src/app/services/render_service.js",
+        "addons/pos_self_order/static/src/app/kiosk_style.js",
+        "addons/rating/static/src/scss/rating_templates.scss",
+        "addons/sale/data/mail_template_data.xml",
+        "addons/spreadsheet/static/src/helpers/model.js"
+      ]
+    },
+    {
+      "id": "color:f4165b856106",
+      "kind": "hex_color",
+      "value": "#000000",
+      "occurrence_count": 155,
+      "paths": [
+        "addons/html_builder/static/src/core/building_blocks/builder_colorpicker.scss",
+        "addons/html_editor/static/src/main/font/gradient_picker/gradient_picker.js",
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/mail/static/src/views/web/fields/html_mail_field/convert_inline.js",
+        "addons/mail/static/tests/inline/convert_inline.test.js",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/point_of_sale/static/lib/qrcode.js",
+        "addons/point_of_sale/static/src/app/screens/receipt_screen/receipt_screen.scss",
+        "addons/point_of_sale/static/src/css/pos_receipts.css",
+        "addons/pos_restaurant/static/src/app/screens/floor_screen/floor_screen.xml",
+        "addons/pos_self_order/static/src/app/kiosk_style.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/spreadsheet/static/tests/charts/model/odoo_chart_plugin.test.js",
+        "addons/test_sale_product_configurators/static/tests/tours/product_configurator_edition_ui.js",
+        "addons/test_sale_product_configurators/static/tests/tours/product_configurator_ui.js",
+        "addons/web/static/lib/pdfjs/build/pdf.js",
+        "addons/web/static/lib/pdfjs/build/pdf.worker.js"
+      ]
+    },
+    {
+      "id": "color:64937b8fb7a5",
+      "kind": "hex_color",
+      "value": "#875A7B",
+      "occurrence_count": 129,
+      "paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/auth_totp_mail/data/mail_template_data.xml",
+        "addons/base_install_request/data/mail_template_data.xml",
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/event/report/event_event_templates.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_expense/data/mail_templates.xml",
+        "addons/hr_recruitment/data/mail_template_data.xml",
+        "addons/hr_recruitment_survey/data/mail_template_data.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/im_livechat/static/tests/livechat_test_helpers.js",
+        "addons/im_livechat/views/im_livechat_channel_views.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/lunch/data/mail_template_data.xml",
+        "addons/lunch/views/lunch_product_views.xml"
+      ]
+    },
+    {
+      "id": "color:7e5bbbedeafd",
+      "kind": "hex_color",
+      "value": "#000",
+      "occurrence_count": 114,
+      "paths": [
+        "addons/delivery/static/src/js/location_selector/map/map.xml",
+        "addons/html_editor/static/lib/cropperjs/cropper.css",
+        "addons/html_editor/static/src/main/chatgpt/language_selector.scss",
+        "addons/html_editor/static/src/main/font/color_picker_gradient_tab.scss",
+        "addons/html_editor/static/src/main/table/table_align_selector.scss",
+        "addons/html_editor/static/src/others/collaboration/collaboration_selection.scss",
+        "addons/mail/static/tests/gif_picker/gif_picker.test.js",
+        "addons/onboarding/static/src/scss/onboarding.scss",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/web/static/lib/ace/ace.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_buttons.scss",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/lib/qunit/qunit-2.9.1.css",
+        "addons/web/static/src/core/effects/rainbow_man.xml",
+        "addons/web/static/src/core/install_scoped_app/install_scoped_app.xml",
+        "addons/web/static/src/core/ui/block_ui.scss",
+        "addons/web/static/src/scss/pre_variables.scss"
+      ]
+    },
+    {
+      "id": "color:c3e27506aad4",
+      "kind": "hex_color",
+      "value": "#454748",
+      "occurrence_count": 93,
+      "paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/lunch/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+        "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+        "addons/project/data/mail_template_data.xml",
+        "addons/project/data/mail_template_demo.xml",
+        "addons/sale/data/mail_template_data.xml",
+        "addons/website_crm_partner_assign/data/mail_template_data.xml",
+        "addons/website_event_track/data/mail_template_data.xml",
+        "addons/website_profile/data/mail_template_data.xml",
+        "addons/website_sale/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "color:490554b90d36",
+      "kind": "hex_color",
+      "value": "#FF0000",
+      "occurrence_count": 37,
+      "paths": [
+        "addons/html_builder/static/tests/custom_tab/builder_components/builder_colorpicker.test.js",
+        "addons/html_builder/static/tests/operation.test.js",
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/link/button.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/mail/static/src/core/common/link_preview.scss",
+        "addons/sale/static/src/js/product_template_attribute_line/product_template_attribute_line.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/src/core/color_picker/custom_color_picker/custom_color_picker.js",
+        "addons/web/static/tests/core/color_picker.test.js",
+        "addons/website/static/tests/builder/image_shape.test.js",
+        "addons/website/static/tests/builder/website_builder/dynamic_svg_option.test.js",
+        "addons/website/static/tests/builder/website_builder/popup_option.test.js",
+        "addons/website/static/tests/builder/website_builder/steps_options.test.js",
+        "addons/website/static/tests/tours/website_page_options.js",
+        "addons/website_sale/static/src/scss/product_configurator.scss"
+      ]
+    },
+    {
+      "id": "color:1f1290c024ad",
+      "kind": "hex_color",
+      "value": "#ff0000",
+      "occurrence_count": 37,
+      "paths": [
+        "addons/html_editor/static/tests/color.test.js",
+        "addons/html_editor/static/tests/color_selector.test.js",
+        "addons/html_editor/static/tests/format/remove_format.test.js",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/html_editor/static/tests/utils/color.test.js",
+        "addons/mail/static/tests/inline/html_mail_field.test.js",
+        "addons/pos_self_order/static/src/app/kiosk_style.js",
+        "addons/website/static/src/scss/primary_variables.scss",
+        "addons/website/static/tests/tours/website_page_options.js"
+      ]
+    },
+    {
+      "id": "color:47f0f5549b77",
+      "kind": "hex_color",
+      "value": "#eb6d00",
+      "occurrence_count": 37,
+      "paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
+    },
+    {
+      "id": "color:cac000984676",
+      "kind": "hex_color",
+      "value": "#212529",
+      "occurrence_count": 36,
+      "paths": [
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/mail/static/src/discuss/call/common/call_context_menu.scss",
+        "addons/mass_mailing/static/src/scss/themes/theme_default.scss",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/point_of_sale/static/src/css/customer_facing_display.css",
+        "addons/portal/static/src/scss/bootstrap_overridden.scss",
+        "addons/survey/static/src/interactions/survey_session_chart.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss",
+        "addons/web/views/report_templates.xml",
+        "addons/website/static/src/scss/bootstrap_overridden.scss"
+      ]
+    },
+    {
+      "id": "color:72e8f7f545cf",
+      "kind": "hex_color",
+      "value": "#0074d9",
+      "occurrence_count": 36,
+      "paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
+    },
+    {
+      "id": "color:1269391d50cd",
+      "kind": "hex_color",
+      "value": "#F1F1F1",
+      "occurrence_count": 34,
+      "paths": [
+        "addons/account/data/mail_template_data.xml",
+        "addons/account_peppol/data/mail_templates_email_layouts.xml",
+        "addons/auth_signup/data/mail_template_data.xml",
+        "addons/auth_signup/views/auth_signup_templates_email.xml",
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/event/data/mail_template_data.xml",
+        "addons/gamification/data/mail_template_data.xml",
+        "addons/hr_timesheet/report/report_timesheet_templates.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/iot_drivers/static/src/app/css/homepage.css",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/lunch/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_chatter.xml",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+        "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+        "addons/mrp_account/report/report_mrp_templates.xml",
+        "addons/website_crm_partner_assign/data/mail_template_data.xml",
+        "addons/website_event_track/data/mail_template_data.xml",
+        "addons/website_profile/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "color:8b8ba6163b3b",
+      "kind": "hex_color",
+      "value": "#0d6efd",
+      "occurrence_count": 32,
+      "paths": [
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/bootstrap_overridden_frontend.scss",
+        "addons/web/static/src/scss/pre_variables.scss"
+      ]
+    },
+    {
+      "id": "color:1c16dc550fed",
+      "kind": "hex_color",
+      "value": "#374151",
+      "occurrence_count": 30,
+      "paths": [
+        "addons/calendar/data/mail_template_data.xml",
+        "addons/digest/data/digest_data.xml",
+        "addons/event/static/src/scss/event_full_page_ticket_responsive_html_report.scss",
+        "addons/iot_drivers/static/src/app/css/homepage.css",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/project_todo/data/todo_template.xml",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_extended.dark.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet_variables.scss"
+      ]
+    },
+    {
+      "id": "color:c38de771962f",
+      "kind": "hex_color",
+      "value": "#c4e4ff",
+      "occurrence_count": 29,
+      "paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
+    },
+    {
+      "id": "color:2a5ccbb87b59",
+      "kind": "hex_color",
+      "value": "#ffe1c8",
+      "occurrence_count": 29,
+      "paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml"
+      ]
+    },
+    {
+      "id": "color:5a8324650d93",
+      "kind": "hex_color",
+      "value": "#495057",
+      "occurrence_count": 27,
+      "paths": [
+        "addons/html_editor/static/src/scss/html_editor.variables.scss",
+        "addons/html_editor/static/tests/paste.test.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "color:60a3f69c4954",
+      "kind": "hex_color",
+      "value": "#6c757d",
+      "occurrence_count": 26,
+      "paths": [
+        "addons/mass_mailing/views/themes_templates.xml",
+        "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "color:5cdf606bb441",
+      "kind": "hex_color",
+      "value": "#dee2e6",
+      "occurrence_count": 25,
+      "paths": [
+        "addons/account/static/src/components/grouped_view_widget/grouped_view_widget.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/portal/static/src/scss/bootstrap_overridden.scss",
+        "addons/sale/data/mail_template_data.xml",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+        "addons/web/static/lib/bootstrap/scss/_variables.scss",
+        "addons/web/static/src/scss/pre_variables.scss",
+        "addons/web/static/src/scss/primary_variables.scss",
+        "addons/web/static/src/scss/primary_variables_print.scss"
+      ]
+    },
+    {
+      "id": "color:3d09cb356fc5",
+      "kind": "hex_color",
+      "value": "#999999",
+      "occurrence_count": 25,
+      "paths": [
+        "addons/crm/data/mail_template_demo.xml",
+        "addons/hr_expense/data/mail_templates.xml",
+        "addons/im_livechat/data/mail_templates.xml",
+        "addons/loyalty/data/mail_template_data.xml",
+        "addons/mail/data/mail_templates_email_layouts.xml",
+        "addons/mass_mailing_crm/demo/mailing_mailing.xml",
+        "addons/mass_mailing_sale/demo/mailing_mailing.xml",
+        "addons/website_slides/data/mail_templates.xml"
+      ]
+    },
+    {
+      "id": "color:c8bbf7df6ae4",
+      "kind": "hex_color",
+      "value": "#FFF",
+      "occurrence_count": 25,
+      "paths": [
+        "addons/mail/static/src/core/common/composer.scss",
+        "addons/mail/static/src/core/common/core.scss",
+        "addons/onboarding/static/src/scss/onboarding.scss",
+        "addons/point_of_sale/static/src/app/components/odoo_logo/odoo_logo.xml",
+        "addons/pos_self_order/static/src/app/primary_variables.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/web/static/lib/qunit/qunit-2.9.1.css",
+        "addons/web/static/src/core/color_picker/color_picker.scss",
+        "addons/web/static/src/scss/animation.scss",
+        "addons/website/static/src/client_actions/configurator/configurator.scss",
+        "addons/website/static/src/components/website_loader/website_loader.scss",
+        "addons/website/static/src/libs/zoomodoo/zoomodoo.scss",
+        "addons/website/static/src/scss/bootstrap_overridden.scss",
+        "addons/website/views/website_templates.xml"
+      ]
+    },
+    {
+      "id": "color:1858cccb0eca",
+      "kind": "hex_color",
+      "value": "#4EA7F2",
+      "occurrence_count": 24,
+      "paths": [
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+        "addons/spreadsheet/static/tests/charts/model/odoo_chart_plugin.test.js",
+        "addons/web/static/tests/views/graph/graph_view.test.js"
+      ]
+    },
+    {
+      "id": "color:298b90ade42a",
+      "kind": "hex_color",
+      "value": "#676F7B",
+      "occurrence_count": 23,
+      "paths": [
+        "addons/calendar/data/mail_template_data.xml"
+      ]
+    },
+    {
+      "id": "color:6ba862ad09d7",
+      "kind": "hex_color",
+      "value": "#444",
+      "occurrence_count": 23,
+      "paths": [
+        "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+        "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.xml",
+        "addons/web/static/lib/ace/ace.js"
+      ]
+    }
+  ],
+  "scope_summary": [
+    {
+      "scope": "backend",
+      "token_count": 625
+    },
+    {
+      "scope": "website",
+      "token_count": 128
+    },
+    {
+      "scope": "pos",
+      "token_count": 46
+    },
+    {
+      "scope": "report",
+      "token_count": 30
+    },
+    {
+      "scope": "dark",
+      "token_count": 12
+    },
+    {
+      "scope": "portal",
+      "token_count": 6
+    }
+  ],
   "notes": [
     "Adopt semantic tokens before scenario-specific restyling. Shell, surface, feedback, control, and report buckets should remain independent.",
     "Treat report and print surfaces as separate token consumers to avoid false success during backend-only recolors."

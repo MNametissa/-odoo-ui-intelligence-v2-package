@@ -266,17 +266,10 @@
     "path_count": 4
   },
   {
-    "id": "finding:66242dee3526",
-    "kind": "trap",
-    "title": "state_asymmetry",
-    "summary": "Hover state coverage significantly exceeds focus-state coverage.",
-    "path_count": 21
-  },
-  {
-    "id": "finding:91cb653b8dc8",
+    "id": "finding:25026faab40f",
     "kind": "trap",
     "title": "cross_app_divergence",
-    "summary": "638 modules expose frontend-relevant surfaces, increasing harmonization risk.",
+    "summary": "639 modules expose frontend-relevant surfaces, increasing harmonization risk.",
     "path_count": 25
   },
   {
@@ -368,6 +361,13 @@
     "kind": "trap",
     "title": "view_inheritance_hotspot",
     "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_move_tree.",
+    "path_count": 1
+  },
+  {
+    "id": "finding:e8f7192c5376",
+    "kind": "trap",
+    "title": "view_inheritance_hotspot",
+    "summary": "view_inheritance hotspot in addons/account/views/account_move_views.xml targeting account.view_invoice_tree.",
     "path_count": 1
   }
 ]

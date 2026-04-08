@@ -12392,6 +12392,35 @@
     "shared_ui": false
   },
   {
+    "id": "module:cc76c6a28a97",
+    "name": "odoo_ui_shell_proof",
+    "path": "addons/odoo_ui_shell_proof",
+    "category": "Hidden",
+    "depends": [
+      "web"
+    ],
+    "data_files": [],
+    "frontend_relevant": true,
+    "ui_file_count": 4,
+    "asset_bundle_count": 1,
+    "file_counts": {
+      ".js": 1,
+      ".py": 2,
+      ".scss": 1,
+      ".xml": 1
+    },
+    "layer_counts": {
+      "javascript": 1,
+      "manifest": 1,
+      "python": 1,
+      "style": 1,
+      "template_xml": 1
+    },
+    "manifest_path": "addons/odoo_ui_shell_proof/__manifest__.py",
+    "application_id": "application:d4c2792a7245",
+    "shared_ui": true
+  },
+  {
     "id": "module:a454e3ba484d",
     "name": "onboarding",
     "path": "addons/onboarding",

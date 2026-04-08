@@ -679,6 +679,9 @@
       "addons/mail/static/tests/emoji/emoji.test.js",
       "addons/mail/static/tests/messaging_menu/messaging_menu.test.js",
       "addons/mail/static/tests/tours/discuss_configuration_tour.js",
+      "addons/odoo_ui_shell_proof/static/src/js/webclient_shell_proof.js",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/odoo_ui_shell_proof/static/src/xml/shell_proof.xml",
       "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.js",
       "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.scss",
       "addons/point_of_sale/static/src/app/components/navbar/cashier_name/cashier_name.xml",
@@ -693,10 +696,7 @@
       "addons/pos_hr/static/src/app/components/navbar/cashier_name/cashier_name.js",
       "addons/pos_hr/static/src/app/components/navbar/cashier_name/cashier_name.xml",
       "addons/pos_hr/static/src/app/components/navbar/navbar.js",
-      "addons/pos_hr/static/src/app/components/navbar/navbar.xml",
-      "addons/pos_hr/static/tests/unit/components/navbar/cashier_name.test.js",
-      "addons/pos_hr/static/tests/unit/components/navbar/navbar.test.js",
-      "addons/pos_hr_restaurant/static/src/overrides/components/navbar/navbar.js"
+      "addons/pos_hr/static/src/app/components/navbar/navbar.xml"
     ],
     "modules": [
       "point_of_sale",

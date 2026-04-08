@@ -51,11 +51,13 @@ class RuntimeProbeTests(unittest.TestCase):
     def test_surface_sets_default_to_shell(self):
         self.assertEqual(normalize_surface_sets(), ["shell"])
         self.assertIn("dialogs", list_surface_sets())
+        self.assertIn("secondary_shell", list_surface_sets())
 
     def test_build_probe_selectors_merges_surface_sets_and_custom(self):
-        selectors = build_probe_selectors(surface_sets=["shell", "inputs"], selectors=[".custom"])
+        selectors = build_probe_selectors(surface_sets=["shell", "inputs", "secondary_shell"], selectors=[".custom"])
         self.assertIn(".o_main_navbar", selectors)
         self.assertIn(".o_input", selectors)
+        self.assertIn(".o_notification_manager", selectors)
         self.assertIn(".custom", selectors)
 
     def test_build_probe_selectors_custom_only_does_not_force_shell(self):

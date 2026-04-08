@@ -15018,6 +15018,24 @@
     ]
   },
   {
+    "id": "color:22cf3c69507a",
+    "kind": "rgb_color",
+    "value": "rgba($o-view-background-color, 0.94)",
+    "occurrence_count": 3,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:fa5f916c6c7d",
+    "kind": "rgb_color",
+    "value": "rgba($o-view-background-color, 0.96)",
+    "occurrence_count": 3,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
     "id": "color:18f4c3da4912",
     "kind": "rgb_color",
     "value": "rgb(190, 190, 190)",
@@ -15668,6 +15686,52 @@
     "occurrence_count": 2,
     "paths": [
       "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml"
+    ]
+  },
+  {
+    "id": "color:04ad7ce6ae30",
+    "kind": "rgb_color",
+    "value": "rgba($o-brand-primary, 0.08)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:270e6bdd6f21",
+    "kind": "rgb_color",
+    "value": "rgba($border-color, 0.85)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:17453124f220",
+    "kind": "rgb_color",
+    "value": "rgba($o-black, 0.05)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/src/views/fields/many2many_binary/many2many_binary_field.scss"
+    ]
+  },
+  {
+    "id": "color:8c1b90b6eebd",
+    "kind": "rgb_color",
+    "value": "rgba($o-brand-primary, 0.06)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:c5c3a8b05807",
+    "kind": "rgb_color",
+    "value": "rgba($o-brand-primary, 0.16)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
     ]
   },
   {
@@ -17941,6 +18005,132 @@
     ]
   },
   {
+    "id": "color:10801498e0c6",
+    "kind": "rgb_color",
+    "value": "rgba($o-gray-200, 0.3)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:ee4c7cf31cab",
+    "kind": "rgb_color",
+    "value": "rgba($o-navbar-background, 0.92)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:0c268d92b651",
+    "kind": "rgb_color",
+    "value": "rgba($border-color, 0.9)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:fae94d8934b9",
+    "kind": "rgb_color",
+    "value": "rgba($o-brand-primary, 0.92)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:ce32d7867443",
+    "kind": "rgb_color",
+    "value": "rgba($border-color, 0.75)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:27996b2561d5",
+    "kind": "rgb_color",
+    "value": "rgba($border-color, 0.55)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:d3ccad6c9dab",
+    "kind": "rgb_color",
+    "value": "rgba($border-color, 0.82)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:d8231a326836",
+    "kind": "rgb_color",
+    "value": "rgba($o-black, 0.12)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:515095ee5099",
+    "kind": "rgb_color",
+    "value": "rgba($o-black, 0.14)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:a325278c58aa",
+    "kind": "rgb_color",
+    "value": "rgba($border-color, 0.88)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:331272a2c5f8",
+    "kind": "rgb_color",
+    "value": "rgba($o-black, 0.18)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:268724f6a7ed",
+    "kind": "rgb_color",
+    "value": "rgba($o-brand-primary, 0.38)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:cc9c0fabcc51",
+    "kind": "rgb_color",
+    "value": "rgba($o-brand-primary, 0.1)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "color:75a7e0f9eb84",
+    "kind": "rgb_color",
+    "value": "rgba($o-black, 0.04)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
     "id": "color:11ac4ddf4468",
     "kind": "rgb_color",
     "value": "rgba(#000, 0.3)",
@@ -19729,15 +19919,6 @@
     "occurrence_count": 1,
     "paths": [
       "addons/web/static/src/views/calendar/calendar_year/calendar_year_popover.scss"
-    ]
-  },
-  {
-    "id": "color:17453124f220",
-    "kind": "rgb_color",
-    "value": "rgba($o-black, 0.05)",
-    "occurrence_count": 1,
-    "paths": [
-      "addons/web/static/src/views/fields/many2many_binary/many2many_binary_field.scss"
     ]
   },
   {

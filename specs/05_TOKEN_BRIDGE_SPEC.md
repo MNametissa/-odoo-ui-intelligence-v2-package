@@ -11,7 +11,10 @@ The repository derives token candidates grouped by:
 - control
 - report
 
-It also flags risky color hardcodes.
+It also:
+- flags risky color hardcodes,
+- emits resolved metric bridges tied to actual Odoo source files,
+- persists enough source-path evidence to identify patchable token origins.
 
 ## Required Codex extension
 Codex must:

@@ -57,6 +57,8 @@ Shell redesign, sidebar insertion, top navigation replacement, and systray align
 
 Paths:
 
+- `addons/account/static/tests/account_widgets.test.js`
+- `addons/account/static/tests/tours/tax_group_tests.js`
 - `addons/account/views/account_menuitem.xml`
 - `addons/account/views/base_document_layout_views.xml`
 - `addons/account/wizard/base_document_layout.py`
@@ -65,10 +67,8 @@ Paths:
 - `addons/auth_signup/views/webclient_templates.xml`
 - `addons/auth_totp/static/tests/totp_flow.js`
 - `addons/base_automation/static/src/group_config_menu_patch.js`
-- `addons/bus/static/src/debug/bus_logs_menu_item.js`
-- `addons/bus/static/src/debug/bus_logs_menu_item.xml`
-- `addons/calendar/static/src/activity/activity_menu_patch.js`
-- `addons/calendar/static/src/activity/activity_menu_patch.xml`
+- `addons/base_import/static/tests/import_action.test.js`
+- `addons/board/static/src/board_controller.scss`
 
 Hidden dependencies:
 

@@ -22750,6 +22750,482 @@
     "specificity_score": 1
   },
   {
+    "id": "selector:c71843d6871b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof",
+    "specificity_score": 1
+  },
+  {
+    "id": "selector:023c1673b206",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "--o-v2-shell-surface-gap: #",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:f4435698407a",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_web_client.o_v2_shell_sidebar_ready",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:a64f77c24249",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:33b0c8a899f1",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_brand",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:a9a79455e074",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_navbar_breadcrumbs",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:3c1f42060db0",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_sections",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:cf8b79d6d023",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_sections::-webkit-scrollbar",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:5d15c545fcc9",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:b1ccef29de90",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_control_panel_main",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:c6f157f22da6",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_control_panel_breadcrumbs",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:8a0537306b5a",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:0031f38d2367",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_v2_shell_breadcrumbs",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:452bee64c55d",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_v2_shell_breadcrumbs .o_last_breadcrumb_item",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:e92a862a2dbb",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:3189eded6767",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_v2_shell_workspace",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:dc9ebed55f93",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_v2_shell_content_lane",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:cc4b930fa133",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_workspace",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:4b64d1c84a8d",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_web_client.o_v2_shell_sidebar_ready > .o_main_navbar.o_v2_shell_navbar",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:671729c2e6a1",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_workspace > .o_v2_shell_sidebar",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:99b2b3190634",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_panel",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:e0ded36bbb9b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_label",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:5e9a09c29b7f",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_title",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:e56501487ff0",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_copy",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:056020d43608",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slots",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:907acfc47060",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_actions",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:0175960c86c7",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_actions .o_v2_shell_proof_button",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:b2f1402da511",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_hint",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:738321fd70df",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_hint kbd",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:09d114c62f0c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slot",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:f56fc4522715",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slot::after",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:fe799d6e3402",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_footer",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:3ba191d315e7",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:3c9991641f71",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o_action_manager.o_v2_shell_action_container",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:7d9b781f2236",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o_action_manager.o_v2_shell_action_container > .o_v2_shell_action_surface",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:c9417e1a5fd4",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_action_container .o_control_panel",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:3cf848187907",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_action_container .o_content",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:177f0e695ec2",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o-main-components-container.o_v2_shell_main_components_container",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:8fc13a452a8f",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > *",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:a59a4aefe471",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o_notification_manager",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:bfbb6551c699",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "width: min(24rem, calc(100% - #",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:6b6524915521",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o_notification_manager .o_notification",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:f27c9d5ce571",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:963a4f47492d",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container > .o-overlay-item",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:29f2faa0e919",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container > .o-overlay-item > *",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:803c2ec9a6a8",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog > .modal",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:8a96401cdd8b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog .modal-dialog",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:4579900f3f0b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "width: min(42rem, calc(100% - #",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:6f8558c33aac",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog .modal-content",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:28793535dcca",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container[data-overlay-state=\"active\"]",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:2dea2428e4d2",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container[data-overlay-state=\"active\"]::after",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:8a57748fdde5",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_v2_shell_action_container",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:e109aa90733c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "&:hover",
+    "specificity_score": 1
+  },
+  {
+    "id": "selector:c638b9d840ac",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "&:focus-within",
+    "specificity_score": 1
+  },
+  {
+    "id": "selector:887a1d64424b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof .o_v2_shell_main_components_container",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:d30576c82e67",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_sidebar",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:7e0afbb55f92",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_workspace",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:d420188c9303",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_content_lane > .o-main-components-container.o_v2_shell_main_components_container",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:184c48097dda",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_proof_hint",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:2c280938baa7",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_main_navbar.o_v2_shell_navbar .o_menu_brand",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:f1661da530fe",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel",
+    "specificity_score": 4
+  },
+  {
+    "id": "selector:645bf27cf61c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_control_panel_breadcrumbs",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:dc660d28204c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:b1d17fb76e6d",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail .o_breadcrumb",
+    "specificity_score": 6
+  },
+  {
+    "id": "selector:cd26b641e439",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_control_panel_navigation",
+    "specificity_score": 5
+  },
+  {
+    "id": "selector:dc129387991f",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_fullscreen",
+    "specificity_score": 2
+  },
+  {
+    "id": "selector:7a42232c69a3",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_fullscreen .o_v2_shell_workspace",
+    "specificity_score": 3
+  },
+  {
+    "id": "selector:ea7903bc8df2",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "selector": "body.o_v2_shell_proof.o_v2_shell_fullscreen .o_v2_shell_sidebar",
+    "specificity_score": 3
+  },
+  {
     "id": "selector:95a7a7b55c99",
     "path": "addons/onboarding/static/src/scss/onboarding.scss",
     "module": "onboarding",

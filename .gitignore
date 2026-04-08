@@ -2,8 +2,10 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
+.venv_runtime/
 dist/
 build/
 *.egg-info/
 .DS_Store
+odoo-19.0.zip
 artifacts/runtime/

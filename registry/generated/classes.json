@@ -7008,6 +7008,402 @@
     "value": ".o_subcontracting_portal {"
   },
   {
+    "id": "class:4c86ea28e17b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof {"
+  },
+  {
+    "id": "class:9797ba94d9ba",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_web_client.o_v2_shell_sidebar_ready {"
+  },
+  {
+    "id": "class:ecf54f953056",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar {"
+  },
+  {
+    "id": "class:494ca45d5268",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_brand {"
+  },
+  {
+    "id": "class:9cea1c1ff53a",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_navbar_breadcrumbs {"
+  },
+  {
+    "id": "class:ab8fffb50eac",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_sections {"
+  },
+  {
+    "id": "class:a30ed5124840",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_main_navbar.o_v2_shell_navbar .o_menu_sections::-webkit-scrollbar {"
+  },
+  {
+    "id": "class:ec3cf000f7b8",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel {"
+  },
+  {
+    "id": "class:3384beed33d3",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_control_panel_main {"
+  },
+  {
+    "id": "class:d4f2cab24922",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_control_panel_breadcrumbs {"
+  },
+  {
+    "id": "class:65b4e252b1e5",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail {"
+  },
+  {
+    "id": "class:3fd3e268044b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_v2_shell_breadcrumbs {"
+  },
+  {
+    "id": "class:0a1c2bbdaa9b",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_v2_shell_breadcrumbs .o_last_breadcrumb_item {"
+  },
+  {
+    "id": "class:d64484a34c8e",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop {"
+  },
+  {
+    "id": "class:001666139cc6",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_v2_shell_workspace {"
+  },
+  {
+    "id": "class:0ebeae664016",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_v2_shell_content_lane {"
+  },
+  {
+    "id": "class:4acc482a1dcc",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_workspace {"
+  },
+  {
+    "id": "class:e5300f43a856",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_web_client.o_v2_shell_sidebar_ready > .o_navbar.o_v2_shell_navbar_host,"
+  },
+  {
+    "id": "class:5fbdf4b4c1af",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_web_client.o_v2_shell_sidebar_ready > .o_main_navbar.o_v2_shell_navbar {"
+  },
+  {
+    "id": "class:a2edb234250c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_workspace > .o_v2_shell_sidebar {"
+  },
+  {
+    "id": "class:5721c861ff04",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_panel {"
+  },
+  {
+    "id": "class:7447a2e5f3e8",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_label {"
+  },
+  {
+    "id": "class:4bd3d1b9909e",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_title {"
+  },
+  {
+    "id": "class:9e7aacf587aa",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_copy {"
+  },
+  {
+    "id": "class:950d9cd3ae9c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slots {"
+  },
+  {
+    "id": "class:67ebc8bd4102",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_actions {"
+  },
+  {
+    "id": "class:4a2b09727e2d",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_actions .o_v2_shell_proof_button {"
+  },
+  {
+    "id": "class:827dbc6d7ada",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_hint {"
+  },
+  {
+    "id": "class:b83be0f60ed8",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_proof_hint kbd {"
+  },
+  {
+    "id": "class:9248ca0519c6",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slot {"
+  },
+  {
+    "id": "class:5d1c0b136bd2",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_slot::after {"
+  },
+  {
+    "id": "class:d3bc205eba6a",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_sidebar_footer {"
+  },
+  {
+    "id": "class:69976cb12070",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane {"
+  },
+  {
+    "id": "class:cafc7f342fcc",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o_action_manager.o_v2_shell_action_container {"
+  },
+  {
+    "id": "class:2b7d002c5fe7",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o_action_manager.o_v2_shell_action_container > .o_v2_shell_action_surface {"
+  },
+  {
+    "id": "class:358855821c84",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_action_container .o_control_panel {"
+  },
+  {
+    "id": "class:29ce1cad9f29",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_action_container .o_content {"
+  },
+  {
+    "id": "class:891db3d04d8a",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o_v2_shell_content_lane > .o-main-components-container.o_v2_shell_main_components_container {"
+  },
+  {
+    "id": "class:a8bb6423f258",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > * {"
+  },
+  {
+    "id": "class:43d1e7b6de14",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o_notification_manager {"
+  },
+  {
+    "id": "class:3b7dc27c1b16",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o_notification_manager .o_notification {"
+  },
+  {
+    "id": "class:84c0990a801c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container {"
+  },
+  {
+    "id": "class:6b36441ca736",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container > .o-overlay-item {"
+  },
+  {
+    "id": "class:ef04e1bfe3cb",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container > .o-overlay-container > .o-overlay-item > * {"
+  },
+  {
+    "id": "class:abbc724a80af",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog > .modal {"
+  },
+  {
+    "id": "class:0ea3fbd701e2",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog .modal-dialog {"
+  },
+  {
+    "id": "class:0c0e092d5257",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container .o_dialog .modal-content {"
+  },
+  {
+    "id": "class:b406c34c2415",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container[data-overlay-state=\"active\"] {"
+  },
+  {
+    "id": "class:2a5c4838358a",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_desktop .o-main-components-container.o_v2_shell_main_components_container[data-overlay-state=\"active\"]::after {"
+  },
+  {
+    "id": "class:0ec6d3348905",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_v2_shell_action_container {"
+  },
+  {
+    "id": "class:880bbe811764",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "&.o_v2_shell_action_container--disabled,"
+  },
+  {
+    "id": "class:73b79369fa6c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof .o_v2_shell_main_components_container {"
+  },
+  {
+    "id": "class:fbe70b392832",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "&.o_v2_shell_main_components_container--readonly,"
+  },
+  {
+    "id": "class:e832e3120aef",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_sidebar {"
+  },
+  {
+    "id": "class:817f42dcc743",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_workspace {"
+  },
+  {
+    "id": "class:7687e6c80de7",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_content_lane > .o-main-components-container.o_v2_shell_main_components_container {"
+  },
+  {
+    "id": "class:6c8946d385b6",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_v2_shell_proof_hint {"
+  },
+  {
+    "id": "class:95d9cb2deae9",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_main_navbar.o_v2_shell_navbar .o_menu_brand {"
+  },
+  {
+    "id": "class:3926bb366c87",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel {"
+  },
+  {
+    "id": "class:c5cd7c1f3d62",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_control_panel_breadcrumbs {"
+  },
+  {
+    "id": "class:993137385ba8",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail {"
+  },
+  {
+    "id": "class:751c5b75fa44",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_v2_mobile_breadcrumb_rail .o_breadcrumb {"
+  },
+  {
+    "id": "class:5af5a46c337f",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_mobile .o_control_panel.o_v2_shell_control_panel .o_control_panel_navigation {"
+  },
+  {
+    "id": "class:e77df2560f5c",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_fullscreen {"
+  },
+  {
+    "id": "class:9a6ef94a0fd1",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_fullscreen .o_v2_shell_workspace {"
+  },
+  {
+    "id": "class:8446dfaf7ea9",
+    "path": "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+    "module": "odoo_ui_shell_proof",
+    "value": "body.o_v2_shell_proof.o_v2_shell_fullscreen .o_v2_shell_sidebar {"
+  },
+  {
     "id": "class:8fffd97a42c2",
     "path": "addons/onboarding/static/src/scss/onboarding.scss",
     "module": "onboarding",

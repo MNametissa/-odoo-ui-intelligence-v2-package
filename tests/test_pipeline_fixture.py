@@ -21,6 +21,7 @@ class PipelineFixtureTests(unittest.TestCase):
         self.assertGreaterEqual(len(self.registry["templates"]), 1)
         self.assertGreaterEqual(len(self.registry["js_entities"]), 2)
         self.assertGreaterEqual(len(self.registry["change_surfaces"]), 3)
+        self.assertIn("odoo_root", self.registry["meta"]["source_reference"])
 
     def test_view_inheritance_link_is_resolved(self):
         resolved = [item for item in self.registry["view_inheritance_links"] if item["parent_view_id"]]

@@ -20,6 +20,7 @@ class GeneratedArtifactTests(unittest.TestCase):
             self.assertTrue((output_root / "analyzers" / "source_cartographer" / "README.md").exists())
             self.assertTrue((output_root / "artifacts" / "query-index.sqlite").exists())
             self.assertTrue((output_root / "artifacts" / "install-manifest.json").exists())
+            self.assertTrue((output_root / "artifacts" / "source-roots.json").exists())
 
 
 if __name__ == "__main__":

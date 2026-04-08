@@ -14,53 +14,37 @@
     ],
     "resolution_chain_id": "style_chain:c44ad851bb04",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "custom_2560x1440",
-      "custom_2560x1440",
+      "desktop",
+      "desktop",
+      "desktop",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
-      "wide",
-      "wide",
-      "wide",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
       "wide",
       "wide",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -94,63 +78,63 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
-        "value": "46px",
+        "profile": "desktop",
+        "value": "42px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "custom_2560x1440",
-        "value": "46px",
-        "selector": ".o_main_navbar"
-      },
-      {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
         "value": "46px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "custom_2560x1440",
-        "value": "45px",
+        "profile": "desktop",
+        "value": "33px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "42px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "46px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "33px",
         "selector": ".o_navbar_apps_menu"
       },
       {
         "profile": "phone_portrait",
-        "value": "46px",
+        "value": "42px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
-        "value": "46px",
+        "profile": "desktop",
+        "value": "42px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "46px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "phone_landscape",
-        "value": "45px",
+        "profile": "desktop",
+        "value": "33px",
         "selector": ".o_navbar_apps_menu"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "46px",
+        "profile": "phone_portrait",
+        "value": "42px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "46px",
-        "selector": ".o_menu_brand"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "45px",
-        "selector": ".o_navbar_apps_menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "46px",
+        "profile": "desktop",
+        "value": "42px",
         "selector": ".o_main_navbar"
       }
     ]
@@ -171,59 +155,27 @@
     ],
     "resolution_chain_id": "style_chain:d33fdd7b9e5c",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "custom_2560x1440",
-      "custom_2560x1440",
+      "desktop",
+      "desktop",
+      "desktop",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
-      "wide",
-      "wide",
-      "wide",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
       "wide",
       "wide",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -251,22 +203,32 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "custom_2560x1440",
-        "value": "0px",
-        "selector": ".o_main_navbar"
-      },
-      {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
         "value": "0px",
         "selector": ".o_navbar_apps_menu"
       },
@@ -276,37 +238,27 @@
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_navbar_apps_menu"
       },
       {
-        "profile": "tablet_portrait",
+        "profile": "phone_portrait",
         "value": "0px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": ".o_menu_brand"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": ".o_navbar_apps_menu"
-      },
-      {
-        "profile": "tablet_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_main_navbar"
       }
@@ -461,59 +413,27 @@
     ],
     "resolution_chain_id": "style_chain:0ff2d4839d18",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "custom_2560x1440",
-      "custom_2560x1440",
+      "desktop",
+      "desktop",
+      "desktop",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
-      "wide",
-      "wide",
-      "wide",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
       "wide",
       "wide",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -541,63 +461,63 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
-        "value": "0px",
+        "profile": "desktop",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "custom_2560x1440",
-        "value": "0px",
-        "selector": ".o_main_navbar"
-      },
-      {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
         "value": "0px",
         "selector": ".o_navbar_apps_menu"
       },
       {
         "profile": "phone_portrait",
-        "value": "0px",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
-        "value": "0px",
+        "profile": "desktop",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_navbar_apps_menu"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "0px",
+        "profile": "phone_portrait",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": ".o_menu_brand"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": ".o_navbar_apps_menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "0px",
+        "profile": "desktop",
+        "value": "4px",
         "selector": ".o_main_navbar"
       }
     ]
@@ -617,59 +537,27 @@
     ],
     "resolution_chain_id": "style_chain:453670b7b994",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "custom_2560x1440",
-      "custom_2560x1440",
+      "desktop",
+      "desktop",
+      "desktop",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
-      "wide",
-      "wide",
-      "wide",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
       "wide",
       "wide",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -697,63 +585,63 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
-        "value": "0px",
+        "profile": "desktop",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "custom_2560x1440",
-        "value": "0px",
-        "selector": ".o_main_navbar"
-      },
-      {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
+        "value": "0px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "4px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "0px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
         "value": "0px",
         "selector": ".o_navbar_apps_menu"
       },
       {
         "profile": "phone_portrait",
-        "value": "0px",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
-        "value": "0px",
+        "profile": "desktop",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "0px",
         "selector": ".o_navbar_apps_menu"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "0px",
+        "profile": "phone_portrait",
+        "value": "4px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": ".o_menu_brand"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": ".o_navbar_apps_menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "0px",
+        "profile": "desktop",
+        "value": "4px",
         "selector": ".o_main_navbar"
       }
     ]
@@ -776,53 +664,37 @@
     ],
     "resolution_chain_id": "style_chain:15a251e9c3e2",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "custom_2560x1440",
-      "custom_2560x1440",
+      "desktop",
+      "desktop",
+      "desktop",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
-      "wide",
-      "wide",
-      "wide",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
       "wide",
       "wide",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
+      "desktop",
+      "desktop",
+      "desktop",
+      "wide",
+      "wide",
+      "wide",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -856,63 +728,63 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
-        "value": "rgb(113, 99, 158)",
+        "profile": "desktop",
+        "value": "rgba(113, 99, 158, 0.92)",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "custom_2560x1440",
-        "value": "rgb(113, 99, 158)",
-        "selector": ".o_main_navbar"
-      },
-      {
-        "profile": "custom_2560x1440",
-        "value": "rgb(113, 99, 158)",
+        "profile": "desktop",
+        "value": "rgba(113, 99, 158, 0.92)",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
+        "value": "rgba(0, 0, 0, 0)",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgba(113, 99, 158, 0.92)",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "rgba(113, 99, 158, 0.92)",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
         "value": "rgba(0, 0, 0, 0)",
         "selector": ".o_navbar_apps_menu"
       },
       {
         "profile": "phone_portrait",
-        "value": "rgb(113, 99, 158)",
+        "value": "rgba(113, 99, 158, 0.92)",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
-        "value": "rgb(113, 99, 158)",
+        "profile": "desktop",
+        "value": "rgba(113, 99, 158, 0.92)",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
-        "value": "rgb(113, 99, 158)",
+        "profile": "desktop",
+        "value": "rgba(113, 99, 158, 0.92)",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "rgba(0, 0, 0, 0)",
         "selector": ".o_navbar_apps_menu"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "rgb(113, 99, 158)",
+        "profile": "phone_portrait",
+        "value": "rgba(113, 99, 158, 0.92)",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "rgb(113, 99, 158)",
-        "selector": ".o_menu_brand"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "rgba(0, 0, 0, 0)",
-        "selector": ".o_navbar_apps_menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "rgb(113, 99, 158)",
+        "profile": "desktop",
+        "value": "rgba(113, 99, 158, 0.92)",
         "selector": ".o_main_navbar"
       }
     ]
@@ -935,59 +807,27 @@
     ],
     "resolution_chain_id": "style_chain:07e5fb4bb7aa",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "custom_2560x1440",
-      "custom_2560x1440",
+      "desktop",
+      "desktop",
+      "desktop",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
-      "wide",
-      "wide",
-      "wide",
       "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "laptop",
       "desktop",
       "desktop",
       "desktop",
       "wide",
       "wide",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "tablet_portrait",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -1015,22 +855,32 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
+        "profile": "desktop",
         "value": "14px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
         "value": "14px",
-        "selector": ".o_main_navbar"
-      },
-      {
-        "profile": "custom_2560x1440",
-        "value": "16.8px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "custom_2560x1440",
+        "profile": "desktop",
+        "value": "14px",
+        "selector": ".o_navbar_apps_menu"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "14px",
+        "selector": ".o_main_navbar"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "14px",
+        "selector": ".o_menu_brand"
+      },
+      {
+        "profile": "tablet_portrait",
         "value": "14px",
         "selector": ".o_navbar_apps_menu"
       },
@@ -1040,37 +890,27 @@
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "14px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "phone_landscape",
-        "value": "16.8px",
+        "profile": "desktop",
+        "value": "14px",
         "selector": ".o_menu_brand"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "14px",
         "selector": ".o_navbar_apps_menu"
       },
       {
-        "profile": "tablet_portrait",
+        "profile": "phone_portrait",
         "value": "14px",
         "selector": ".o_main_navbar"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "16.8px",
-        "selector": ".o_menu_brand"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "14px",
-        "selector": ".o_navbar_apps_menu"
-      },
-      {
-        "profile": "tablet_landscape",
+        "profile": "desktop",
         "value": "14px",
         "selector": ".o_main_navbar"
       }
@@ -1211,12 +1051,12 @@
       },
       {
         "profile": "single",
-        "value": "4px",
+        "value": "18px",
         "selector": ".modal .modal-content"
       },
       {
         "profile": "single",
-        "value": "4px",
+        "value": "18px",
         "selector": ".o_dialog .modal-content"
       }
     ]
@@ -1360,97 +1200,13 @@
     ],
     "resolution_chain_id": "style_chain:538f58a2b2c9",
     "runtime_profiles_available": [
-      "phone_portrait",
-      "phone_portrait",
-      "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "desktop",
-      "desktop",
-      "wide",
-      "wide",
-      "phone_portrait",
-      "phone_portrait",
-      "phone_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "desktop",
-      "desktop",
-      "desktop",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
       "single"
     ],
     "runtime_observed_values": [
       {
-        "profile": "phone_portrait",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "6px 0px 0px 6px",
-        "selector": ".btn-secondary"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "laptop",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn"
-      },
-      {
-        "profile": "laptop",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "desktop",
-        "value": "0px 4px 4px 0px",
-        "selector": ".btn"
+        "profile": "single",
+        "value": "4px",
+        "selector": ".modal .btn"
       }
     ]
   },
@@ -1462,64 +1218,12 @@
     "state": "default",
     "value": "0",
     "unit": "raw",
-    "confidence": "source_plus_runtime",
+    "confidence": "source_only",
     "source_path": "addons/web/static/src/views/form/form_controller.scss",
     "line_hits": [
       1030
     ],
-    "resolution_chain_id": "style_chain:733edcc21da2",
-    "runtime_profiles_available": [
-      "phone_portrait",
-      "phone_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "desktop",
-      "desktop",
-      "single",
-      "single"
-    ],
-    "runtime_observed_values": [
-      {
-        "profile": "phone_portrait",
-        "value": "0px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "0px",
-        "selector": ".o_form_view .o_form_sheet"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet"
-      },
-      {
-        "profile": "desktop",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "desktop",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet"
-      },
-      {
-        "profile": "single",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "single",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet"
-      }
-    ]
+    "resolution_chain_id": "style_chain:733edcc21da2"
   },
   {
     "id": "resolved_metric:fd7da0addd1e",
@@ -1529,64 +1233,12 @@
     "state": "default",
     "value": "$border-radius",
     "unit": "token",
-    "confidence": "source_plus_runtime",
+    "confidence": "source_only",
     "source_path": "addons/web/static/src/views/form/form_controller.scss",
     "line_hits": [
       264
     ],
-    "resolution_chain_id": "style_chain:fd7da0addd1e",
-    "runtime_profiles_available": [
-      "phone_portrait",
-      "phone_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "desktop",
-      "desktop",
-      "single",
-      "single"
-    ],
-    "runtime_observed_values": [
-      {
-        "profile": "phone_portrait",
-        "value": "0px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "0px",
-        "selector": ".o_form_view .o_form_sheet"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet"
-      },
-      {
-        "profile": "desktop",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "desktop",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet"
-      },
-      {
-        "profile": "single",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet_bg > .o_form_sheet"
-      },
-      {
-        "profile": "single",
-        "value": "4px",
-        "selector": ".o_form_view .o_form_sheet"
-      }
-    ]
+    "resolution_chain_id": "style_chain:fd7da0addd1e"
   },
   {
     "id": "resolved_metric:bc5ebac0a340",
@@ -1664,21 +1316,15 @@
     ],
     "resolution_chain_id": "style_chain:aa96c05ce4b5",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "phone_portrait",
-      "phone_landscape",
+      "desktop",
       "tablet_portrait",
-      "tablet_landscape",
-      "laptop",
+      "phone_portrait",
+      "desktop",
+      "phone_portrait",
       "desktop",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -1689,22 +1335,7 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
-        "value": "0px",
-        "selector": ".o_control_panel"
-      },
-      {
-        "profile": "custom_2560x1440",
-        "value": "1px",
-        "selector": ".o_control_panel"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "0px",
-        "selector": ".o_control_panel"
-      },
-      {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "1px",
         "selector": ".o_control_panel"
       },
@@ -1714,13 +1345,18 @@
         "selector": ".o_control_panel"
       },
       {
-        "profile": "tablet_landscape",
+        "profile": "phone_portrait",
+        "value": "0px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "desktop",
         "value": "1px",
         "selector": ".o_control_panel"
       },
       {
-        "profile": "laptop",
-        "value": "1px",
+        "profile": "phone_portrait",
+        "value": "0px",
         "selector": ".o_control_panel"
       },
       {
@@ -1731,6 +1367,16 @@
       {
         "profile": "wide",
         "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "tablet_portrait",
+        "value": "1px",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "phone_portrait",
+        "value": "0px",
         "selector": ".o_control_panel"
       },
       {
@@ -1768,19 +1414,19 @@
     ],
     "resolution_chain_id": "style_chain:81e25e2c60a3",
     "runtime_profiles_available": [
-      "custom_320x568",
-      "custom_2560x1440",
-      "phone_portrait",
-      "phone_landscape",
+      "desktop",
       "tablet_portrait",
-      "tablet_landscape",
-      "laptop",
+      "phone_portrait",
+      "desktop",
+      "phone_portrait",
       "desktop",
       "wide",
-      "single",
-      "single",
-      "single",
-      "single",
+      "tablet_portrait",
+      "phone_portrait",
+      "desktop",
+      "wide",
+      "tablet_portrait",
+      "phone_portrait",
       "single",
       "single",
       "single",
@@ -1793,22 +1439,7 @@
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_320x568",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".o_control_panel"
-      },
-      {
-        "profile": "custom_2560x1440",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".o_control_panel"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".o_control_panel"
-      },
-      {
-        "profile": "phone_landscape",
+        "profile": "desktop",
         "value": "rgb(255, 255, 255)",
         "selector": ".o_control_panel"
       },
@@ -1818,12 +1449,17 @@
         "selector": ".o_control_panel"
       },
       {
-        "profile": "tablet_landscape",
+        "profile": "phone_portrait",
         "value": "rgb(255, 255, 255)",
         "selector": ".o_control_panel"
       },
       {
-        "profile": "laptop",
+        "profile": "desktop",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "phone_portrait",
         "value": "rgb(255, 255, 255)",
         "selector": ".o_control_panel"
       },
@@ -1838,17 +1474,27 @@
         "selector": ".o_control_panel"
       },
       {
-        "profile": "single",
+        "profile": "tablet_portrait",
         "value": "rgb(255, 255, 255)",
         "selector": ".o_control_panel"
       },
       {
-        "profile": "single",
+        "profile": "phone_portrait",
         "value": "rgb(255, 255, 255)",
         "selector": ".o_control_panel"
       },
       {
-        "profile": "single",
+        "profile": "desktop",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "wide",
+        "value": "rgb(255, 255, 255)",
+        "selector": ".o_control_panel"
+      },
+      {
+        "profile": "tablet_portrait",
         "value": "rgb(255, 255, 255)",
         "selector": ".o_control_panel"
       }
@@ -1905,89 +1551,29 @@
     ],
     "resolution_chain_id": "style_chain:5710609b948b",
     "runtime_profiles_available": [
-      "custom_2560x1440",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_landscape",
-      "laptop",
       "desktop",
-      "wide",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_landscape",
-      "laptop",
-      "desktop",
-      "wide",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
       "single",
       "single",
       "single"
     ],
     "runtime_observed_values": [
       {
-        "profile": "custom_2560x1440",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "laptop",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
         "profile": "desktop",
         "value": "14px",
         "selector": ".o-dropdown--menu"
       },
       {
-        "profile": "wide",
+        "profile": "single",
         "value": "14px",
         "selector": ".o-dropdown--menu"
       },
       {
-        "profile": "phone_landscape",
+        "profile": "single",
         "value": "14px",
         "selector": ".o-dropdown--menu"
       },
       {
-        "profile": "tablet_portrait",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "laptop",
-        "value": "14px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "desktop",
+        "profile": "single",
         "value": "14px",
         "selector": ".o-dropdown--menu"
       }
@@ -2009,41 +1595,29 @@
     ],
     "resolution_chain_id": "style_chain:9d63e1fed56d",
     "runtime_profiles_available": [
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_landscape",
-      "laptop",
       "desktop",
-      "wide"
+      "single",
+      "single",
+      "single"
     ],
     "runtime_observed_values": [
-      {
-        "profile": "phone_landscape",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "laptop",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
       {
         "profile": "desktop",
         "value": "4px",
         "selector": ".o-dropdown--menu"
       },
       {
-        "profile": "wide",
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "single",
+        "value": "8px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "single",
         "value": "4px",
         "selector": ".o-dropdown--menu"
       }
@@ -2065,41 +1639,29 @@
     ],
     "resolution_chain_id": "style_chain:bbdeebfaf43a",
     "runtime_profiles_available": [
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_landscape",
-      "laptop",
       "desktop",
-      "wide"
+      "single",
+      "single",
+      "single"
     ],
     "runtime_observed_values": [
-      {
-        "profile": "phone_landscape",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
-      {
-        "profile": "laptop",
-        "value": "4px",
-        "selector": ".o-dropdown--menu"
-      },
       {
         "profile": "desktop",
         "value": "4px",
         "selector": ".o-dropdown--menu"
       },
       {
-        "profile": "wide",
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "single",
+        "value": "4px",
+        "selector": ".o-dropdown--menu"
+      },
+      {
+        "profile": "single",
         "value": "4px",
         "selector": ".o-dropdown--menu"
       }
@@ -2122,97 +1684,13 @@
     ],
     "resolution_chain_id": "style_chain:3beeb3fe9658",
     "runtime_profiles_available": [
-      "phone_portrait",
-      "phone_portrait",
-      "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "desktop",
-      "desktop",
-      "wide",
-      "wide",
-      "phone_portrait",
-      "phone_portrait",
-      "phone_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "desktop",
-      "desktop",
-      "desktop",
-      "single",
-      "single",
-      "single",
-      "single",
-      "single",
       "single"
     ],
     "runtime_observed_values": [
       {
-        "profile": "phone_portrait",
-        "value": "none",
-        "selector": ".btn"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "none",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "none",
-        "selector": ".btn-secondary"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "none",
-        "selector": ".btn"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "none",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "none",
-        "selector": ".btn"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "none",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "none",
-        "selector": ".btn"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "none",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "laptop",
-        "value": "none",
-        "selector": ".btn"
-      },
-      {
-        "profile": "laptop",
-        "value": "none",
-        "selector": ".btn-primary"
-      },
-      {
-        "profile": "desktop",
-        "value": "none",
-        "selector": ".btn"
+        "profile": "single",
+        "value": "rgba(134, 122, 173, 0.5) 0px 0px 0px 4px",
+        "selector": ".modal .btn"
       }
     ]
   },
@@ -2224,101 +1702,14 @@
     "state": "default",
     "value": "0 0 $input-border-width 0",
     "unit": null,
-    "confidence": "source_plus_runtime",
+    "confidence": "source_only",
     "source_path": "addons/web/static/src/views/fields/fields.scss",
     "line_hits": [
       51,
       52,
       111
     ],
-    "resolution_chain_id": "style_chain:5555333c36fe",
-    "runtime_profiles_available": [
-      "phone_portrait",
-      "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "desktop",
-      "desktop",
-      "wide",
-      "wide",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "desktop",
-      "desktop",
-      "desktop",
-      "single",
-      "single",
-      "single"
-    ],
-    "runtime_observed_values": [
-      {
-        "profile": "phone_portrait",
-        "value": "0px",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "0px",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "0px",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "0px",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "0px",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "0px",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "0px",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "laptop",
-        "value": "0px",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "laptop",
-        "value": "0px",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "desktop",
-        "value": "0px",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "desktop",
-        "value": "0px",
-        "selector": ".form-control"
-      }
-    ]
+    "resolution_chain_id": "style_chain:5555333c36fe"
   },
   {
     "id": "resolved_metric:f2c517ceba5f",
@@ -2346,7 +1737,7 @@
     "state": "default",
     "value": "var(--o-input-background-color, #{$input-bg})",
     "unit": null,
-    "confidence": "source_plus_runtime",
+    "confidence": "source_only",
     "source_path": "addons/web/static/src/views/fields/fields.scss",
     "line_hits": [
       54,
@@ -2354,94 +1745,7 @@
       242,
       249
     ],
-    "resolution_chain_id": "style_chain:3216abae2c13",
-    "runtime_profiles_available": [
-      "phone_portrait",
-      "phone_portrait",
-      "phone_landscape",
-      "phone_landscape",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_landscape",
-      "tablet_landscape",
-      "laptop",
-      "laptop",
-      "desktop",
-      "desktop",
-      "wide",
-      "wide",
-      "tablet_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "desktop",
-      "desktop",
-      "desktop",
-      "single",
-      "single",
-      "single"
-    ],
-    "runtime_observed_values": [
-      {
-        "profile": "phone_portrait",
-        "value": "rgb(255, 255, 255)",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "rgb(255, 255, 255)",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "phone_landscape",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "rgb(255, 255, 255)",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "rgb(255, 255, 255)",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "tablet_landscape",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "laptop",
-        "value": "rgb(255, 255, 255)",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "laptop",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".form-control"
-      },
-      {
-        "profile": "desktop",
-        "value": "rgb(255, 255, 255)",
-        "selector": "input.form-control"
-      },
-      {
-        "profile": "desktop",
-        "value": "rgb(255, 255, 255)",
-        "selector": ".form-control"
-      }
-    ]
+    "resolution_chain_id": "style_chain:3216abae2c13"
   },
   {
     "id": "resolved_metric:78101f32bdca",
@@ -2451,41 +1755,13 @@
     "state": "default",
     "value": "'Lato'",
     "unit": "token",
-    "confidence": "source_plus_runtime",
+    "confidence": "source_only",
     "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
     "line_hits": [
       1,
       16
     ],
-    "resolution_chain_id": "style_chain:78101f32bdca",
-    "runtime_profiles_available": [
-      "phone_portrait",
-      "tablet_portrait",
-      "desktop",
-      "single"
-    ],
-    "runtime_observed_values": [
-      {
-        "profile": "phone_portrait",
-        "value": "Lato",
-        "selector": ".o_body_html"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "Lato",
-        "selector": ".o_body_html"
-      },
-      {
-        "profile": "desktop",
-        "value": "Lato",
-        "selector": ".o_body_html"
-      },
-      {
-        "profile": "single",
-        "value": "Lato",
-        "selector": ".o_body_html"
-      }
-    ]
+    "resolution_chain_id": "style_chain:78101f32bdca"
   },
   {
     "id": "resolved_metric:f4f2d357eef1",
@@ -2528,7 +1804,7 @@
     "state": "default",
     "value": "1rem",
     "unit": "token",
-    "confidence": "source_plus_runtime",
+    "confidence": "source_only",
     "source_path": "addons/web/static/src/webclient/actions/reports/bootstrap_overridden_report.scss",
     "line_hits": [
       12,
@@ -2538,59 +1814,7 @@
       26,
       27
     ],
-    "resolution_chain_id": "style_chain:f931df17a8d4",
-    "runtime_profiles_available": [
-      "phone_portrait",
-      "phone_portrait",
-      "tablet_portrait",
-      "tablet_portrait",
-      "desktop",
-      "desktop",
-      "single",
-      "single"
-    ],
-    "runtime_observed_values": [
-      {
-        "profile": "phone_portrait",
-        "value": "16px",
-        "selector": ".page"
-      },
-      {
-        "profile": "phone_portrait",
-        "value": "16px",
-        "selector": ".article"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "16px",
-        "selector": ".page"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "16px",
-        "selector": ".article"
-      },
-      {
-        "profile": "desktop",
-        "value": "16px",
-        "selector": ".page"
-      },
-      {
-        "profile": "desktop",
-        "value": "16px",
-        "selector": ".article"
-      },
-      {
-        "profile": "single",
-        "value": "16px",
-        "selector": ".page"
-      },
-      {
-        "profile": "single",
-        "value": "16px",
-        "selector": ".article"
-      }
-    ]
+    "resolution_chain_id": "style_chain:f931df17a8d4"
   },
   {
     "id": "resolved_metric:79cc16ee6cd4",
@@ -2665,41 +1889,13 @@
     "state": "default",
     "value": "1.5",
     "unit": null,
-    "confidence": "source_plus_runtime",
+    "confidence": "source_only",
     "source_path": "addons/web/static/src/webclient/actions/reports/report.scss",
     "line_hits": [
       17,
       249
     ],
-    "resolution_chain_id": "style_chain:cabb204dc74d",
-    "runtime_profiles_available": [
-      "phone_portrait",
-      "tablet_portrait",
-      "desktop",
-      "single"
-    ],
-    "runtime_observed_values": [
-      {
-        "profile": "phone_portrait",
-        "value": "24px",
-        "selector": ".o_body_html"
-      },
-      {
-        "profile": "tablet_portrait",
-        "value": "24px",
-        "selector": ".o_body_html"
-      },
-      {
-        "profile": "desktop",
-        "value": "24px",
-        "selector": ".o_body_html"
-      },
-      {
-        "profile": "single",
-        "value": "24px",
-        "selector": ".o_body_html"
-      }
-    ]
+    "resolution_chain_id": "style_chain:cabb204dc74d"
   },
   {
     "id": "resolved_metric:39a4d3fe33b9",

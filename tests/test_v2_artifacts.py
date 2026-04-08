@@ -16,5 +16,6 @@ class V2ArtifactTests(unittest.TestCase):
             artifacts = build_v2_artifacts(root, registry)
             self.assertIn("source_graph", artifacts)
             self.assertGreater(artifacts["source_graph"]["summary"]["node_count"], 0)
+            self.assertIn("report_surface", artifacts["source_graph"]["summary"]["kinds"])
             loaded = load_v2_artifacts(root)
-            self.assertGreaterEqual(loaded["summary"]["semantic_anatomy"]["count"], 5)
+            self.assertGreaterEqual(loaded["summary"]["semantic_anatomy"]["count"], 10)

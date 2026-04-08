@@ -19,7 +19,11 @@ def analyze(source_root: Path, files: list[dict]) -> dict:
         if not (names or inherits or calls or "<template" in text):
             continue
         classes = extract_classes(text)
-        template_id = stable_id("template", entry["path"], ",".join(sorted(names)))
+        template_names = sorted(set(names))
+        template_inherits = sorted(set(inherits))
+        template_calls = sorted(set(calls))
+        template_key = ",".join(template_names or template_inherits or [entry["path"]])
+        template_id = stable_id("template", entry["path"], template_key)
         templates.append(
             {
                 "id": template_id,
@@ -27,14 +31,15 @@ def analyze(source_root: Path, files: list[dict]) -> dict:
                 "module_id": entry["module_id"],
                 "file_id": entry["id"],
                 "path": entry["path"],
-                "names": sorted(set(names)),
-                "inherits": sorted(set(inherits)),
-                "calls": sorted(set(calls)),
+                "primary_name": (template_names or template_inherits or [entry["path"]])[0],
+                "names": template_names,
+                "inherits": template_inherits,
+                "calls": template_calls,
                 "owl": 'owl="1"' in text or "owl='1'" in text,
                 "classes": classes[:25],
             }
         )
-        for call in sorted(set(calls)):
+        for call in template_calls:
             relationships.append(
                 {
                     "id": stable_id("relationship", template_id, call),
@@ -42,6 +47,16 @@ def analyze(source_root: Path, files: list[dict]) -> dict:
                     "to_id": None,
                     "kind": "template_calls",
                     "target_ref": call,
+                }
+            )
+        for inherit in template_inherits:
+            relationships.append(
+                {
+                    "id": stable_id("relationship", template_id, inherit),
+                    "from_id": template_id,
+                    "to_id": None,
+                    "kind": "template_inherits",
+                    "target_ref": inherit,
                 }
             )
     return {"templates": templates, "relationships": relationships}

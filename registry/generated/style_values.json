@@ -3,7 +3,7 @@
     "id": "style_value:d57f5729ee94",
     "kind": "dimension",
     "raw_value": "0px",
-    "occurrence_count": 1557,
+    "occurrence_count": 1560,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/account/static/src/css/account.css",
@@ -31,7 +31,7 @@
     "id": "style_value:d7c9842c3770",
     "kind": "dimension",
     "raw_value": "1px",
-    "occurrence_count": 1083,
+    "occurrence_count": 1092,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/account/report/account_hash_integrity_templates.xml",
@@ -115,7 +115,7 @@
     "id": "style_value:ade64befd45b",
     "kind": "dimension",
     "raw_value": "10px",
-    "occurrence_count": 507,
+    "occurrence_count": 509,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/account/static/src/css/account.css",
@@ -143,7 +143,7 @@
     "id": "style_value:3e75781eb209",
     "kind": "dimension",
     "raw_value": "2px",
-    "occurrence_count": 463,
+    "occurrence_count": 467,
     "paths": [
       "addons/account/static/src/components/product_catalog/search/search_panel.scss",
       "addons/account/static/src/components/upload_drop_zone/upload_drop_zone.scss",
@@ -283,7 +283,7 @@
     "id": "style_value:b147253e8895",
     "kind": "dimension",
     "raw_value": "0.5rem",
-    "occurrence_count": 272,
+    "occurrence_count": 273,
     "paths": [
       "addons/base_automation/static/src/base_automation.scss",
       "addons/calendar/static/src/scss/calendar_event_views.scss",
@@ -304,14 +304,14 @@
       "addons/mail/static/src/discuss/call/public_web/discuss_sidebar_call_participants.scss",
       "addons/mass_mailing/static/src/snippets/s_badge/000.scss",
       "addons/mass_mailing/static/src/snippets/s_cta_badge/000.scss",
-      "addons/point_of_sale/static/src/app/components/list_container/list_container.js"
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
     ]
   },
   {
     "id": "style_value:5828a12d7a9e",
     "kind": "dimension",
     "raw_value": "4px",
-    "occurrence_count": 271,
+    "occurrence_count": 272,
     "paths": [
       "addons/account/static/src/css/account_bank_and_cash.css",
       "addons/account/static/src/scss/account_searchpanel.scss",
@@ -448,6 +448,34 @@
     ]
   },
   {
+    "id": "style_value:73bbbf755aef",
+    "kind": "dimension",
+    "raw_value": "14px",
+    "occurrence_count": 205,
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/account/static/src/css/account.css",
+      "addons/account_peppol/data/mail_templates_email_layouts.xml",
+      "addons/calendar/data/mail_template_data.xml",
+      "addons/digest/data/digest_data.xml",
+      "addons/event/data/mail_template_data.xml",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/hr_expense/data/mail_templates.xml",
+      "addons/hr_holidays/static/src/scss/time_off.scss",
+      "addons/hr_skills/static/src/scss/report_employee_cv.scss",
+      "addons/html_builder/static/src/scss/builder.variables.scss",
+      "addons/html_builder/static/src/snippets/snippet_viewer.scss",
+      "addons/html_editor/static/lib/diff2html/diff2html.min.css",
+      "addons/html_editor/static/src/main/link/link_popover.scss",
+      "addons/html_editor/static/src/main/list/list.scss",
+      "addons/html_editor/static/tests/format/font_size.test.js",
+      "addons/html_editor/static/tests/list/indent.test.js",
+      "addons/html_editor/static/tests/list/list_font_size.test.js",
+      "addons/html_editor/static/tests/list/outdent.test.js",
+      "addons/html_editor/static/tests/list/paragraph_break.test.js"
+    ]
+  },
+  {
     "id": "style_value:844a9b80cc73",
     "kind": "dimension",
     "raw_value": "3rem",
@@ -473,34 +501,6 @@
       "addons/survey/static/src/scss/survey_templates_form.scss",
       "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
       "addons/web/static/lib/bootstrap/scss/_variables.scss"
-    ]
-  },
-  {
-    "id": "style_value:73bbbf755aef",
-    "kind": "dimension",
-    "raw_value": "14px",
-    "occurrence_count": 204,
-    "paths": [
-      "addons/account/data/mail_template_data.xml",
-      "addons/account/static/src/css/account.css",
-      "addons/account_peppol/data/mail_templates_email_layouts.xml",
-      "addons/calendar/data/mail_template_data.xml",
-      "addons/digest/data/digest_data.xml",
-      "addons/event/data/mail_template_data.xml",
-      "addons/gamification/data/mail_template_data.xml",
-      "addons/hr_expense/data/mail_templates.xml",
-      "addons/hr_holidays/static/src/scss/time_off.scss",
-      "addons/hr_skills/static/src/scss/report_employee_cv.scss",
-      "addons/html_builder/static/src/scss/builder.variables.scss",
-      "addons/html_builder/static/src/snippets/snippet_viewer.scss",
-      "addons/html_editor/static/lib/diff2html/diff2html.min.css",
-      "addons/html_editor/static/src/main/link/link_popover.scss",
-      "addons/html_editor/static/src/main/list/list.scss",
-      "addons/html_editor/static/tests/format/font_size.test.js",
-      "addons/html_editor/static/tests/list/indent.test.js",
-      "addons/html_editor/static/tests/list/list_font_size.test.js",
-      "addons/html_editor/static/tests/list/outdent.test.js",
-      "addons/html_editor/static/tests/list/paragraph_break.test.js"
     ]
   },
   {
@@ -703,7 +703,7 @@
     "id": "style_value:98cd0f336521",
     "kind": "dimension",
     "raw_value": "6px",
-    "occurrence_count": 149,
+    "occurrence_count": 150,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/account/static/src/scss/account_searchpanel.scss",
@@ -731,7 +731,7 @@
     "id": "style_value:8518ea18b503",
     "kind": "dimension",
     "raw_value": "18px",
-    "occurrence_count": 147,
+    "occurrence_count": 149,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/account_peppol/data/mail_templates_email_layouts.xml",
@@ -759,7 +759,7 @@
     "id": "style_value:0a5697205f77",
     "kind": "dimension",
     "raw_value": "40px",
-    "occurrence_count": 146,
+    "occurrence_count": 147,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/calendar/wizard/calendar_provider_config.xml",
@@ -787,7 +787,7 @@
     "id": "style_value:5f9a29d69d23",
     "kind": "dimension",
     "raw_value": "24px",
-    "occurrence_count": 143,
+    "occurrence_count": 144,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/account_peppol/data/mail_templates_email_layouts.xml",
@@ -1006,6 +1006,34 @@
     ]
   },
   {
+    "id": "style_value:35af854c6176",
+    "kind": "dimension",
+    "raw_value": "60px",
+    "occurrence_count": 74,
+    "paths": [
+      "addons/account/views/account_move_views.xml",
+      "addons/account/views/bill_preview_template.xml",
+      "addons/barcodes/static/src/components/barcode_scanner.scss",
+      "addons/crm/static/src/views/crm_form/crm_pls_tooltip_button.scss",
+      "addons/event/static/src/client_action/event_barcode.scss",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/html_builder/static/src/scss/builder.variables.scss",
+      "addons/html_editor/static/src/main/link/link_popover.scss",
+      "addons/html_editor/static/tests/list/list_font_size.test.js",
+      "addons/html_editor/static/tests/table/children.test.js",
+      "addons/html_editor/static/tests/table/ui.test.js",
+      "addons/mail/static/src/core/common/primary_variables.scss",
+      "addons/mail/static/src/discuss/web/avatar_card/avatar_card_popover.scss",
+      "addons/mail/static/tests/inline/convert_inline.test.js",
+      "addons/mail_group/static/src/css/mail_group.scss",
+      "addons/marketing_card/views/card_card_templates.xml",
+      "addons/mass_mailing/static/src/iframe/mass_mailing_iframe.scss",
+      "addons/mrp/report/mrp_production_templates.xml",
+      "addons/mrp/report/mrp_workorder_templates.xml",
+      "addons/mrp/static/src/scss/mrp_routing.scss"
+    ]
+  },
+  {
     "id": "style_value:cbfa0598e137",
     "kind": "dimension",
     "raw_value": "400px",
@@ -1034,38 +1062,10 @@
     ]
   },
   {
-    "id": "style_value:35af854c6176",
-    "kind": "dimension",
-    "raw_value": "60px",
-    "occurrence_count": 73,
-    "paths": [
-      "addons/account/views/account_move_views.xml",
-      "addons/account/views/bill_preview_template.xml",
-      "addons/barcodes/static/src/components/barcode_scanner.scss",
-      "addons/crm/static/src/views/crm_form/crm_pls_tooltip_button.scss",
-      "addons/event/static/src/client_action/event_barcode.scss",
-      "addons/gamification/data/mail_template_data.xml",
-      "addons/html_builder/static/src/scss/builder.variables.scss",
-      "addons/html_editor/static/src/main/link/link_popover.scss",
-      "addons/html_editor/static/tests/list/list_font_size.test.js",
-      "addons/html_editor/static/tests/table/children.test.js",
-      "addons/html_editor/static/tests/table/ui.test.js",
-      "addons/mail/static/src/core/common/primary_variables.scss",
-      "addons/mail/static/src/discuss/web/avatar_card/avatar_card_popover.scss",
-      "addons/mail/static/tests/inline/convert_inline.test.js",
-      "addons/mail_group/static/src/css/mail_group.scss",
-      "addons/marketing_card/views/card_card_templates.xml",
-      "addons/mass_mailing/static/src/iframe/mass_mailing_iframe.scss",
-      "addons/mrp/report/mrp_production_templates.xml",
-      "addons/mrp/report/mrp_workorder_templates.xml",
-      "addons/mrp/static/src/scss/mrp_routing.scss"
-    ]
-  },
-  {
     "id": "style_value:be49c167eeb2",
     "kind": "dimension",
     "raw_value": "2rem",
-    "occurrence_count": 72,
+    "occurrence_count": 73,
     "paths": [
       "addons/api_doc/static/src/doc_client.css",
       "addons/calendar/static/src/scss/calendar_event_views.scss",
@@ -1082,11 +1082,11 @@
       "addons/marketing_card/views/card_card_templates.xml",
       "addons/mass_mailing/static/src/iframe/mass_mailing_iframe.scss",
       "addons/mrp/static/src/scss/mrp_routing.scss",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
       "addons/point_of_sale/static/src/app/components/orderline/orderline.xml",
       "addons/point_of_sale/static/src/app/screens/feedback_screen/feedback_screen.scss",
       "addons/point_of_sale/static/src/css/customer_facing_display.css",
-      "addons/pos_self_order/static/src/app/bootstrap_overridden.scss",
-      "addons/pos_self_order/static/src/app/components/language_selector/language_selector.scss"
+      "addons/pos_self_order/static/src/app/bootstrap_overridden.scss"
     ]
   },
   {
@@ -1174,6 +1174,33 @@
     ]
   },
   {
+    "id": "style_value:17786c86cadd",
+    "kind": "dimension",
+    "raw_value": "0.75rem",
+    "occurrence_count": 57,
+    "paths": [
+      "addons/html_builder/static/src/core/building_blocks/builder_select.scss",
+      "addons/html_builder/static/tests/contenteditable.test.js",
+      "addons/html_editor/static/src/fields/property_value.scss",
+      "addons/mail/static/src/discuss/core/public_web/discuss_command_palette.scss",
+      "addons/mass_mailing/static/src/scss/themes/theme_default.scss",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/point_of_sale/static/src/app/components/buttons/quantity_buttons/quantity_buttons.scss",
+      "addons/point_of_sale/static/src/app/components/product_card/product_card.xml",
+      "addons/point_of_sale/static/src/app/screens/ticket_screen/ticket_screen.xml",
+      "addons/pos_restaurant/static/src/app/screens/ticket_screen/ticket_screen.xml",
+      "addons/pos_self_order/static/src/app/components/attribute_selection/attribute_selection.scss",
+      "addons/pos_self_order/static/src/app/pages/combo_page/combo_page.scss",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/hoot/ui/hoot_style.css",
+      "addons/web/static/src/views/form/form_controller.scss",
+      "addons/website/static/src/scss/website.scss",
+      "addons/website/static/src/snippets/s_image_gallery/001.scss",
+      "addons/website_event/static/src/scss/event_templates_list.scss",
+      "addons/website_event_exhibitor/static/src/scss/event_exhibitor_templates.scss"
+    ]
+  },
+  {
     "id": "style_value:67810045c56a",
     "kind": "dimension",
     "raw_value": "7px",
@@ -1199,32 +1226,6 @@
       "addons/web/static/src/views/form/form_controller.scss",
       "addons/website/static/src/components/fullscreen_indication/fullscreen_indication.scss",
       "addons/website/static/src/components/views/theme_preview_kanban.scss"
-    ]
-  },
-  {
-    "id": "style_value:17786c86cadd",
-    "kind": "dimension",
-    "raw_value": "0.75rem",
-    "occurrence_count": 56,
-    "paths": [
-      "addons/html_builder/static/src/core/building_blocks/builder_select.scss",
-      "addons/html_builder/static/tests/contenteditable.test.js",
-      "addons/html_editor/static/src/fields/property_value.scss",
-      "addons/mail/static/src/discuss/core/public_web/discuss_command_palette.scss",
-      "addons/mass_mailing/static/src/scss/themes/theme_default.scss",
-      "addons/point_of_sale/static/src/app/components/buttons/quantity_buttons/quantity_buttons.scss",
-      "addons/point_of_sale/static/src/app/components/product_card/product_card.xml",
-      "addons/point_of_sale/static/src/app/screens/ticket_screen/ticket_screen.xml",
-      "addons/pos_restaurant/static/src/app/screens/ticket_screen/ticket_screen.xml",
-      "addons/pos_self_order/static/src/app/components/attribute_selection/attribute_selection.scss",
-      "addons/pos_self_order/static/src/app/pages/combo_page/combo_page.scss",
-      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
-      "addons/web/static/lib/hoot/ui/hoot_style.css",
-      "addons/web/static/src/views/form/form_controller.scss",
-      "addons/website/static/src/scss/website.scss",
-      "addons/website/static/src/snippets/s_image_gallery/001.scss",
-      "addons/website_event/static/src/scss/event_templates_list.scss",
-      "addons/website_event_exhibitor/static/src/scss/event_exhibitor_templates.scss"
     ]
   },
   {
@@ -2016,6 +2017,32 @@
     ]
   },
   {
+    "id": "style_value:7759e0589770",
+    "kind": "dimension",
+    "raw_value": "22px",
+    "occurrence_count": 21,
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/digest/data/digest_data.xml",
+      "addons/gamification/data/mail_template_data.xml",
+      "addons/html_builder/static/src/scss/builder.variables.scss",
+      "addons/html_editor/static/src/main/font/color_picker_gradient_tab.scss",
+      "addons/im_livechat/static/src/embed/common/livechat_button.xml",
+      "addons/loyalty/data/mail_template_data.xml",
+      "addons/mail/static/src/discuss/core/public_web/discuss_sidebar_categories.scss",
+      "addons/mail/wizard/mail_activity_schedule_views.xml",
+      "addons/mass_mailing/views/snippets/mass_mailing_marketing_snippets.xml",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/point_of_sale/static/src/css/pos_receipts.css",
+      "addons/project/static/src/components/subtask_kanban_list/subtask_kanban_list.scss",
+      "addons/project/static/src/scss/portal_rating.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/survey/static/src/scss/survey_templates_form.scss",
+      "addons/web/static/src/core/color_picker/color_picker.scss",
+      "addons/website/static/src/components/dialog/seo.scss"
+    ]
+  },
+  {
     "id": "style_value:d18ad70bcc87",
     "kind": "dimension",
     "raw_value": "576px",
@@ -2089,31 +2116,6 @@
       "addons/website/static/src/systray_items/new_content.scss",
       "addons/website_sale/static/src/scss/website_sale.scss",
       "addons/website_sale_comparison/static/src/scss/website_sale_comparison.scss"
-    ]
-  },
-  {
-    "id": "style_value:7759e0589770",
-    "kind": "dimension",
-    "raw_value": "22px",
-    "occurrence_count": 20,
-    "paths": [
-      "addons/account/data/mail_template_data.xml",
-      "addons/digest/data/digest_data.xml",
-      "addons/gamification/data/mail_template_data.xml",
-      "addons/html_builder/static/src/scss/builder.variables.scss",
-      "addons/html_editor/static/src/main/font/color_picker_gradient_tab.scss",
-      "addons/im_livechat/static/src/embed/common/livechat_button.xml",
-      "addons/loyalty/data/mail_template_data.xml",
-      "addons/mail/static/src/discuss/core/public_web/discuss_sidebar_categories.scss",
-      "addons/mail/wizard/mail_activity_schedule_views.xml",
-      "addons/mass_mailing/views/snippets/mass_mailing_marketing_snippets.xml",
-      "addons/point_of_sale/static/src/css/pos_receipts.css",
-      "addons/project/static/src/components/subtask_kanban_list/subtask_kanban_list.scss",
-      "addons/project/static/src/scss/portal_rating.scss",
-      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
-      "addons/survey/static/src/scss/survey_templates_form.scss",
-      "addons/web/static/src/core/color_picker/color_picker.scss",
-      "addons/website/static/src/components/dialog/seo.scss"
     ]
   },
   {
@@ -2502,6 +2504,25 @@
     ]
   },
   {
+    "id": "style_value:1992f3af4e93",
+    "kind": "dimension",
+    "raw_value": "180px",
+    "occurrence_count": 14,
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
+      "addons/html_editor/static/tests/table/ui.test.js",
+      "addons/mrp/static/src/scss/mrp_routing.scss",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/lib/pdfjs/web/viewer.css",
+      "addons/web/static/src/views/fields/properties/properties_field.scss",
+      "addons/web/static/src/views/form/form_controller.scss",
+      "addons/website_event/static/src/snippets/s_events/000.scss",
+      "addons/website_sale/static/src/scss/product_tile.scss",
+      "addons/website_sale_wishlist/static/src/scss/website_sale_wishlist.scss"
+    ]
+  },
+  {
     "id": "style_value:1347f9e03c30",
     "kind": "dimension",
     "raw_value": "-20px",
@@ -2586,24 +2607,6 @@
       "addons/survey/static/src/scss/survey_survey_views.scss",
       "addons/web/static/lib/ace/ace.js",
       "addons/web/static/src/webclient/icons.scss"
-    ]
-  },
-  {
-    "id": "style_value:1992f3af4e93",
-    "kind": "dimension",
-    "raw_value": "180px",
-    "occurrence_count": 12,
-    "paths": [
-      "addons/account/data/mail_template_data.xml",
-      "addons/html_editor/static/src/components/history_dialog/history_dialog.scss",
-      "addons/html_editor/static/tests/table/ui.test.js",
-      "addons/mrp/static/src/scss/mrp_routing.scss",
-      "addons/web/static/lib/pdfjs/web/viewer.css",
-      "addons/web/static/src/views/fields/properties/properties_field.scss",
-      "addons/web/static/src/views/form/form_controller.scss",
-      "addons/website_event/static/src/snippets/s_events/000.scss",
-      "addons/website_sale/static/src/scss/product_tile.scss",
-      "addons/website_sale_wishlist/static/src/scss/website_sale_wishlist.scss"
     ]
   },
   {
@@ -2989,6 +2992,23 @@
     ]
   },
   {
+    "id": "style_value:8ed19864e68c",
+    "kind": "dimension",
+    "raw_value": "42px",
+    "occurrence_count": 10,
+    "paths": [
+      "addons/hr_attendance/static/src/scss/kiosk/hr_attendance.scss",
+      "addons/mail/static/src/core/public_web/notification_item.scss",
+      "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/point_of_sale/static/src/app/components/loader/loader.scss",
+      "addons/web/static/src/views/form/form_controller.scss",
+      "addons/web/static/src/webclient/actions/reports/report.scss",
+      "addons/website_customer/views/website_customer_templates.xml",
+      "odoo/addons/base/report/mako_template.css"
+    ]
+  },
+  {
     "id": "style_value:6947ad006a14",
     "kind": "dimension",
     "raw_value": "10000px",
@@ -3091,22 +3111,6 @@
       "addons/web/static/lib/pdfjs/web/viewer.css",
       "addons/web/static/src/views/form/form_controller.scss",
       "addons/website/views/neutralize_views.xml"
-    ]
-  },
-  {
-    "id": "style_value:8ed19864e68c",
-    "kind": "dimension",
-    "raw_value": "42px",
-    "occurrence_count": 9,
-    "paths": [
-      "addons/hr_attendance/static/src/scss/kiosk/hr_attendance.scss",
-      "addons/mail/static/src/core/public_web/notification_item.scss",
-      "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
-      "addons/point_of_sale/static/src/app/components/loader/loader.scss",
-      "addons/web/static/src/views/form/form_controller.scss",
-      "addons/web/static/src/webclient/actions/reports/report.scss",
-      "addons/website_customer/views/website_customer_templates.xml",
-      "odoo/addons/base/report/mako_template.css"
     ]
   },
   {
@@ -3976,6 +3980,20 @@
     ]
   },
   {
+    "id": "style_value:cc7b8b2667b6",
+    "kind": "dimension",
+    "raw_value": "46px",
+    "occurrence_count": 6,
+    "paths": [
+      "addons/hr_org_chart/static/src/scss/variables.scss",
+      "addons/html_builder/static/src/builder.scss",
+      "addons/html_builder/static/src/scss/builder.variables.scss",
+      "addons/mail/static/src/chatter/web/chatter.xml",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/src/webclient/navbar/navbar.variables.scss"
+    ]
+  },
+  {
     "id": "style_value:bdb38a917364",
     "kind": "dimension",
     "raw_value": "0.5px",
@@ -4216,19 +4234,6 @@
       "addons/hr_attendance/static/src/scss/kiosk/hr_attendance.scss",
       "addons/point_of_sale/static/src/css/customer_facing_display.css",
       "addons/website_sale/static/src/snippets/s_dynamic_snippet_categories/dynamic_snippet_category.js"
-    ]
-  },
-  {
-    "id": "style_value:cc7b8b2667b6",
-    "kind": "dimension",
-    "raw_value": "46px",
-    "occurrence_count": 5,
-    "paths": [
-      "addons/hr_org_chart/static/src/scss/variables.scss",
-      "addons/html_builder/static/src/builder.scss",
-      "addons/html_builder/static/src/scss/builder.variables.scss",
-      "addons/mail/static/src/chatter/web/chatter.xml",
-      "addons/web/static/src/webclient/navbar/navbar.variables.scss"
     ]
   },
   {
@@ -4865,6 +4870,18 @@
       "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml",
       "addons/point_of_sale/static/src/app/pos_app.scss",
       "addons/website/views/website_visitor_views.xml"
+    ]
+  },
+  {
+    "id": "style_value:096c8478330d",
+    "kind": "dimension",
+    "raw_value": "16rem",
+    "occurrence_count": 4,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/src/search/search_bar/search_bar.variables.scss",
+      "addons/web/static/src/views/kanban/kanban.print_variables.scss",
+      "addons/web/static/src/webclient/actions/reports/report.scss"
     ]
   },
   {
@@ -5605,17 +5622,6 @@
     ]
   },
   {
-    "id": "style_value:096c8478330d",
-    "kind": "dimension",
-    "raw_value": "16rem",
-    "occurrence_count": 3,
-    "paths": [
-      "addons/web/static/src/search/search_bar/search_bar.variables.scss",
-      "addons/web/static/src/views/kanban/kanban.print_variables.scss",
-      "addons/web/static/src/webclient/actions/reports/report.scss"
-    ]
-  },
-  {
     "id": "style_value:d76f697f338e",
     "kind": "dimension",
     "raw_value": "79.9773px",
@@ -6145,6 +6151,26 @@
     "paths": [
       "addons/mrp/static/src/scss/mrp_routing.scss",
       "addons/point_of_sale/static/src/scss/pos_variables_extra.scss"
+    ]
+  },
+  {
+    "id": "style_value:5902cb26f367",
+    "kind": "dimension",
+    "raw_value": "0.08em",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/src/libs/fontawesome/css/font-awesome.css"
+    ]
+  },
+  {
+    "id": "style_value:1945542ed7c8",
+    "kind": "dimension",
+    "raw_value": "24rem",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/survey/static/src/interactions/survey_session_leaderboard.js"
     ]
   },
   {
@@ -7597,6 +7623,33 @@
     ]
   },
   {
+    "id": "style_value:daf1366abd1b",
+    "kind": "dimension",
+    "raw_value": "18.5rem",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:7a4eb0cf1d76",
+    "kind": "dimension",
+    "raw_value": "2.75rem",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:2fd53bbb4921",
+    "kind": "dimension",
+    "raw_value": "42rem",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
     "id": "style_value:bbee767b36ab",
     "kind": "dimension",
     "raw_value": "16.5rem",
@@ -7855,15 +7908,6 @@
     "occurrence_count": 1,
     "paths": [
       "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js"
-    ]
-  },
-  {
-    "id": "style_value:1945542ed7c8",
-    "kind": "dimension",
-    "raw_value": "24rem",
-    "occurrence_count": 1,
-    "paths": [
-      "addons/survey/static/src/interactions/survey_session_leaderboard.js"
     ]
   },
   {
@@ -8365,15 +8409,6 @@
     "id": "style_value:5dc279c35e5b",
     "kind": "dimension",
     "raw_value": "-1.85714286em",
-    "occurrence_count": 1,
-    "paths": [
-      "addons/web/static/src/libs/fontawesome/css/font-awesome.css"
-    ]
-  },
-  {
-    "id": "style_value:5902cb26f367",
-    "kind": "dimension",
-    "raw_value": "0.08em",
     "occurrence_count": 1,
     "paths": [
       "addons/web/static/src/libs/fontawesome/css/font-awesome.css"
@@ -10020,6 +10055,78 @@
     "occurrence_count": 1,
     "paths": [
       "addons/mass_mailing/static/src/iframe/mass_mailing_iframe.scss"
+    ]
+  },
+  {
+    "id": "style_value:623cdaf07878",
+    "kind": "box_shadow",
+    "raw_value": "0 18px 40px rgba($o-black, 0.05)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:5a0398ce1c85",
+    "kind": "box_shadow",
+    "raw_value": "0 18px 46px rgba($o-black, 0.12)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:e575ad57e43b",
+    "kind": "box_shadow",
+    "raw_value": "0 22px 60px rgba($o-black, 0.18)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:507395b2d9e7",
+    "kind": "box_shadow",
+    "raw_value": "inset 0 0 0 1px rgba($o-brand-primary, 0.08)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:87b5fbf2cef0",
+    "kind": "box_shadow",
+    "raw_value": "inset 0 0 0 2px rgba($o-brand-primary, 0.16)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:fc14af00f883",
+    "kind": "box_shadow",
+    "raw_value": "inset 0 0 0 1px rgba($o-brand-primary, 0.06)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:d8b26072eb4c",
+    "kind": "box_shadow",
+    "raw_value": "inset 0 0 0 2px rgba($o-brand-primary, 0.1)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:aa634b560b16",
+    "kind": "box_shadow",
+    "raw_value": "0 10px 24px rgba($o-black, 0.04)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
     ]
   },
   {
@@ -13533,6 +13640,37 @@
     ]
   },
   {
+    "id": "style_value:f11d89b347eb",
+    "kind": "font_size",
+    "raw_value": "$font-size-sm",
+    "occurrence_count": 9,
+    "paths": [
+      "addons/hr_skills/static/src/fields/skills_one2many/skills_one2many.scss",
+      "addons/mail/static/src/discuss/core/public_web/discuss_command_palette.scss",
+      "addons/mass_mailing/static/src/snippets/s_alert/000.scss",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/src/views/fields/fields.scss",
+      "addons/website_sale/static/src/scss/website_sale.scss"
+    ]
+  },
+  {
+    "id": "style_value:8eeee923032a",
+    "kind": "font_size",
+    "raw_value": "$font-size-base",
+    "occurrence_count": 9,
+    "paths": [
+      "addons/html_editor/static/src/core/format_plugin.scss",
+      "addons/mass_mailing/static/src/snippets/s_alert/000.scss",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/point_of_sale/static/src/customer_display/styles.scss",
+      "addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.scss",
+      "addons/web/static/src/views/calendar/calendar_renderer.scss",
+      "addons/web/static/src/views/form/form_controller.scss",
+      "addons/web/static/src/webclient/webclient.scss",
+      "addons/website_blog/static/src/snippets/s_blog_posts/000.scss"
+    ]
+  },
+  {
     "id": "style_value:437720883321",
     "kind": "font_size",
     "raw_value": "$o-font-size-base-smaller",
@@ -13543,22 +13681,6 @@
       "addons/web/static/src/views/calendar/calendar_renderer.scss",
       "addons/web/static/src/views/calendar/calendar_year/calendar_year_popover.scss",
       "addons/web/static/src/views/form/button_box/button_box.scss"
-    ]
-  },
-  {
-    "id": "style_value:8eeee923032a",
-    "kind": "font_size",
-    "raw_value": "$font-size-base",
-    "occurrence_count": 8,
-    "paths": [
-      "addons/html_editor/static/src/core/format_plugin.scss",
-      "addons/mass_mailing/static/src/snippets/s_alert/000.scss",
-      "addons/point_of_sale/static/src/customer_display/styles.scss",
-      "addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.scss",
-      "addons/web/static/src/views/calendar/calendar_renderer.scss",
-      "addons/web/static/src/views/form/form_controller.scss",
-      "addons/web/static/src/webclient/webclient.scss",
-      "addons/website_blog/static/src/snippets/s_blog_posts/000.scss"
     ]
   },
   {
@@ -13607,6 +13729,20 @@
       "addons/loyalty/data/mail_template_data.xml",
       "addons/point_of_sale/static/src/css/pos_receipts.css",
       "addons/survey/static/src/scss/survey_templates_form.scss"
+    ]
+  },
+  {
+    "id": "style_value:5f59032af0ac",
+    "kind": "font_size",
+    "raw_value": "0.75rem",
+    "occurrence_count": 6,
+    "paths": [
+      "addons/html_editor/static/src/fields/property_value.scss",
+      "addons/mail/static/src/discuss/core/public_web/discuss_command_palette.scss",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/point_of_sale/static/src/app/components/product_card/product_card.xml",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/hoot/ui/hoot_style.css"
     ]
   },
   {
@@ -13733,19 +13869,6 @@
     ]
   },
   {
-    "id": "style_value:f11d89b347eb",
-    "kind": "font_size",
-    "raw_value": "$font-size-sm",
-    "occurrence_count": 5,
-    "paths": [
-      "addons/hr_skills/static/src/fields/skills_one2many/skills_one2many.scss",
-      "addons/mail/static/src/discuss/core/public_web/discuss_command_palette.scss",
-      "addons/mass_mailing/static/src/snippets/s_alert/000.scss",
-      "addons/web/static/src/views/fields/fields.scss",
-      "addons/website_sale/static/src/scss/website_sale.scss"
-    ]
-  },
-  {
     "id": "style_value:817f4a2f8d44",
     "kind": "font_size",
     "raw_value": "50px",
@@ -13766,19 +13889,6 @@
       "addons/html_editor/static/src/fields/property_value.scss",
       "addons/marketing_card/views/card_card_templates.xml",
       "addons/point_of_sale/views/pos_session_sales_details.xml"
-    ]
-  },
-  {
-    "id": "style_value:5f59032af0ac",
-    "kind": "font_size",
-    "raw_value": "0.75rem",
-    "occurrence_count": 5,
-    "paths": [
-      "addons/html_editor/static/src/fields/property_value.scss",
-      "addons/mail/static/src/discuss/core/public_web/discuss_command_palette.scss",
-      "addons/point_of_sale/static/src/app/components/product_card/product_card.xml",
-      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
-      "addons/web/static/lib/hoot/ui/hoot_style.css"
     ]
   },
   {
@@ -13954,6 +14064,17 @@
       "addons/point_of_sale/static/src/scss/pos.scss",
       "addons/project_todo/static/src/scss/todo.scss",
       "addons/survey/static/src/scss/survey_templates_form.scss"
+    ]
+  },
+  {
+    "id": "style_value:5d31b736cafd",
+    "kind": "font_size",
+    "raw_value": "$h5-font-size",
+    "occurrence_count": 4,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/src/core/bottom_sheet/bottom_sheet.scss",
+      "addons/web/static/src/views/form/button_box/button_box.scss"
     ]
   },
   {
@@ -14232,16 +14353,6 @@
     "occurrence_count": 3,
     "paths": [
       "addons/web/static/lib/pdfjs/web/viewer.css"
-    ]
-  },
-  {
-    "id": "style_value:5d31b736cafd",
-    "kind": "font_size",
-    "raw_value": "$h5-font-size",
-    "occurrence_count": 3,
-    "paths": [
-      "addons/web/static/src/core/bottom_sheet/bottom_sheet.scss",
-      "addons/web/static/src/views/form/button_box/button_box.scss"
     ]
   },
   {
@@ -17189,7 +17300,7 @@
     "id": "style_value:4ae8b76567ee",
     "kind": "font_weight",
     "raw_value": "400",
-    "occurrence_count": 68,
+    "occurrence_count": 69,
     "paths": [
       "addons/account_peppol/data/mail_templates_email_layouts.xml",
       "addons/api_doc/static/src/doc_client.css",
@@ -17200,6 +17311,7 @@
       "addons/html_editor/static/tests/paste.test.js",
       "addons/im_livechat/views/im_livechat_channel_templates.xml",
       "addons/mail/data/mail_templates_mailgateway.xml",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
       "addons/project/static/src/scss/project_dashboard.scss",
       "addons/spreadsheet/static/src/global_filters/components/filter_values_list/filter_values_list.scss",
       "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
@@ -17209,8 +17321,7 @@
       "addons/web/static/lib/pdfjs/web/viewer.css",
       "addons/web/static/lib/qunit/qunit-2.9.1.css",
       "addons/web/static/src/views/list/list_renderer.scss",
-      "addons/web/static/src/webclient/settings_form_view/settings_form_view.scss",
-      "addons/website/static/src/snippets/s_website_form/001.scss"
+      "addons/web/static/src/webclient/settings_form_view/settings_form_view.scss"
     ]
   },
   {
@@ -17268,7 +17379,7 @@
     "id": "style_value:0cb9a1a2b0f0",
     "kind": "font_weight",
     "raw_value": "500",
-    "occurrence_count": 27,
+    "occurrence_count": 29,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/hr_holidays/static/src/scss/time_off.scss",
@@ -17277,6 +17388,7 @@
       "addons/mail/static/src/scss/mail_template_preview_views.scss",
       "addons/mail/static/tests/inline/html_mail_field.test.js",
       "addons/mass_mailing/data/mailing_data_templates.xml",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
       "addons/project/static/src/scss/project_dashboard.scss",
       "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
       "addons/survey/static/src/scss/survey_survey_views.scss",
@@ -17288,8 +17400,7 @@
       "addons/web/static/src/webclient/settings_form_view/widgets/settings_widgets.scss",
       "addons/web/static/src/webclient/webclient.scss",
       "addons/web/views/webclient_templates.xml",
-      "addons/website/static/src/client_actions/configurator/configurator.scss",
-      "addons/website_event_track/static/src/scss/event_track_templates_online.scss"
+      "addons/website/static/src/client_actions/configurator/configurator.scss"
     ]
   },
   {
@@ -17337,11 +17448,12 @@
     "id": "style_value:5ae47fbf87cc",
     "kind": "font_weight",
     "raw_value": "600",
-    "occurrence_count": 11,
+    "occurrence_count": 12,
     "paths": [
       "addons/account/data/mail_template_data.xml",
       "addons/hr_holidays/static/src/views/calendar/calendar_renderer.scss",
       "addons/mail/static/src/core/common/core.scss",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
       "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
       "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.scss",
       "addons/web/static/lib/pdfjs/web/viewer.css",
@@ -18405,6 +18517,25 @@
     ]
   },
   {
+    "id": "style_value:7c81f293afb2",
+    "kind": "line_height",
+    "raw_value": "1.2",
+    "occurrence_count": 18,
+    "paths": [
+      "addons/hr_holidays/static/src/scss/time_off.scss",
+      "addons/mail/static/tests/inline/html_mail_field.test.js",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/portal/static/src/scss/portal.scss",
+      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
+      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
+      "addons/web/static/lib/hoot/ui/hoot_style.css",
+      "addons/web/static/lib/pdfjs/web/viewer.css",
+      "addons/web/static/src/views/calendar/calendar_renderer.scss",
+      "addons/website/static/src/client_actions/configurator/configurator.scss",
+      "addons/website_forum/static/src/scss/website_forum.scss"
+    ]
+  },
+  {
     "id": "style_value:72808c8ea84f",
     "kind": "line_height",
     "raw_value": "inherit",
@@ -18420,24 +18551,6 @@
       "addons/web/static/src/views/view_dialogs/export_data_dialog.scss",
       "addons/web/static/src/webclient/settings_form_view/settings_form_view_mobile.scss",
       "addons/website_sale/static/src/scss/website_sale.scss"
-    ]
-  },
-  {
-    "id": "style_value:7c81f293afb2",
-    "kind": "line_height",
-    "raw_value": "1.2",
-    "occurrence_count": 17,
-    "paths": [
-      "addons/hr_holidays/static/src/scss/time_off.scss",
-      "addons/mail/static/tests/inline/html_mail_field.test.js",
-      "addons/portal/static/src/scss/portal.scss",
-      "addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js",
-      "addons/web/static/lib/bootstrap/dist/css/bootstrap.css",
-      "addons/web/static/lib/hoot/ui/hoot_style.css",
-      "addons/web/static/lib/pdfjs/web/viewer.css",
-      "addons/web/static/src/views/calendar/calendar_renderer.scss",
-      "addons/website/static/src/client_actions/configurator/configurator.scss",
-      "addons/website_forum/static/src/scss/website_forum.scss"
     ]
   },
   {
@@ -18614,6 +18727,17 @@
     ]
   },
   {
+    "id": "style_value:84be4521a5a9",
+    "kind": "line_height",
+    "raw_value": "1.45",
+    "occurrence_count": 3,
+    "paths": [
+      "addons/account/data/mail_template_data.xml",
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/website_blog/static/src/scss/website_blog.scss"
+    ]
+  },
+  {
     "id": "style_value:c3f330e6f7a5",
     "kind": "line_height",
     "raw_value": "1rem",
@@ -18766,16 +18890,6 @@
     "occurrence_count": 3,
     "paths": [
       "addons/website/static/tests/builder/website_builder/button_option.test.js"
-    ]
-  },
-  {
-    "id": "style_value:84be4521a5a9",
-    "kind": "line_height",
-    "raw_value": "1.45",
-    "occurrence_count": 2,
-    "paths": [
-      "addons/account/data/mail_template_data.xml",
-      "addons/website_blog/static/src/scss/website_blog.scss"
     ]
   },
   {
@@ -34871,6 +34985,24 @@
     ]
   },
   {
+    "id": "style_value:22cf3c69507a",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-view-background-color, 0.94)",
+    "occurrence_count": 3,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:fa5f916c6c7d",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-view-background-color, 0.96)",
+    "occurrence_count": 3,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
     "id": "style_value:18f4c3da4912",
     "kind": "rgb_color",
     "raw_value": "rgb(190, 190, 190)",
@@ -35521,6 +35653,52 @@
     "occurrence_count": 2,
     "paths": [
       "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml"
+    ]
+  },
+  {
+    "id": "style_value:04ad7ce6ae30",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-brand-primary, 0.08)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:270e6bdd6f21",
+    "kind": "rgb_color",
+    "raw_value": "rgba($border-color, 0.85)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:17453124f220",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-black, 0.05)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss",
+      "addons/web/static/src/views/fields/many2many_binary/many2many_binary_field.scss"
+    ]
+  },
+  {
+    "id": "style_value:8c1b90b6eebd",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-brand-primary, 0.06)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:c5c3a8b05807",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-brand-primary, 0.16)",
+    "occurrence_count": 2,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
     ]
   },
   {
@@ -37794,6 +37972,132 @@
     ]
   },
   {
+    "id": "style_value:10801498e0c6",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-gray-200, 0.3)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:ee4c7cf31cab",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-navbar-background, 0.92)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:0c268d92b651",
+    "kind": "rgb_color",
+    "raw_value": "rgba($border-color, 0.9)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:fae94d8934b9",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-brand-primary, 0.92)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:ce32d7867443",
+    "kind": "rgb_color",
+    "raw_value": "rgba($border-color, 0.75)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:27996b2561d5",
+    "kind": "rgb_color",
+    "raw_value": "rgba($border-color, 0.55)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:d3ccad6c9dab",
+    "kind": "rgb_color",
+    "raw_value": "rgba($border-color, 0.82)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:d8231a326836",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-black, 0.12)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:515095ee5099",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-black, 0.14)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:a325278c58aa",
+    "kind": "rgb_color",
+    "raw_value": "rgba($border-color, 0.88)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:331272a2c5f8",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-black, 0.18)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:268724f6a7ed",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-brand-primary, 0.38)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:cc9c0fabcc51",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-brand-primary, 0.1)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:75a7e0f9eb84",
+    "kind": "rgb_color",
+    "raw_value": "rgba($o-black, 0.04)",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
     "id": "style_value:11ac4ddf4468",
     "kind": "rgb_color",
     "raw_value": "rgba(#000, 0.3)",
@@ -39582,15 +39886,6 @@
     "occurrence_count": 1,
     "paths": [
       "addons/web/static/src/views/calendar/calendar_year/calendar_year_popover.scss"
-    ]
-  },
-  {
-    "id": "style_value:17453124f220",
-    "kind": "rgb_color",
-    "raw_value": "rgba($o-black, 0.05)",
-    "occurrence_count": 1,
-    "paths": [
-      "addons/web/static/src/views/fields/many2many_binary/many2many_binary_field.scss"
     ]
   },
   {
@@ -62160,6 +62455,15 @@
     ]
   },
   {
+    "id": "style_value:b45b5c7ed90a",
+    "kind": "css_var",
+    "raw_value": "--o-v2-shell-sidebar-reserved-width",
+    "occurrence_count": 3,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
     "id": "style_value:25daac3da504",
     "kind": "css_var",
     "raw_value": "--btn-hover-border-color",
@@ -67324,6 +67628,33 @@
     "occurrence_count": 1,
     "paths": [
       "addons/mass_mailing_themes/views/mass_mailing_themes_templates.xml"
+    ]
+  },
+  {
+    "id": "style_value:aed81eaf1521",
+    "kind": "css_var",
+    "raw_value": "--o-v2-shell-navbar-height",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:4231baa65ac5",
+    "kind": "css_var",
+    "raw_value": "--o-v2-shell-surface-gap",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
+    ]
+  },
+  {
+    "id": "style_value:af5ad8ec5698",
+    "kind": "css_var",
+    "raw_value": "--o-v2-shell-radius",
+    "occurrence_count": 1,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
     ]
   },
   {
@@ -74269,6 +74600,15 @@
       "addons/mail/static/src/core/common/quick_reaction_menu.scss",
       "addons/web/static/lib/ace/ace.js",
       "addons/website_sale/static/src/scss/product_tile.scss"
+    ]
+  },
+  {
+    "id": "style_value:89f691e280ea",
+    "kind": "duration",
+    "raw_value": "180ms",
+    "occurrence_count": 5,
+    "paths": [
+      "addons/odoo_ui_shell_proof/static/src/scss/shell_proof.scss"
     ]
   },
   {

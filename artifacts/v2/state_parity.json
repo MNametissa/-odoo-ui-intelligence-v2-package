@@ -1,9 +1,9 @@
 {
   "scope": "all",
-  "checked_components": 1,
+  "checked_components": 35,
   "failures": [],
   "summary": {
-    "ok": 1,
+    "ok": 35,
     "with_gaps": 0,
     "high_severity": 0
   }

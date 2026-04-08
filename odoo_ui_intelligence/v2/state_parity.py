@@ -3,9 +3,9 @@ from __future__ import annotations
 from collections import defaultdict
 
 STATE_GROUPS = {
-    "shell": ["navbar", "control_panel", "systray"],
-    "surface": ["card", "dialog", "panel", "sheet"],
-    "control": ["button", "input", "search_control", "date_time_control"],
+    "shell": ["webclient", "action_container", "main_components_container", "navbar", "control_panel", "breadcrumb", "systray"],
+    "surface": ["card", "dialog", "panel", "sheet", "kanban_card", "list_row"],
+    "control": ["button", "input", "search_control", "date_time_control", "checkbox", "radio", "toggle"],
 }
 
 ESSENTIAL_STATES = ["default", "hover", "focus", "active", "selected", "disabled", "readonly", "editable", "mobile"]
@@ -15,7 +15,7 @@ def verify_state_parity(registry: dict, scope: str | None = None) -> dict:
     items = registry.get("component_states", [])
     by_component = defaultdict(set)
     for item in items:
-        component = item.get("component_name") or item.get("family") or item.get("name") or "unknown"
+        component = item.get("component_name") or item.get("component") or item.get("family") or item.get("name") or "unknown"
         state = item.get("state")
         if state:
             by_component[component].add(state)

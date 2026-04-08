@@ -9,8 +9,10 @@ The current residue hunter already:
 - surfaces matching change-surface data,
 - returns candidate style residues,
 - returns candidate color residues,
+- returns candidate asset residues,
 - returns matching traps,
-- includes report surfaces where relevant.
+- includes report surfaces where relevant,
+- summarizes hit scopes and dark-mode paths.
 
 ## Required Codex extension
 Codex must add:

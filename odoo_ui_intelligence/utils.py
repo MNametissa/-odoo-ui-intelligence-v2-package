@@ -5,7 +5,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from typing import Iterable
 
 from .ids import stable_id
@@ -24,9 +24,9 @@ FONT_WEIGHT_RE = re.compile(r"font-weight\s*:\s*([^;]+);")
 LINE_HEIGHT_RE = re.compile(r"line-height\s*:\s*([^;]+);")
 BREAKPOINT_RE = re.compile(r"@media[^{]*\((?:min|max)-width\s*:\s*([^)]+)\)")
 CLASS_ATTR_RE = re.compile(r'class\s*=\s*"([^"]+)"')
-TEMPLATE_NAME_RE = re.compile(r't-name\s*=\s*"([^"]+)"')
-TEMPLATE_INHERIT_RE = re.compile(r't-inherit\s*=\s*"([^"]+)"')
-TEMPLATE_CALL_RE = re.compile(r't-call(?:-assets)?\s*=\s*"([^"]+)"')
+TEMPLATE_NAME_RE = re.compile(r"""t-name\s*=\s*["']([^"']+)["']""")
+TEMPLATE_INHERIT_RE = re.compile(r"""t-inherit\s*=\s*["']([^"']+)["']""")
+TEMPLATE_CALL_RE = re.compile(r"""t-call(?:-assets)?\s*=\s*["']([^"']+)["']""")
 REGISTRY_RE = re.compile(r'registry\.category\(["\']([^"\']+)["\']\)\.add\(["\']([^"\']+)["\']')
 CLASS_EXTENDS_RE = re.compile(r'class\s+(\w+)\s+extends\s+(\w+)')
 STATIC_TEMPLATE_RE = re.compile(r'static\s+template\s*=\s*["\']([^"\']+)["\']|\.template\s*=\s*["\']([^"\']+)["\']')
@@ -34,6 +34,7 @@ USE_SERVICE_RE = re.compile(r'useService\(["\']([^"\']+)["\']\)')
 PATCH_RE = re.compile(r'\bpatch\s*\(')
 XPATH_RE = re.compile(r"<xpath\b")
 IMPORTANT_RE = re.compile(r"!important")
+IMPORT_RE = re.compile(r"""^\s*import\s+(?:.+?\s+from\s+)?["']([^"']+)["']""", re.MULTILINE)
 
 
 def read_text(path: Path) -> str:
@@ -182,6 +183,72 @@ def normalize_xml_ref(module: str, xml_id: str | None) -> str | None:
     if "." in xml_id:
         return xml_id
     return f"{module}.{xml_id}"
+
+
+def scope_from_path(path: str) -> str:
+    lower = path.lower()
+    if "/point_of_sale/" in lower or lower.startswith("addons/pos_") or "/pos_" in lower:
+        return "pos"
+    if "/website/" in lower or lower.startswith("addons/website_"):
+        return "website"
+    if "/portal/" in lower or "portal_" in lower:
+        return "portal"
+    if "/report/" in lower or "report_assets" in lower or "report_" in lower or "print" in lower:
+        return "report"
+    if ".dark." in lower or "/dark/" in lower or "_dark." in lower:
+        return "dark"
+    return "backend"
+
+
+def resolve_js_import_candidates(source_path: str, import_ref: str) -> list[str]:
+    ref = import_ref.strip()
+    if not ref or ref.startswith(("http://", "https://")):
+        return []
+
+    candidates: list[str] = []
+
+    def add_candidate(path: str) -> None:
+        normalized = PurePosixPath(path).as_posix().lstrip("./")
+        if normalized not in candidates:
+            candidates.append(normalized)
+
+    def add_js_variants(path: PurePosixPath) -> None:
+        raw = path.as_posix()
+        if path.suffix:
+            add_candidate(raw)
+        else:
+            add_candidate(raw + ".js")
+            add_candidate((path / "index.js").as_posix())
+
+    if ref.startswith("."):
+        base = PurePosixPath(source_path).parent.joinpath(ref)
+        add_js_variants(base)
+        return candidates
+
+    alias_map = {
+        "@web/": "addons/web/static/src/",
+        "@point_of_sale/": "addons/point_of_sale/static/src/",
+        "@mail/": "addons/mail/static/src/",
+        "@website/": "addons/website/static/src/",
+        "@web_editor/": "addons/web_editor/static/src/",
+        "@html_editor/": "addons/html_editor/static/src/",
+        "@spreadsheet/": "addons/spreadsheet/static/src/",
+        "@pos_self_order/": "addons/pos_self_order/static/src/",
+        "@pos_hr/": "addons/pos_hr/static/src/",
+        "@hr_attendance/": "addons/hr_attendance/static/src/",
+    }
+    for prefix, target in alias_map.items():
+        if ref.startswith(prefix):
+            add_js_variants(PurePosixPath(target + ref[len(prefix):]))
+            return candidates
+
+    if "/static/src/" in ref:
+        add_js_variants(PurePosixPath("addons") / ref)
+        return candidates
+
+    if "/" in ref and not ref.startswith("@"):
+        add_js_variants(PurePosixPath("addons") / ref)
+    return candidates
 
 
 def counter_of_values(items: list[dict], key: str) -> Counter:

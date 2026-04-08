@@ -57,9 +57,31 @@ This repository now ships an initial V2 implementation under `odoo_ui_intelligen
 - `odoo-ui-intel find-residue REQUEST`
 - `odoo-ui-intel verify-state-parity [--scope shell|surface|control|...]`
 - `odoo-ui-intel token-bridge`
+- `odoo-ui-intel-mcp --workspace-root <workspace-root>`
 
 ### New coordination folders
 - `docs/` — human-facing architecture and implementation notes
 - `specs/` — Codex-followable contracts
 - `backlogs/` — execution and verification tracking
 - `AGENT.md` / `AGENTS.md` — local agent operating contract
+
+## MCP server
+
+The repository now includes a local MCP server entrypoint that exposes the generated
+registry, V2 artifacts, docs, and runtime operations as MCP resources/tools.
+
+Typical setup:
+
+```bash
+cd odoo-ui-intelligence
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[mcp]'
+odoo-ui-intel-mcp --workspace-root "$(pwd)"
+```
+
+Codex can then be pointed at the server via an `mcp_servers` entry that runs:
+
+```bash
+.venv/bin/python -m odoo_ui_intelligence.mcp_server --workspace-root /absolute/path/to/odoo-ui-intelligence
+```

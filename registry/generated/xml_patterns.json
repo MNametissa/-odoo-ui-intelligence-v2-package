@@ -252,6 +252,7 @@
       "addons/html_editor/static/src/fields/x2many_field/x2many_media_viewer.xml",
       "addons/html_editor/static/src/main/media/media_dialog/file_selector.xml",
       "addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml",
+      "addons/odoo_ui_shell_proof/static/src/xml/shell_proof.xml",
       "addons/project/static/src/project_sharing/search/control_panel/control_panel.xml",
       "addons/web/static/src/core/tree_editor/tree_editor.xml",
       "addons/web/static/src/search/breadcrumbs/breadcrumbs.xml",
@@ -262,11 +263,12 @@
     "modules": [
       "hr_attendance",
       "html_editor",
+      "odoo_ui_shell_proof",
       "project",
       "web",
       "website"
     ],
-    "occurrence_count": 10
+    "occurrence_count": 11
   },
   {
     "id": "xml_pattern:6cd7944ddd0f",
