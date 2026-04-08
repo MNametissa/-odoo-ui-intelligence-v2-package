@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+- added a local MCP server entrypoint and workspace-bound service layer for Codex access
+- added sandbox shell-proof helpers, addon assets, and runtime validation tests
+- added GitHub-facing metadata and release-note documents
+- refreshed the README to better describe V2, runtime proof, and MCP usage
+
 ## 0.2.0
 - added initial V2 transformation-intelligence layer under `odoo_ui_intelligence/v2/`
 - added `build-v2`, `graph-impact`, `plan-change`, `find-residue`, `verify-state-parity`, and `token-bridge` CLI commands
